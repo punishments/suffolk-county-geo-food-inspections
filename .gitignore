@@ -1,0 +1,5 @@
+data/raw/
+data/standardized/
+data/analysis/*.parquet
+__pycache__/
+.pytest_cache/

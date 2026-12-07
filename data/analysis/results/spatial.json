@@ -1,0 +1,1660 @@
+{
+  "coverage": {
+    "establishments_with_coords": 3940,
+    "establishments_with_2025_violation": 3940,
+    "violations_2025_with_coords": 52276
+  },
+  "global_morans_i_2025": {
+    "I": 0.1112,
+    "expected_I": -0.00025,
+    "z_perm": 12.99,
+    "p_perm": 0.001,
+    "n": 3940,
+    "k": 8,
+    "perms": 999,
+    "note": "Computed among establishments with >=1 2025 violation (conditional on presence)."
+  },
+  "gi_star_2025": {
+    "cells_active": 13743,
+    "hot_cells_fdr05": 4491,
+    "cold_cells_fdr05": 0,
+    "hot_cell_share_of_active": 0.3268,
+    "max_z": 70.01,
+    "cell_m": 250.0,
+    "radius_m": 500.0
+  },
+  "exposure_normalized_hotspots_2025": {
+    "method": "Poisson neighbourhood test: observed violations vs expectation = establishments x citywide rate; 500 m radius; BH-FDR",
+    "citywide_violations_per_establishment": 13.27,
+    "active_cells": 13743,
+    "hot_cells_fdr05": 2155,
+    "hot_cell_share_of_active": 0.1568,
+    "count_hot_cells_fdr05": 4491,
+    "count_hot_cells_also_exposure_hot": 1581,
+    "count_hot_cells_not_exposure_hot": 2910,
+    "count_hot_share_explained_by_establishment_density": 0.648,
+    "max_cell_violations_per_establishment": null
+  },
+  "persistence": {
+    "by_year": {
+      "2017": {
+        "establishments": 2572,
+        "violations": 29809,
+        "hot_cells": 4673,
+        "cold_cells": 0
+      },
+      "2018": {
+        "establishments": 2144,
+        "violations": 25584,
+        "hot_cells": 4384,
+        "cold_cells": 0
+      },
+      "2019": {
+        "establishments": 2368,
+        "violations": 28416,
+        "hot_cells": 4271,
+        "cold_cells": 0
+      },
+      "2020": {
+        "establishments": 1055,
+        "violations": 11578,
+        "hot_cells": 3335,
+        "cold_cells": 0
+      },
+      "2021": {
+        "establishments": 1400,
+        "violations": 14785,
+        "hot_cells": 4117,
+        "cold_cells": 0
+      },
+      "2022": {
+        "establishments": 2012,
+        "violations": 25372,
+        "hot_cells": 4439,
+        "cold_cells": 0
+      },
+      "2023": {
+        "establishments": 2247,
+        "violations": 25928,
+        "hot_cells": 3864,
+        "cold_cells": 0
+      },
+      "2024": {
+        "establishments": 3351,
+        "violations": 41808,
+        "hot_cells": 4395,
+        "cold_cells": 0
+      },
+      "2025": {
+        "establishments": 3940,
+        "violations": 52276,
+        "hot_cells": 4491,
+        "cold_cells": 0
+      }
+    },
+    "cells_hot_in_at_least_(n-2)_years": 852,
+    "cells_hot_in_2025_not_in_first_year": 866,
+    "years_used": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "caveat": "Survivorship: only establishments present in 2025 have coordinates."
+  },
+  "dbscan_weighted_2025": {
+    "clusters": [
+      {
+        "label": 6,
+        "establishments": 88,
+        "violations_2025": 1192,
+        "centroid_lat": 40.7657,
+        "centroid_lon": -73.0122,
+        "top_zip": "11772",
+        "top_city": "PATCHOGUE"
+      },
+      {
+        "label": 2,
+        "establishments": 84,
+        "violations_2025": 1175,
+        "centroid_lat": 40.8713,
+        "centroid_lon": -73.4273,
+        "top_zip": "11743",
+        "top_city": "HUNTINGTON"
+      },
+      {
+        "label": 7,
+        "establishments": 52,
+        "violations_2025": 934,
+        "centroid_lat": 40.8412,
+        "centroid_lon": -73.2937,
+        "top_zip": "11725",
+        "top_city": "COMMACK"
+      },
+      {
+        "label": 13,
+        "establishments": 31,
+        "violations_2025": 616,
+        "centroid_lat": 40.8854,
+        "centroid_lon": -72.3908,
+        "top_zip": "11968",
+        "top_city": "SOUTHAMPTON"
+      },
+      {
+        "label": 10,
+        "establishments": 31,
+        "violations_2025": 585,
+        "centroid_lat": 41.0011,
+        "centroid_lon": -72.2953,
+        "top_zip": "11963",
+        "top_city": "SAG HARBOR"
+      },
+      {
+        "label": 31,
+        "establishments": 25,
+        "violations_2025": 577,
+        "centroid_lat": 40.81,
+        "centroid_lon": -72.6437,
+        "top_zip": "11978",
+        "top_city": "WESTHAMPTON BEACH"
+      },
+      {
+        "label": 4,
+        "establishments": 35,
+        "violations_2025": 575,
+        "centroid_lat": 41.0345,
+        "centroid_lon": -71.9438,
+        "top_zip": "11954",
+        "top_city": "MONTAUK"
+      },
+      {
+        "label": 64,
+        "establishments": 38,
+        "violations_2025": 550,
+        "centroid_lat": 40.8553,
+        "centroid_lon": -73.194,
+        "top_zip": "11787",
+        "top_city": "SMITHTOWN"
+      },
+      {
+        "label": 37,
+        "establishments": 16,
+        "violations_2025": 500,
+        "centroid_lat": 40.8238,
+        "centroid_lon": -72.6451,
+        "top_zip": "11978",
+        "top_city": "WESTHAMPTON BEACH"
+      },
+      {
+        "label": 1,
+        "establishments": 38,
+        "violations_2025": 497,
+        "centroid_lat": 40.6984,
+        "centroid_lon": -73.3226,
+        "top_zip": "11702",
+        "top_city": "BABYLON"
+      },
+      {
+        "label": 18,
+        "establishments": 39,
+        "violations_2025": 455,
+        "centroid_lat": 40.7223,
+        "centroid_lon": -73.2472,
+        "top_zip": "11706",
+        "top_city": "BAY SHORE"
+      },
+      {
+        "label": 21,
+        "establishments": 25,
+        "violations_2025": 433,
+        "centroid_lat": 40.7365,
+        "centroid_lon": -73.0829,
+        "top_zip": "11782",
+        "top_city": "SAYVILLE"
+      },
+      {
+        "label": 25,
+        "establishments": 31,
+        "violations_2025": 422,
+        "centroid_lat": 40.9457,
+        "centroid_lon": -73.0682,
+        "top_zip": "11777",
+        "top_city": "PORT JEFFERSON"
+      },
+      {
+        "label": 23,
+        "establishments": 31,
+        "violations_2025": 420,
+        "centroid_lat": 40.9174,
+        "centroid_lon": -72.6603,
+        "top_zip": "11901",
+        "top_city": "RIVERHEAD"
+      },
+      {
+        "label": 12,
+        "establishments": 22,
+        "violations_2025": 408,
+        "centroid_lat": 40.8668,
+        "centroid_lon": -73.3216,
+        "top_zip": "11731",
+        "top_city": "EAST NORTHPORT"
+      },
+      {
+        "label": 16,
+        "establishments": 19,
+        "violations_2025": 390,
+        "centroid_lat": 40.8845,
+        "centroid_lon": -73.2562,
+        "top_zip": "11754",
+        "top_city": "KINGS PARK"
+      },
+      {
+        "label": 3,
+        "establishments": 34,
+        "violations_2025": 376,
+        "centroid_lat": 41.1025,
+        "centroid_lon": -72.3607,
+        "top_zip": "11944",
+        "top_city": "GREENPORT"
+      },
+      {
+        "label": 86,
+        "establishments": 20,
+        "violations_2025": 351,
+        "centroid_lat": 40.8092,
+        "centroid_lon": -73.0763,
+        "top_zip": "11741",
+        "top_city": "HOLBROOK"
+      },
+      {
+        "label": 46,
+        "establishments": 28,
+        "violations_2025": 319,
+        "centroid_lat": 40.859,
+        "centroid_lon": -73.083,
+        "top_zip": "11720",
+        "top_city": "CENTEREACH"
+      },
+      {
+        "label": 33,
+        "establishments": 32,
+        "violations_2025": 316,
+        "centroid_lat": 40.864,
+        "centroid_lon": -73.1301,
+        "top_zip": "11755",
+        "top_city": "LAKE GROVE"
+      },
+      {
+        "label": 78,
+        "establishments": 19,
+        "violations_2025": 313,
+        "centroid_lat": 40.8076,
+        "centroid_lon": -73.2403,
+        "top_zip": "11788",
+        "top_city": "HAUPPAUGE"
+      },
+      {
+        "label": 19,
+        "establishments": 23,
+        "violations_2025": 301,
+        "centroid_lat": 40.7804,
+        "centroid_lon": -73.246,
+        "top_zip": "11717",
+        "top_city": "BRENTWOOD"
+      },
+      {
+        "label": 29,
+        "establishments": 19,
+        "violations_2025": 300,
+        "centroid_lat": 40.9639,
+        "centroid_lon": -72.1871,
+        "top_zip": "11937",
+        "top_city": "EAST HAMPTON"
+      },
+      {
+        "label": 92,
+        "establishments": 13,
+        "violations_2025": 299,
+        "centroid_lat": 40.748,
+        "centroid_lon": -73.0496,
+        "top_zip": "11705",
+        "top_city": "BAYPORT"
+      },
+      {
+        "label": 14,
+        "establishments": 14,
+        "violations_2025": 292,
+        "centroid_lat": 40.8782,
+        "centroid_lon": -72.5228,
+        "top_zip": "11946",
+        "top_city": "HAMPTON BAYS"
+      },
+      {
+        "label": 88,
+        "establishments": 23,
+        "violations_2025": 289,
+        "centroid_lat": 40.7313,
+        "centroid_lon": -73.1905,
+        "top_zip": "11730",
+        "top_city": "EAST ISLIP"
+      },
+      {
+        "label": 97,
+        "establishments": 17,
+        "violations_2025": 288,
+        "centroid_lat": 40.6873,
+        "centroid_lon": -73.3744,
+        "top_zip": "11757",
+        "top_city": "LINDENHURST"
+      },
+      {
+        "label": 67,
+        "establishments": 19,
+        "violations_2025": 261,
+        "centroid_lat": 40.649,
+        "centroid_lon": -73.1568,
+        "top_zip": "11770",
+        "top_city": "OCEAN BEACH"
+      },
+      {
+        "label": 9,
+        "establishments": 10,
+        "violations_2025": 255,
+        "centroid_lat": 40.9357,
+        "centroid_lon": -72.3057,
+        "top_zip": "11932",
+        "top_city": "BRIDGEHAMPTON"
+      },
+      {
+        "label": 96,
+        "establishments": 17,
+        "violations_2025": 253,
+        "centroid_lat": 40.7366,
+        "centroid_lon": -73.3206,
+        "top_zip": "11703",
+        "top_city": "NORTH BABYLON"
+      },
+      {
+        "label": 45,
+        "establishments": 18,
+        "violations_2025": 248,
+        "centroid_lat": 40.8002,
+        "centroid_lon": -72.7962,
+        "top_zip": "11934",
+        "top_city": "CENTER MORICHES"
+      },
+      {
+        "label": 40,
+        "establishments": 20,
+        "violations_2025": 245,
+        "centroid_lat": 40.8318,
+        "centroid_lon": -73.0863,
+        "top_zip": "11779",
+        "top_city": "LAKE RONKONKOMA"
+      },
+      {
+        "label": 70,
+        "establishments": 16,
+        "violations_2025": 245,
+        "centroid_lat": 40.8763,
+        "centroid_lon": -73.1193,
+        "top_zip": "11790",
+        "top_city": "STONY BROOK"
+      },
+      {
+        "label": 112,
+        "establishments": 3,
+        "violations_2025": 233,
+        "centroid_lat": 40.8392,
+        "centroid_lon": -72.5832,
+        "top_zip": "11942",
+        "top_city": "EAST QUOGUE"
+      },
+      {
+        "label": 59,
+        "establishments": 19,
+        "violations_2025": 230,
+        "centroid_lat": 40.7898,
+        "centroid_lon": -73.0083,
+        "top_zip": "11772",
+        "top_city": "PATCHOGUE"
+      },
+      {
+        "label": 30,
+        "establishments": 7,
+        "violations_2025": 229,
+        "centroid_lat": 40.8929,
+        "centroid_lon": -72.4255,
+        "top_zip": "11968",
+        "top_city": "SOUTHAMPTON"
+      },
+      {
+        "label": 74,
+        "establishments": 12,
+        "violations_2025": 214,
+        "centroid_lat": 40.9439,
+        "centroid_lon": -72.9418,
+        "top_zip": "11778",
+        "top_city": "ROCKY POINT"
+      },
+      {
+        "label": 89,
+        "establishments": 11,
+        "violations_2025": 214,
+        "centroid_lat": 40.8446,
+        "centroid_lon": -73.2744,
+        "top_zip": "11725",
+        "top_city": "COMMACK"
+      },
+      {
+        "label": 11,
+        "establishments": 11,
+        "violations_2025": 210,
+        "centroid_lat": 41.0735,
+        "centroid_lon": -71.9393,
+        "top_zip": "11954",
+        "top_city": "MONTAUK"
+      },
+      {
+        "label": 48,
+        "establishments": 12,
+        "violations_2025": 209,
+        "centroid_lat": 40.8399,
+        "centroid_lon": -73.4122,
+        "top_zip": "11746",
+        "top_city": "HUNTINGTON STATION"
+      },
+      {
+        "label": 54,
+        "establishments": 9,
+        "violations_2025": 207,
+        "centroid_lat": 40.8156,
+        "centroid_lon": -73.2919,
+        "top_zip": "11725",
+        "top_city": "COMMACK"
+      },
+      {
+        "label": 53,
+        "establishments": 16,
+        "violations_2025": 206,
+        "centroid_lat": 40.8157,
+        "centroid_lon": -73.4099,
+        "top_zip": "11746",
+        "top_city": "HUNTINGTON STATION"
+      },
+      {
+        "label": 102,
+        "establishments": 25,
+        "violations_2025": 204,
+        "centroid_lat": 40.7391,
+        "centroid_lon": -73.2461,
+        "top_zip": "11706",
+        "top_city": "BAY SHORE"
+      },
+      {
+        "label": 17,
+        "establishments": 15,
+        "violations_2025": 202,
+        "centroid_lat": 40.7293,
+        "centroid_lon": -73.2137,
+        "top_zip": "11751",
+        "top_city": "ISLIP"
+      },
+      {
+        "label": 65,
+        "establishments": 17,
+        "violations_2025": 201,
+        "centroid_lat": 40.8375,
+        "centroid_lon": -73.332,
+        "top_zip": "11731",
+        "top_city": "EAST NORTHPORT"
+      },
+      {
+        "label": 85,
+        "establishments": 13,
+        "violations_2025": 201,
+        "centroid_lat": 40.7541,
+        "centroid_lon": -73.1162,
+        "top_zip": "11716",
+        "top_city": "BOHEMIA"
+      },
+      {
+        "label": 66,
+        "establishments": 12,
+        "violations_2025": 199,
+        "centroid_lat": 40.7905,
+        "centroid_lon": -73.4159,
+        "top_zip": "11747",
+        "top_city": "MELVILLE"
+      },
+      {
+        "label": 5,
+        "establishments": 9,
+        "violations_2025": 196,
+        "centroid_lat": 40.9725,
+        "centroid_lon": -72.1497,
+        "top_zip": "11930",
+        "top_city": "AMAGANSETT"
+      },
+      {
+        "label": 104,
+        "establishments": 11,
+        "violations_2025": 195,
+        "centroid_lat": 40.7789,
+        "centroid_lon": -73.2597,
+        "top_zip": "11717",
+        "top_city": "BRENTWOOD"
+      },
+      {
+        "label": 61,
+        "establishments": 17,
+        "violations_2025": 192,
+        "centroid_lat": 40.8623,
+        "centroid_lon": -73.0568,
+        "top_zip": "11784",
+        "top_city": "SELDEN"
+      },
+      {
+        "label": 35,
+        "establishments": 13,
+        "violations_2025": 186,
+        "centroid_lat": 40.8581,
+        "centroid_lon": -73.0972,
+        "top_zip": "11720",
+        "top_city": "CENTEREACH"
+      },
+      {
+        "label": 98,
+        "establishments": 11,
+        "violations_2025": 184,
+        "centroid_lat": 40.9325,
+        "centroid_lon": -73.0311,
+        "top_zip": "11766",
+        "top_city": "MOUNT SINAI"
+      },
+      {
+        "label": 63,
+        "establishments": 8,
+        "violations_2025": 181,
+        "centroid_lat": 40.9444,
+        "centroid_lon": -72.8417,
+        "top_zip": "11792",
+        "top_city": "WADING RIVER"
+      },
+      {
+        "label": 73,
+        "establishments": 15,
+        "violations_2025": 181,
+        "centroid_lat": 40.8772,
+        "centroid_lon": -73.1697,
+        "top_zip": "11780",
+        "top_city": "SAINT JAMES"
+      },
+      {
+        "label": 91,
+        "establishments": 8,
+        "violations_2025": 181,
+        "centroid_lat": 40.7988,
+        "centroid_lon": -73.2489,
+        "top_zip": "11717",
+        "top_city": "BRENTWOOD"
+      },
+      {
+        "label": 117,
+        "establishments": 9,
+        "violations_2025": 179,
+        "centroid_lat": 40.8356,
+        "centroid_lon": -73.0644,
+        "top_zip": "11738",
+        "top_city": "FARMINGVILLE"
+      },
+      {
+        "label": 58,
+        "establishments": 13,
+        "violations_2025": 176,
+        "centroid_lat": 40.9207,
+        "centroid_lon": -73.1292,
+        "top_zip": "11790",
+        "top_city": "STONY BROOK"
+      },
+      {
+        "label": 27,
+        "establishments": 13,
+        "violations_2025": 175,
+        "centroid_lat": 40.8316,
+        "centroid_lon": -73.0303,
+        "top_zip": "11738",
+        "top_city": "FARMINGVILLE"
+      },
+      {
+        "label": 94,
+        "establishments": 14,
+        "violations_2025": 171,
+        "centroid_lat": 40.7573,
+        "centroid_lon": -73.3278,
+        "top_zip": "11729",
+        "top_city": "DEER PARK"
+      },
+      {
+        "label": 79,
+        "establishments": 10,
+        "violations_2025": 170,
+        "centroid_lat": 40.7913,
+        "centroid_lon": -73.2034,
+        "top_zip": "11722",
+        "top_city": "CENTRAL ISLIP"
+      },
+      {
+        "label": 50,
+        "establishments": 16,
+        "violations_2025": 169,
+        "centroid_lat": 40.8676,
+        "centroid_lon": -73.3648,
+        "top_zip": "11740",
+        "top_city": "GREENLAWN"
+      },
+      {
+        "label": 56,
+        "establishments": 9,
+        "violations_2025": 167,
+        "centroid_lat": 40.8362,
+        "centroid_lon": -73.0477,
+        "top_zip": "11738",
+        "top_city": "FARMINGVILLE"
+      },
+      {
+        "label": 111,
+        "establishments": 11,
+        "violations_2025": 167,
+        "centroid_lat": 40.76,
+        "centroid_lon": -73.3129,
+        "top_zip": "11729",
+        "top_city": "DEER PARK"
+      },
+      {
+        "label": 83,
+        "establishments": 7,
+        "violations_2025": 166,
+        "centroid_lat": 40.7396,
+        "centroid_lon": -73.1921,
+        "top_zip": "11730",
+        "top_city": "EAST ISLIP"
+      },
+      {
+        "label": 114,
+        "establishments": 6,
+        "violations_2025": 166,
+        "centroid_lat": 40.9321,
+        "centroid_lon": -72.3172,
+        "top_zip": "11932",
+        "top_city": "BRIDGEHAMPTON"
+      },
+      {
+        "label": 84,
+        "establishments": 9,
+        "violations_2025": 165,
+        "centroid_lat": 40.7337,
+        "centroid_lon": -73.1773,
+        "top_zip": "11730",
+        "top_city": "EAST ISLIP"
+      },
+      {
+        "label": 80,
+        "establishments": 10,
+        "violations_2025": 163,
+        "centroid_lat": 40.767,
+        "centroid_lon": -73.3115,
+        "top_zip": "11729",
+        "top_city": "DEER PARK"
+      },
+      {
+        "label": 49,
+        "establishments": 11,
+        "violations_2025": 158,
+        "centroid_lat": 40.8239,
+        "centroid_lon": -73.2089,
+        "top_zip": "11788",
+        "top_city": "HAUPPAUGE"
+      },
+      {
+        "label": 8,
+        "establishments": 7,
+        "violations_2025": 157,
+        "centroid_lat": 40.9106,
+        "centroid_lon": -72.3533,
+        "top_zip": "11976",
+        "top_city": "WATER MILL"
+      },
+      {
+        "label": 15,
+        "establishments": 14,
+        "violations_2025": 157,
+        "centroid_lat": 40.8998,
+        "centroid_lon": -73.3513,
+        "top_zip": "11768",
+        "top_city": "NORTHPORT"
+      },
+      {
+        "label": 57,
+        "establishments": 6,
+        "violations_2025": 153,
+        "centroid_lat": 40.8743,
+        "centroid_lon": -72.9778,
+        "top_zip": "11727",
+        "top_city": "CORAM"
+      },
+      {
+        "label": 76,
+        "establishments": 6,
+        "violations_2025": 153,
+        "centroid_lat": 40.7493,
+        "centroid_lon": -73.3246,
+        "top_zip": "11703",
+        "top_city": "DEER PARK"
+      },
+      {
+        "label": 26,
+        "establishments": 10,
+        "violations_2025": 152,
+        "centroid_lat": 40.7801,
+        "centroid_lon": -72.8485,
+        "top_zip": "11951",
+        "top_city": "MASTIC BEACH"
+      },
+      {
+        "label": 44,
+        "establishments": 5,
+        "violations_2025": 152,
+        "centroid_lat": 40.9481,
+        "centroid_lon": -72.2469,
+        "top_zip": "11975",
+        "top_city": "WAINSCOTT"
+      },
+      {
+        "label": 41,
+        "establishments": 12,
+        "violations_2025": 149,
+        "centroid_lat": 40.8687,
+        "centroid_lon": -73.0253,
+        "top_zip": "11784",
+        "top_city": "SELDEN"
+      },
+      {
+        "label": 99,
+        "establishments": 14,
+        "violations_2025": 147,
+        "centroid_lat": 40.8256,
+        "centroid_lon": -73.1086,
+        "top_zip": "11779",
+        "top_city": "LAKE RONKONKOMA"
+      },
+      {
+        "label": 95,
+        "establishments": 10,
+        "violations_2025": 146,
+        "centroid_lat": 40.7634,
+        "centroid_lon": -73.3308,
+        "top_zip": "11729",
+        "top_city": "DEER PARK"
+      },
+      {
+        "label": 52,
+        "establishments": 13,
+        "violations_2025": 143,
+        "centroid_lat": 40.8944,
+        "centroid_lon": -73.3373,
+        "top_zip": "11768",
+        "top_city": "NORTHPORT"
+      },
+      {
+        "label": 42,
+        "establishments": 10,
+        "violations_2025": 138,
+        "centroid_lat": 40.9855,
+        "centroid_lon": -72.5386,
+        "top_zip": "11952",
+        "top_city": "MATTITUCK"
+      },
+      {
+        "label": 0,
+        "establishments": 13,
+        "violations_2025": 132,
+        "centroid_lat": 40.8275,
+        "centroid_lon": -73.2012,
+        "top_zip": "11788",
+        "top_city": "HAUPPAUGE"
+      },
+      {
+        "label": 39,
+        "establishments": 5,
+        "violations_2025": 132,
+        "centroid_lat": 40.8671,
+        "centroid_lon": -72.5493,
+        "top_zip": "11946",
+        "top_city": "HAMPTON BAYS"
+      },
+      {
+        "label": 47,
+        "establishments": 11,
+        "violations_2025": 131,
+        "centroid_lat": 40.8283,
+        "centroid_lon": -73.4243,
+        "top_zip": "11743",
+        "top_city": "HUNTINGTON"
+      },
+      {
+        "label": 69,
+        "establishments": 5,
+        "violations_2025": 131,
+        "centroid_lat": 40.866,
+        "centroid_lon": -73.0514,
+        "top_zip": "11784",
+        "top_city": "SELDEN"
+      },
+      {
+        "label": 120,
+        "establishments": 6,
+        "violations_2025": 130,
+        "centroid_lat": 40.8038,
+        "centroid_lon": -72.8547,
+        "top_zip": "11950",
+        "top_city": "MASTIC"
+      },
+      {
+        "label": 51,
+        "establishments": 11,
+        "violations_2025": 129,
+        "centroid_lat": 40.8791,
+        "centroid_lon": -73.4251,
+        "top_zip": "11743",
+        "top_city": "HUNTINGTON"
+      },
+      {
+        "label": 87,
+        "establishments": 9,
+        "violations_2025": 129,
+        "centroid_lat": 40.8019,
+        "centroid_lon": -73.2128,
+        "top_zip": "11722",
+        "top_city": "CENTRAL ISLIP"
+      },
+      {
+        "label": 68,
+        "establishments": 7,
+        "violations_2025": 128,
+        "centroid_lat": 40.9471,
+        "centroid_lon": -72.8947,
+        "top_zip": "11786",
+        "top_city": "SHOREHAM"
+      },
+      {
+        "label": 93,
+        "establishments": 5,
+        "violations_2025": 125,
+        "centroid_lat": 40.7673,
+        "centroid_lon": -73.2111,
+        "top_zip": "11717",
+        "top_city": "BRENTWOOD"
+      },
+      {
+        "label": 105,
+        "establishments": 14,
+        "violations_2025": 125,
+        "centroid_lat": 40.9323,
+        "centroid_lon": -72.6748,
+        "top_zip": "11901",
+        "top_city": "RIVERHEAD"
+      },
+      {
+        "label": 100,
+        "establishments": 9,
+        "violations_2025": 123,
+        "centroid_lat": 40.7867,
+        "centroid_lon": -73.2188,
+        "top_zip": "11722",
+        "top_city": "CENTRAL ISLIP"
+      },
+      {
+        "label": 36,
+        "establishments": 8,
+        "violations_2025": 122,
+        "centroid_lat": 40.9753,
+        "centroid_lon": -72.1414,
+        "top_zip": "11930",
+        "top_city": "AMAGANSETT"
+      },
+      {
+        "label": 106,
+        "establishments": 16,
+        "violations_2025": 121,
+        "centroid_lat": 40.8604,
+        "centroid_lon": -73.0723,
+        "top_zip": "11720",
+        "top_city": "CENTEREACH"
+      },
+      {
+        "label": 108,
+        "establishments": 11,
+        "violations_2025": 121,
+        "centroid_lat": 40.9233,
+        "centroid_lon": -73.0481,
+        "top_zip": "11776",
+        "top_city": "PORT JEFF STATION"
+      },
+      {
+        "label": 38,
+        "establishments": 6,
+        "violations_2025": 120,
+        "centroid_lat": 40.8063,
+        "centroid_lon": -72.8439,
+        "top_zip": "11950",
+        "top_city": "MASTIC"
+      },
+      {
+        "label": 71,
+        "establishments": 14,
+        "violations_2025": 120,
+        "centroid_lat": 40.7283,
+        "centroid_lon": -73.2279,
+        "top_zip": "11706",
+        "top_city": "BAY SHORE"
+      },
+      {
+        "label": 62,
+        "establishments": 5,
+        "violations_2025": 119,
+        "centroid_lat": 40.7998,
+        "centroid_lon": -73.0049,
+        "top_zip": "11763",
+        "top_city": "MEDFORD"
+      },
+      {
+        "label": 115,
+        "establishments": 9,
+        "violations_2025": 119,
+        "centroid_lat": 40.6711,
+        "centroid_lon": -73.4198,
+        "top_zip": "11701",
+        "top_city": "AMITYVILLE"
+      },
+      {
+        "label": 110,
+        "establishments": 5,
+        "violations_2025": 117,
+        "centroid_lat": 40.8166,
+        "centroid_lon": -73.0,
+        "top_zip": "11763",
+        "top_city": "MEDFORD"
+      },
+      {
+        "label": 22,
+        "establishments": 7,
+        "violations_2025": 116,
+        "centroid_lat": 40.8861,
+        "centroid_lon": -73.4176,
+        "top_zip": "11743",
+        "top_city": "HALESITE"
+      },
+      {
+        "label": 82,
+        "establishments": 9,
+        "violations_2025": 116,
+        "centroid_lat": 40.6805,
+        "centroid_lon": -73.36,
+        "top_zip": "11757",
+        "top_city": "LINDENHURST"
+      },
+      {
+        "label": 24,
+        "establishments": 9,
+        "violations_2025": 115,
+        "centroid_lat": 40.8989,
+        "centroid_lon": -73.3303,
+        "top_zip": "11768",
+        "top_city": "NORTHPORT"
+      },
+      {
+        "label": 81,
+        "establishments": 8,
+        "violations_2025": 115,
+        "centroid_lat": 40.7876,
+        "centroid_lon": -73.1296,
+        "top_zip": "11716",
+        "top_city": "BOHEMIA"
+      },
+      {
+        "label": 103,
+        "establishments": 6,
+        "violations_2025": 115,
+        "centroid_lat": 40.8043,
+        "centroid_lon": -73.1797,
+        "top_zip": "11749",
+        "top_city": "ISLANDIA"
+      },
+      {
+        "label": 60,
+        "establishments": 10,
+        "violations_2025": 114,
+        "centroid_lat": 40.8659,
+        "centroid_lon": -73.0353,
+        "top_zip": "11784",
+        "top_city": "SELDEN"
+      },
+      {
+        "label": 43,
+        "establishments": 5,
+        "violations_2025": 113,
+        "centroid_lat": 40.8429,
+        "centroid_lon": -72.5792,
+        "top_zip": "11942",
+        "top_city": "EAST QUOGUE"
+      },
+      {
+        "label": 118,
+        "establishments": 11,
+        "violations_2025": 112,
+        "centroid_lat": 40.8034,
+        "centroid_lon": -72.862,
+        "top_zip": "11967",
+        "top_city": "SHIRLEY"
+      },
+      {
+        "label": 122,
+        "establishments": 7,
+        "violations_2025": 112,
+        "centroid_lat": 40.8301,
+        "centroid_lon": -73.4103,
+        "top_zip": "11746",
+        "top_city": "HUNTINGTON STATION"
+      },
+      {
+        "label": 116,
+        "establishments": 10,
+        "violations_2025": 111,
+        "centroid_lat": 40.8338,
+        "centroid_lon": -73.1487,
+        "top_zip": "11767",
+        "top_city": "NESCONSET"
+      },
+      {
+        "label": 32,
+        "establishments": 6,
+        "violations_2025": 110,
+        "centroid_lat": 40.8599,
+        "centroid_lon": -73.1122,
+        "top_zip": "11755",
+        "top_city": "LAKE GROVE"
+      },
+      {
+        "label": 34,
+        "establishments": 7,
+        "violations_2025": 107,
+        "centroid_lat": 40.8764,
+        "centroid_lon": -72.5299,
+        "top_zip": "11946",
+        "top_city": "HAMPTON BAYS"
+      },
+      {
+        "label": 75,
+        "establishments": 7,
+        "violations_2025": 107,
+        "centroid_lat": 40.8397,
+        "centroid_lon": -73.3147,
+        "top_zip": "11731",
+        "top_city": "EAST NORTHPORT"
+      },
+      {
+        "label": 121,
+        "establishments": 9,
+        "violations_2025": 107,
+        "centroid_lat": 40.7012,
+        "centroid_lon": -73.3817,
+        "top_zip": "11757",
+        "top_city": "LINDENHURST"
+      },
+      {
+        "label": 90,
+        "establishments": 6,
+        "violations_2025": 106,
+        "centroid_lat": 40.7659,
+        "centroid_lon": -73.1738,
+        "top_zip": "11752",
+        "top_city": "ISLIP TERRACE"
+      },
+      {
+        "label": 119,
+        "establishments": 15,
+        "violations_2025": 105,
+        "centroid_lat": 40.8225,
+        "centroid_lon": -73.4112,
+        "top_zip": "11746",
+        "top_city": "HUNTINGTON STATION"
+      },
+      {
+        "label": 123,
+        "establishments": 8,
+        "violations_2025": 104,
+        "centroid_lat": 40.7995,
+        "centroid_lon": -73.4127,
+        "top_zip": "11747",
+        "top_city": "MELVILLE"
+      },
+      {
+        "label": 28,
+        "establishments": 5,
+        "violations_2025": 102,
+        "centroid_lat": 40.8804,
+        "centroid_lon": -72.5155,
+        "top_zip": "11946",
+        "top_city": "HAMPTON BAYS"
+      },
+      {
+        "label": 101,
+        "establishments": 6,
+        "violations_2025": 102,
+        "centroid_lat": 40.7056,
+        "centroid_lon": -73.3477,
+        "top_zip": "11704",
+        "top_city": "WEST BABYLON"
+      },
+      {
+        "label": 113,
+        "establishments": 4,
+        "violations_2025": 102,
+        "centroid_lat": 40.8521,
+        "centroid_lon": -73.1737,
+        "top_zip": "11787",
+        "top_city": "SMITHTOWN"
+      },
+      {
+        "label": 20,
+        "establishments": 5,
+        "violations_2025": 101,
+        "centroid_lat": 40.9682,
+        "centroid_lon": -72.1681,
+        "top_zip": "11937",
+        "top_city": "EAST HAMPTON"
+      },
+      {
+        "label": 55,
+        "establishments": 5,
+        "violations_2025": 101,
+        "centroid_lat": 40.8771,
+        "centroid_lon": -73.1568,
+        "top_zip": "11780",
+        "top_city": "SAINT JAMES"
+      },
+      {
+        "label": 109,
+        "establishments": 6,
+        "violations_2025": 101,
+        "centroid_lat": 40.9173,
+        "centroid_lon": -73.1464,
+        "top_zip": "11790",
+        "top_city": "STONY BROOK"
+      },
+      {
+        "label": 72,
+        "establishments": 9,
+        "violations_2025": 100,
+        "centroid_lat": 40.7625,
+        "centroid_lon": -73.3035,
+        "top_zip": "11729",
+        "top_city": "DEER PARK"
+      },
+      {
+        "label": 77,
+        "establishments": 6,
+        "violations_2025": 100,
+        "centroid_lat": 40.7216,
+        "centroid_lon": -73.3223,
+        "top_zip": "11703",
+        "top_city": "NORTH BABYLON"
+      },
+      {
+        "label": 107,
+        "establishments": 9,
+        "violations_2025": 100,
+        "centroid_lat": 40.9182,
+        "centroid_lon": -73.0535,
+        "top_zip": "11776",
+        "top_city": "PORT JEFFERSON STATION"
+      }
+    ],
+    "noise_establishments": 2110,
+    "eps_m": 300.0,
+    "min_weight": 100
+  },
+  "hdbscan_2025_ge10_violations": {
+    "clusters": [
+      {
+        "label": 24,
+        "establishments": 107,
+        "violations_2025": 2291,
+        "centroid_lat": 40.7925,
+        "centroid_lon": -73.2281,
+        "top_zip": "11717",
+        "top_city": "BRENTWOOD"
+      },
+      {
+        "label": 30,
+        "establishments": 104,
+        "violations_2025": 2119,
+        "centroid_lat": 40.7687,
+        "centroid_lon": -73.0172,
+        "top_zip": "11772",
+        "top_city": "PATCHOGUE"
+      },
+      {
+        "label": 20,
+        "establishments": 92,
+        "violations_2025": 1894,
+        "centroid_lat": 40.8366,
+        "centroid_lon": -73.2955,
+        "top_zip": "11725",
+        "top_city": "COMMACK"
+      },
+      {
+        "label": 27,
+        "establishments": 88,
+        "violations_2025": 1650,
+        "centroid_lat": 40.826,
+        "centroid_lon": -73.0727,
+        "top_zip": "11779",
+        "top_city": "FARMINGVILLE"
+      },
+      {
+        "label": 16,
+        "establishments": 81,
+        "violations_2025": 1571,
+        "centroid_lat": 40.8023,
+        "centroid_lon": -73.4151,
+        "top_zip": "11747",
+        "top_city": "MELVILLE"
+      },
+      {
+        "label": 3,
+        "establishments": 90,
+        "violations_2025": 1544,
+        "centroid_lat": 40.9364,
+        "centroid_lon": -72.6483,
+        "top_zip": "11901",
+        "top_city": "RIVERHEAD"
+      },
+      {
+        "label": 10,
+        "establishments": 64,
+        "violations_2025": 1506,
+        "centroid_lat": 40.8922,
+        "centroid_lon": -72.4,
+        "top_zip": "11968",
+        "top_city": "SOUTHAMPTON"
+      },
+      {
+        "label": 19,
+        "establishments": 77,
+        "violations_2025": 1492,
+        "centroid_lat": 40.6858,
+        "centroid_lon": -73.3833,
+        "top_zip": "11757",
+        "top_city": "LINDENHURST"
+      },
+      {
+        "label": 9,
+        "establishments": 52,
+        "violations_2025": 1427,
+        "centroid_lat": 40.87,
+        "centroid_lon": -72.5363,
+        "top_zip": "11946",
+        "top_city": "HAMPTON BAYS"
+      },
+      {
+        "label": 25,
+        "establishments": 68,
+        "violations_2025": 1396,
+        "centroid_lat": 40.7547,
+        "centroid_lon": -73.3153,
+        "top_zip": "11729",
+        "top_city": "DEER PARK"
+      },
+      {
+        "label": 4,
+        "establishments": 66,
+        "violations_2025": 1370,
+        "centroid_lat": 40.7975,
+        "centroid_lon": -72.8259,
+        "top_zip": "11967",
+        "top_city": "SHIRLEY"
+      },
+      {
+        "label": 17,
+        "establishments": 72,
+        "violations_2025": 1347,
+        "centroid_lat": 40.8732,
+        "centroid_lon": -73.4253,
+        "top_zip": "11743",
+        "top_city": "HUNTINGTON"
+      },
+      {
+        "label": 8,
+        "establishments": 65,
+        "violations_2025": 1346,
+        "centroid_lat": 40.9654,
+        "centroid_lon": -72.1809,
+        "top_zip": "11937",
+        "top_city": "EAST HAMPTON"
+      },
+      {
+        "label": 6,
+        "establishments": 48,
+        "violations_2025": 1271,
+        "centroid_lat": 40.8159,
+        "centroid_lon": -72.6439,
+        "top_zip": "11978",
+        "top_city": "WESTHAMPTON BEACH"
+      },
+      {
+        "label": 0,
+        "establishments": 62,
+        "violations_2025": 1239,
+        "centroid_lat": 41.0456,
+        "centroid_lon": -71.9427,
+        "top_zip": "11954",
+        "top_city": "MONTAUK"
+      },
+      {
+        "label": 15,
+        "establishments": 54,
+        "violations_2025": 1027,
+        "centroid_lat": 40.8818,
+        "centroid_lon": -73.3351,
+        "top_zip": "11731",
+        "top_city": "EAST NORTHPORT"
+      },
+      {
+        "label": 14,
+        "establishments": 54,
+        "violations_2025": 994,
+        "centroid_lat": 40.9332,
+        "centroid_lon": -73.0519,
+        "top_zip": "11777",
+        "top_city": "PORT JEFFERSON"
+      },
+      {
+        "label": 1,
+        "establishments": 63,
+        "violations_2025": 954,
+        "centroid_lat": 41.089,
+        "centroid_lon": -72.3701,
+        "top_zip": "11944",
+        "top_city": "GREENPORT"
+      },
+      {
+        "label": 26,
+        "establishments": 49,
+        "violations_2025": 884,
+        "centroid_lat": 40.8481,
+        "centroid_lon": -73.1759,
+        "top_zip": "11787",
+        "top_city": "SMITHTOWN"
+      },
+      {
+        "label": 21,
+        "establishments": 48,
+        "violations_2025": 811,
+        "centroid_lat": 40.7014,
+        "centroid_lon": -73.3267,
+        "top_zip": "11702",
+        "top_city": "BABYLON"
+      },
+      {
+        "label": 32,
+        "establishments": 42,
+        "violations_2025": 765,
+        "centroid_lat": 40.732,
+        "centroid_lon": -73.1968,
+        "top_zip": "11730",
+        "top_city": "EAST ISLIP"
+      },
+      {
+        "label": 5,
+        "establishments": 34,
+        "violations_2025": 691,
+        "centroid_lat": 41.0001,
+        "centroid_lon": -72.2947,
+        "top_zip": "11963",
+        "top_city": "SAG HARBOR"
+      },
+      {
+        "label": 23,
+        "establishments": 37,
+        "violations_2025": 655,
+        "centroid_lat": 40.7746,
+        "centroid_lon": -73.1145,
+        "top_zip": "11716",
+        "top_city": "BOHEMIA"
+      },
+      {
+        "label": 13,
+        "establishments": 22,
+        "violations_2025": 592,
+        "centroid_lat": 40.9455,
+        "centroid_lon": -72.9746,
+        "top_zip": "11764",
+        "top_city": "MILLER PLACE"
+      },
+      {
+        "label": 31,
+        "establishments": 25,
+        "violations_2025": 529,
+        "centroid_lat": 40.7364,
+        "centroid_lon": -73.0837,
+        "top_zip": "11782",
+        "top_city": "SAYVILLE"
+      },
+      {
+        "label": 12,
+        "establishments": 22,
+        "violations_2025": 502,
+        "centroid_lat": 40.8841,
+        "centroid_lon": -73.2505,
+        "top_zip": "11754",
+        "top_city": "KINGS PARK"
+      },
+      {
+        "label": 28,
+        "establishments": 31,
+        "violations_2025": 499,
+        "centroid_lat": 40.8588,
+        "centroid_lon": -73.0873,
+        "top_zip": "11720",
+        "top_city": "CENTEREACH"
+      },
+      {
+        "label": 11,
+        "establishments": 28,
+        "violations_2025": 498,
+        "centroid_lat": 40.9265,
+        "centroid_lon": -73.1228,
+        "top_zip": "11733",
+        "top_city": "STONY BROOK"
+      },
+      {
+        "label": 2,
+        "establishments": 31,
+        "violations_2025": 497,
+        "centroid_lat": 40.6522,
+        "centroid_lon": -73.1351,
+        "top_zip": "11770",
+        "top_city": "OCEAN BEACH"
+      },
+      {
+        "label": 7,
+        "establishments": 20,
+        "violations_2025": 486,
+        "centroid_lat": 40.9361,
+        "centroid_lon": -72.3074,
+        "top_zip": "11932",
+        "top_city": "BRIDGEHAMPTON"
+      },
+      {
+        "label": 29,
+        "establishments": 25,
+        "violations_2025": 485,
+        "centroid_lat": 40.8651,
+        "centroid_lon": -73.0449,
+        "top_zip": "11784",
+        "top_city": "SELDEN"
+      },
+      {
+        "label": 22,
+        "establishments": 25,
+        "violations_2025": 449,
+        "centroid_lat": 40.8703,
+        "centroid_lon": -73.1248,
+        "top_zip": "11755",
+        "top_city": "LAKE GROVE"
+      },
+      {
+        "label": 33,
+        "establishments": 26,
+        "violations_2025": 411,
+        "centroid_lat": 40.7219,
+        "centroid_lon": -73.2469,
+        "top_zip": "11706",
+        "top_city": "BAY SHORE"
+      },
+      {
+        "label": 18,
+        "establishments": 20,
+        "violations_2025": 345,
+        "centroid_lat": 40.8798,
+        "centroid_lon": -73.1631,
+        "top_zip": "11780",
+        "top_city": "SAINT JAMES"
+      }
+    ],
+    "noise_establishments": 453,
+    "min_cluster_size": 20,
+    "min_samples": 10,
+    "n_establishments": 2245
+  },
+  "zip_rates_2017_2022": {
+    "pooled_rate": 10.793,
+    "n_zips": 97,
+    "top_eb": [
+      {
+        "zip5": "11798",
+        "inspections": 78,
+        "violations": 1132,
+        "rate": 14.513,
+        "eb_rate": 14.352
+      },
+      {
+        "zip5": "11789",
+        "inspections": 21,
+        "violations": 310,
+        "rate": 14.762,
+        "eb_rate": 14.191
+      },
+      {
+        "zip5": "11766",
+        "inspections": 164,
+        "violations": 2333,
+        "rate": 14.226,
+        "eb_rate": 14.153
+      },
+      {
+        "zip5": "11747",
+        "inspections": 347,
+        "violations": 4858,
+        "rate": 14.0,
+        "eb_rate": 13.968
+      },
+      {
+        "zip5": "11790",
+        "inspections": 192,
+        "violations": 2678,
+        "rate": 13.948,
+        "eb_rate": 13.891
+      },
+      {
+        "zip5": "11768",
+        "inspections": 240,
+        "violations": 3293,
+        "rate": 13.721,
+        "eb_rate": 13.678
+      },
+      {
+        "zip5": "11733",
+        "inspections": 181,
+        "violations": 2477,
+        "rate": 13.685,
+        "eb_rate": 13.63
+      },
+      {
+        "zip5": "11754",
+        "inspections": 146,
+        "violations": 1973,
+        "rate": 13.514,
+        "eb_rate": 13.449
+      },
+      {
+        "zip5": "11963",
+        "inspections": 144,
+        "violations": 1944,
+        "rate": 13.5,
+        "eb_rate": 13.435
+      },
+      {
+        "zip5": "11777",
+        "inspections": 198,
+        "violations": 2669,
+        "rate": 13.48,
+        "eb_rate": 13.433
+      }
+    ],
+    "bottom_eb": [
+      {
+        "zip5": "06390",
+        "inspections": 27,
+        "violations": 137,
+        "rate": 5.074,
+        "eb_rate": 5.735
+      },
+      {
+        "zip5": "11933",
+        "inspections": 111,
+        "violations": 709,
+        "rate": 6.387,
+        "eb_rate": 6.523
+      },
+      {
+        "zip5": "11716",
+        "inspections": 177,
+        "violations": 1309,
+        "rate": 7.395,
+        "eb_rate": 7.462
+      },
+      {
+        "zip5": "11794",
+        "inspections": 76,
+        "violations": 570,
+        "rate": 7.5,
+        "eb_rate": 7.646
+      },
+      {
+        "zip5": "11749",
+        "inspections": 69,
+        "violations": 533,
+        "rate": 7.725,
+        "eb_rate": 7.874
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "source_rows": 403729,
+  "zero_violation_markers": 17851,
+  "duplicate_rows_excluded": 41156,
+  "duplicate_rows_by_layer": {
+    "2016": 40990,
+    "2017": 15,
+    "2018": 5,
+    "2019": 4,
+    "2022": 95,
+    "2023": 22,
+    "2024": 24,
+    "2025": 1
+  },
+  "violation_rows_analysis": 344722,
+  "inspections_all": 33913,
+  "inspections_zero_violation": 1829,
+  "establishments": 8268,
+  "establishments_unlinked_key": 2783,
+  "establishments_permit_key": 0,
+  "establishments_with_coords": 3940,
+  "violation_rows_with_coords": 260865,
+  "inspections_with_coords": 24251,
+  "id_name_conflict_ids": 1446,
+  "name_conflict_rows": 112355
+}

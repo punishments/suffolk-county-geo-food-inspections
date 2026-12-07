@@ -1,0 +1,216 @@
+{
+  "share_violations_that_recur_same_section": 0.4734,
+  "est_section_pairs": 171218,
+  "pairs_in_2plus_inspections": 78658,
+  "share_pairs_in_2plus_inspections": 0.4594,
+  "est_category_pairs_in_2plus": 37056,
+  "by_category": [
+    {
+      "category": "Administrative compliance",
+      "violations": 32917,
+      "recurrence_share": 0.406
+    },
+    {
+      "category": "Allergen compliance",
+      "violations": 6787,
+      "recurrence_share": 0.391
+    },
+    {
+      "category": "Chemical safety",
+      "violations": 15466,
+      "recurrence_share": 0.334
+    },
+    {
+      "category": "Cockroaches",
+      "violations": 1544,
+      "recurrence_share": 0.549
+    },
+    {
+      "category": "Cross-contamination",
+      "violations": 8316,
+      "recurrence_share": 0.384
+    },
+    {
+      "category": "Employee hygiene",
+      "violations": 33864,
+      "recurrence_share": 0.509
+    },
+    {
+      "category": "Equipment sanitation",
+      "violations": 86919,
+      "recurrence_share": 0.536
+    },
+    {
+      "category": "Facility maintenance",
+      "violations": 60471,
+      "recurrence_share": 0.465
+    },
+    {
+      "category": "Flies and other insects",
+      "violations": 2161,
+      "recurrence_share": 0.389
+    },
+    {
+      "category": "Food storage",
+      "violations": 32005,
+      "recurrence_share": 0.444
+    },
+    {
+      "category": "Pest prevention",
+      "violations": 3654,
+      "recurrence_share": 0.609
+    },
+    {
+      "category": "Pesticide application",
+      "violations": 134,
+      "recurrence_share": 0.075
+    },
+    {
+      "category": "Rodents",
+      "violations": 1954,
+      "recurrence_share": 0.551
+    },
+    {
+      "category": "Temperature control",
+      "violations": 52005,
+      "recurrence_share": 0.479
+    },
+    {
+      "category": "Unclassified",
+      "violations": 198,
+      "recurrence_share": 0.025
+    },
+    {
+      "category": "Waste management",
+      "violations": 6327,
+      "recurrence_share": 0.427
+    }
+  ],
+  "top_sections": [
+    {
+      "section_norm": "760-1346.1",
+      "violations": 18568,
+      "establishments": 4628
+    },
+    {
+      "section_norm": "760-1332.3",
+      "violations": 18031,
+      "establishments": 5180
+    },
+    {
+      "section_norm": "760-1354.1",
+      "violations": 17329,
+      "establishments": 5074
+    },
+    {
+      "section_norm": "760-1345.1",
+      "violations": 14916,
+      "establishments": 4631
+    },
+    {
+      "section_norm": "760-1360.1",
+      "violations": 13481,
+      "establishments": 4263
+    },
+    {
+      "section_norm": "760-1346.6",
+      "violations": 11890,
+      "establishments": 4229
+    },
+    {
+      "section_norm": "760-1340.6",
+      "violations": 10530,
+      "establishments": 4046
+    },
+    {
+      "section_norm": "760-1334.1",
+      "violations": 9910,
+      "establishments": 3903
+    },
+    {
+      "section_norm": "760-1346.8",
+      "violations": 8973,
+      "establishments": 3711
+    },
+    {
+      "section_norm": "760-1332.2",
+      "violations": 8947,
+      "establishments": 3808
+    },
+    {
+      "section_norm": "760-1346.3.a",
+      "violations": 8638,
+      "establishments": 3472
+    },
+    {
+      "section_norm": "760-1352.1.b",
+      "violations": 8103,
+      "establishments": 3735
+    },
+    {
+      "section_norm": "760-1356.1",
+      "violations": 7247,
+      "establishments": 3049
+    },
+    {
+      "section_norm": "760-1315",
+      "violations": 6762,
+      "establishments": 2926
+    },
+    {
+      "section_norm": "760-1333.9",
+      "violations": 6015,
+      "establishments": 2454
+    },
+    {
+      "section_norm": "700-9",
+      "violations": 5648,
+      "establishments": 3101
+    },
+    {
+      "section_norm": "760-1355.1",
+      "violations": 4908,
+      "establishments": 2565
+    },
+    {
+      "section_norm": "760-1337.1",
+      "violations": 4736,
+      "establishments": 2765
+    },
+    {
+      "section_norm": "760-1352.2.a",
+      "violations": 4599,
+      "establishments": 2535
+    },
+    {
+      "section_norm": "760-1332.1",
+      "violations": 4419,
+      "establishments": 2610
+    },
+    {
+      "section_norm": "760-1333.5",
+      "violations": 4280,
+      "establishments": 2157
+    },
+    {
+      "section_norm": "760-1312",
+      "violations": 4234,
+      "establishments": 2541
+    },
+    {
+      "section_norm": "760-1337.3",
+      "violations": 4187,
+      "establishments": 2569
+    },
+    {
+      "section_norm": "760-1330.1",
+      "violations": 4088,
+      "establishments": 2339
+    },
+    {
+      "section_norm": "760-1334.3",
+      "violations": 4068,
+      "establishments": 2322
+    }
+  ]
+}

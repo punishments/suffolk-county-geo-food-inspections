@@ -1,0 +1,215 @@
+{
+  "pairs_used": 17281,
+  "median_gap_days": 386.0,
+  "tests": 225,
+  "significant_bh_0_05": 195,
+  "top_significant_by_relative_risk": [
+    {
+      "prior": "Pesticide application",
+      "next": "Pesticide application",
+      "n_prior": 70,
+      "p_next_given_prior": 0.0429,
+      "p_next_given_not_prior": 0.0039,
+      "relative_risk": 11.009,
+      "p": 3.020933842045532e-07,
+      "q_bh": 4.3293637863709853e-07
+    },
+    {
+      "prior": "Cockroaches",
+      "next": "Cockroaches",
+      "n_prior": 831,
+      "p_next_given_prior": 0.3093,
+      "p_next_given_not_prior": 0.0333,
+      "relative_risk": 9.301,
+      "p": 2.1798979901989693e-297,
+      "q_bh": 7.006814968496688e-296
+    },
+    {
+      "prior": "Rodents",
+      "next": "Rodents",
+      "n_prior": 1027,
+      "p_next_given_prior": 0.369,
+      "p_next_given_not_prior": 0.0429,
+      "relative_risk": 8.594,
+      "p": 0.0,
+      "q_bh": 0.0
+    },
+    {
+      "prior": "Rodents",
+      "next": "Pesticide application",
+      "n_prior": 1027,
+      "p_next_given_prior": 0.0185,
+      "p_next_given_not_prior": 0.0031,
+      "relative_risk": 5.896,
+      "p": 5.58735775596903e-14,
+      "q_bh": 1.0220776382870177e-13
+    },
+    {
+      "prior": "Flies and other insects",
+      "next": "Flies and other insects",
+      "n_prior": 1066,
+      "p_next_given_prior": 0.1773,
+      "p_next_given_not_prior": 0.0506,
+      "relative_risk": 3.506,
+      "p": 1.662981462986641e-65,
+      "q_bh": 7.961081471744558e-65
+    },
+    {
+      "prior": "Pest prevention",
+      "next": "Pest prevention",
+      "n_prior": 2392,
+      "p_next_given_prior": 0.3528,
+      "p_next_given_not_prior": 0.1038,
+      "relative_risk": 3.4,
+      "p": 2.1912127539064304e-235,
+      "q_bh": 3.79248361253036e-234
+    },
+    {
+      "prior": "Facility maintenance",
+      "next": "Pesticide application",
+      "n_prior": 14420,
+      "p_next_given_prior": 0.0046,
+      "p_next_given_not_prior": 0.0014,
+      "relative_risk": 3.274,
+      "p": 0.014470072963202806,
+      "q_bh": 0.017410515597436532
+    },
+    {
+      "prior": "Waste management",
+      "next": "Waste management",
+      "n_prior": 3723,
+      "p_next_given_prior": 0.4263,
+      "p_next_given_not_prior": 0.1454,
+      "relative_risk": 2.932,
+      "p": 1.7494786671034953e-308,
+      "q_bh": 6.560545001638107e-307
+    },
+    {
+      "prior": "Temperature control",
+      "next": "Cockroaches",
+      "n_prior": 12004,
+      "p_next_given_prior": 0.0581,
+      "p_next_given_not_prior": 0.0201,
+      "relative_risk": 2.895,
+      "p": 7.36527398426232e-28,
+      "q_bh": 1.9966104174205083e-27
+    },
+    {
+      "prior": "Pesticide application",
+      "next": "Rodents",
+      "n_prior": 70,
+      "p_next_given_prior": 0.1571,
+      "p_next_given_not_prior": 0.0619,
+      "relative_risk": 2.537,
+      "p": 0.001007695254992138,
+      "q_bh": 0.0012956081849898916
+    },
+    {
+      "prior": "Employee hygiene",
+      "next": "Cockroaches",
+      "n_prior": 12127,
+      "p_next_given_prior": 0.0567,
+      "p_next_given_not_prior": 0.0225,
+      "relative_risk": 2.521,
+      "p": 1.4716340123013889e-22,
+      "q_bh": 3.4854489765032894e-22
+    },
+    {
+      "prior": "Cross-contamination",
+      "next": "Cross-contamination",
+      "n_prior": 4577,
+      "p_next_given_prior": 0.4241,
+      "p_next_given_not_prior": 0.175,
+      "relative_risk": 2.424,
+      "p": 3.1946596999513545e-250,
+      "q_bh": 7.187984324890547e-249
+    },
+    {
+      "prior": "Allergen compliance",
+      "next": "Allergen compliance",
+      "n_prior": 3743,
+      "p_next_given_prior": 0.5017,
+      "p_next_given_not_prior": 0.2107,
+      "relative_risk": 2.382,
+      "p": 9.7316194121566e-274,
+      "q_bh": 2.7370179596690437e-272
+    },
+    {
+      "prior": "Equipment sanitation",
+      "next": "Cockroaches",
+      "n_prior": 15512,
+      "p_next_given_prior": 0.0494,
+      "p_next_given_not_prior": 0.0209,
+      "relative_risk": 2.364,
+      "p": 6.747525092625264e-08,
+      "q_bh": 9.922831018566564e-08
+    },
+    {
+      "prior": "Equipment sanitation",
+      "next": "Pest prevention",
+      "n_prior": 15512,
+      "p_next_given_prior": 0.1467,
+      "p_next_given_not_prior": 0.0644,
+      "relative_risk": 2.276,
+      "p": 2.2645355208789235e-21,
+      "q_bh": 4.9952989431152724e-21
+    },
+    {
+      "prior": "Facility maintenance",
+      "next": "Cockroaches",
+      "n_prior": 14420,
+      "p_next_given_prior": 0.051,
+      "p_next_given_not_prior": 0.0238,
+      "relative_risk": 2.147,
+      "p": 2.5037549063959077e-10,
+      "q_bh": 4.0822090865150673e-10
+    },
+    {
+      "prior": "Food storage",
+      "next": "Cockroaches",
+      "n_prior": 10956,
+      "p_next_given_prior": 0.0578,
+      "p_next_given_not_prior": 0.027,
+      "relative_risk": 2.137,
+      "p": 2.4070940053770012e-20,
+      "q_bh": 5.10939765292288e-20
+    },
+    {
+      "prior": "Chemical safety",
+      "next": "Pesticide application",
+      "n_prior": 6482,
+      "p_next_given_prior": 0.006,
+      "p_next_given_not_prior": 0.0029,
+      "relative_risk": 2.096,
+      "p": 0.0016193610384059233,
+      "q_bh": 0.0020585097945838007
+    },
+    {
+      "prior": "Temperature control",
+      "next": "Temperature control",
+      "n_prior": 12004,
+      "p_next_given_prior": 0.8161,
+      "p_next_given_not_prior": 0.3964,
+      "relative_risk": 2.058,
+      "p": 0.0,
+      "q_bh": 0.0
+    },
+    {
+      "prior": "Temperature control",
+      "next": "Pest prevention",
+      "n_prior": 12004,
+      "p_next_given_prior": 0.1639,
+      "p_next_given_not_prior": 0.08,
+      "relative_risk": 2.049,
+      "p": 5.116821566325671e-49,
+      "q_bh": 1.8873522170873378e-48
+    }
+  ],
+  "minor_to_core_proxy": {
+    "n_inspection_pairs": 17281,
+    "p_core_next_given_minor_prior": 0.872,
+    "p_core_next_given_no_minor_prior": 0.7054,
+    "relative_risk": 1.236,
+    "p": 4.361992787692084e-68
+  }
+}

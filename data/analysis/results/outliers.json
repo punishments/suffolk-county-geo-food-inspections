@@ -1,0 +1,158 @@
+{
+  "robust_center": 11.0,
+  "robust_scale_mad": 6.52,
+  "top_establishments_by_robust_z": [
+    {
+      "establishment_id": "FA0002125",
+      "inspections": 4,
+      "mean_viol": 34.75,
+      "total": 139,
+      "robust_z": 3.64,
+      "name": "SUKI ZUKI OF THE HAMPTONS"
+    },
+    {
+      "establishment_id": "FA0000189",
+      "inspections": 4,
+      "mean_viol": 31.0,
+      "total": 124,
+      "robust_z": 3.07,
+      "name": "NISEN SUSHI"
+    },
+    {
+      "establishment_id": "FA0001023",
+      "inspections": 7,
+      "mean_viol": 28.857142857142858,
+      "total": 202,
+      "robust_z": 2.74,
+      "name": "BAGEL BASKET CAFE"
+    },
+    {
+      "establishment_id": "FA0004132",
+      "inspections": 5,
+      "mean_viol": 28.4,
+      "total": 142,
+      "robust_z": 2.67,
+      "name": "SHOW WIN FINE JAPANESE CUISINE FUSION"
+    },
+    {
+      "establishment_id": "FA0002038",
+      "inspections": 5,
+      "mean_viol": 28.2,
+      "total": 141,
+      "robust_z": 2.64,
+      "name": "THE WHALES TALE"
+    },
+    {
+      "establishment_id": "FA0002137",
+      "inspections": 7,
+      "mean_viol": 28.0,
+      "total": 196,
+      "robust_z": 2.61,
+      "name": "ROCKY POINT ALE HOUSE"
+    },
+    {
+      "establishment_id": "FA0000445",
+      "inspections": 7,
+      "mean_viol": 27.571428571428573,
+      "total": 193,
+      "robust_z": 2.54,
+      "name": "SPICY HOME TASTY 2"
+    },
+    {
+      "establishment_id": "FA0001309",
+      "inspections": 5,
+      "mean_viol": 27.2,
+      "total": 136,
+      "robust_z": 2.48,
+      "name": "CAFE SPIGA"
+    },
+    {
+      "establishment_id": "FA0000629",
+      "inspections": 8,
+      "mean_viol": 27.125,
+      "total": 217,
+      "robust_z": 2.47,
+      "name": "BUCKLEYS INN BETWEEN"
+    },
+    {
+      "establishment_id": "FA0006233",
+      "inspections": 9,
+      "mean_viol": 27.11111111111111,
+      "total": 244,
+      "robust_z": 2.47,
+      "name": "TONYS FUSION EXPRESS"
+    }
+  ],
+  "most_violations_single_inspection": [
+    {
+      "establishment_id": "FA0000596",
+      "inspection_date": "2021-09-21",
+      "n_violations": 60,
+      "name_norm": "EL RODEO TACO",
+      "address_norm": "2212 MIDDLE COUNTRY RD"
+    },
+    {
+      "establishment_id": "FA0000165",
+      "inspection_date": "2018-08-09",
+      "n_violations": 46,
+      "name_norm": "OLD STOVE PUB",
+      "address_norm": "3516 MONTAUK HWY"
+    },
+    {
+      "establishment_id": "FA0000648",
+      "inspection_date": "2024-07-23",
+      "n_violations": 44,
+      "name_norm": "BAGEL BUDDIES",
+      "address_norm": "6278 RT 25A"
+    },
+    {
+      "establishment_id": "FA0006233",
+      "inspection_date": "2018-03-04",
+      "n_violations": 43,
+      "name_norm": "TONYS FUSION EXPRESS",
+      "address_norm": "1 MONTAUK HWY"
+    },
+    {
+      "establishment_id": "FA0002839",
+      "inspection_date": "2025-04-24",
+      "n_violations": 43,
+      "name_norm": "DELI DELIGHT",
+      "address_norm": "615 MONTAUK HWY"
+    },
+    {
+      "establishment_id": "FA0006216",
+      "inspection_date": "2024-08-02",
+      "n_violations": 42,
+      "name_norm": "75 MAIN",
+      "address_norm": "75 MAIN ST"
+    },
+    {
+      "establishment_id": "FA0003129",
+      "inspection_date": "2025-03-31",
+      "n_violations": 42,
+      "name_norm": "PIZZA PLACE",
+      "address_norm": "2123 MONTAUK HWY"
+    },
+    {
+      "establishment_id": "FA0003136",
+      "inspection_date": "2024-09-27",
+      "n_violations": 42,
+      "name_norm": "MICKEY BS DELI AND BAKERY",
+      "address_norm": "173 SAG HARBOR TPKE"
+    },
+    {
+      "establishment_id": "FA0000445",
+      "inspection_date": "2018-07-24",
+      "n_violations": 42,
+      "name_norm": "TOFU JADE GARDEN",
+      "address_norm": "1260 WAVERLY AVE"
+    },
+    {
+      "establishment_id": "FA0002191",
+      "inspection_date": "2025-10-16",
+      "n_violations": 42,
+      "name_norm": "MELROSE EAST RESTAURANT AND PIZZA",
+      "address_norm": "801 COUNTY RD 39 RD"
+    }
+  ]
+}

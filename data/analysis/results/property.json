@@ -1,0 +1,69 @@
+{
+  "addresses_with_2plus_establishments": 1547,
+  "addresses_total": 6050,
+  "sequential_predecessor_successor_pairs": 1906,
+  "pairs_with_rates": 147,
+  "spearman_rho_pred_vs_succ_rate": 0.511,
+  "spearman_p": 3.757810563501192e-11,
+  "median_rate_predecessor": 9.75,
+  "median_rate_successor": 7.0,
+  "wilcoxon_p": 0.00010453853292026427,
+  "examples": [
+    {
+      "address": "158 MAIN ST",
+      "pred_name": "GUILD HALL",
+      "succ_name": "GUILD HALL OF EAST HAMPTON",
+      "pred_rate": 4.0,
+      "succ_rate": 2.5
+    },
+    {
+      "address": "100 NICOLLS RD",
+      "pred_name": "FARMERS FRIDGE SBU TABLER CENTER",
+      "succ_name": "FARMERS FRIDGE SBU MELVILLE LIBRARY",
+      "pred_rate": 0.0,
+      "succ_rate": 0.0
+    },
+    {
+      "address": "1 VANDERBILT MOTOR PKWY",
+      "pred_name": "BONWIT INN",
+      "succ_name": "LIMANI GRILLE",
+      "pred_rate": 19.0,
+      "succ_rate": 14.75
+    },
+    {
+      "address": "160 WALT WHITMAN RD",
+      "pred_name": "BELLA DAIRY FARMS",
+      "succ_name": "SWEETGREEN",
+      "pred_rate": 1.0,
+      "succ_rate": 4.0
+    },
+    {
+      "address": "160 WALT WHITMAN RD",
+      "pred_name": "BELLA DAIRY FARMS",
+      "succ_name": "BUBBLE BEAR TEA",
+      "pred_rate": 1.0,
+      "succ_rate": 6.5
+    },
+    {
+      "address": "239 MONTAUK HWY",
+      "pred_name": "HAMPTONS ARISTOCRAT",
+      "succ_name": "MAZZUS CATERING",
+      "pred_rate": 3.0,
+      "succ_rate": 0.0
+    },
+    {
+      "address": "252 MONTAUK HWY",
+      "pred_name": "SULYS SMOOTHIES",
+      "succ_name": "FAMILIA BAKERY",
+      "pred_rate": 4.0,
+      "succ_rate": 10.75
+    },
+    {
+      "address": "1245 MIDDLE COUNTRY RD",
+      "pred_name": "MIAS ICE CREAM KITCHEN",
+      "succ_name": "HOLY COW RESTAURANT",
+      "pred_rate": 5.5,
+      "succ_rate": 12.0
+    }
+  ]
+}

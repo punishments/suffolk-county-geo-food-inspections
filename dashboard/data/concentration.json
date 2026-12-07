@@ -1,0 +1,110 @@
+{
+  "establishments_with_violations": 7516,
+  "total_violations": 344722,
+  "gini": 0.514,
+  "top1pct_share": 0.042,
+  "top10pct_share": 0.294,
+  "top20pct_share": 0.503,
+  "median_violations_per_establishment": 34.0,
+  "max_violations_establishment": 296,
+  "top15": [
+    {
+      "establishment_id": "FA0003797",
+      "violations": 296,
+      "name": "PEPPERONIS"
+    },
+    {
+      "establishment_id": "FA0000402",
+      "violations": 276,
+      "name": "FIRESIDE DELI HUNTINGTON"
+    },
+    {
+      "establishment_id": "FA0000463",
+      "violations": 254,
+      "name": "GREEN TEA RESTAURANT"
+    },
+    {
+      "establishment_id": "FA0006233",
+      "violations": 253,
+      "name": "TONYS FUSION EXPRESS"
+    },
+    {
+      "establishment_id": "FA0002839",
+      "violations": 252,
+      "name": "DELI DELIGHT"
+    },
+    {
+      "establishment_id": "FA0007188",
+      "violations": 251,
+      "name": "HIBACHI GRILL SUPREME BUFFET"
+    },
+    {
+      "establishment_id": "FA0000432",
+      "violations": 249,
+      "name": "DICKS DELICATESSEN"
+    },
+    {
+      "establishment_id": "FA0004112",
+      "violations": 239,
+      "name": "CARMANS RIVER DELI"
+    },
+    {
+      "establishment_id": "FA0004654",
+      "violations": 238,
+      "name": "EAST NORTHPORT BAGEL CAFE"
+    },
+    {
+      "establishment_id": "FA0003515",
+      "violations": 225,
+      "name": "GOLDEN GLOBE DINER"
+    },
+    {
+      "establishment_id": "FA0000629",
+      "violations": 224,
+      "name": "BUCKLEYS INN BETWEEN"
+    },
+    {
+      "establishment_id": "FA0006216",
+      "violations": 215,
+      "name": "75 MAIN"
+    },
+    {
+      "establishment_id": "FA0000162",
+      "violations": 215,
+      "name": "GUAVA TROPICAL"
+    },
+    {
+      "establishment_id": "FA0004098",
+      "violations": 213,
+      "name": "CORAM DINER"
+    },
+    {
+      "establishment_id": "FA0000165",
+      "violations": 210,
+      "name": "OLD STOVE PUB"
+    }
+  ],
+  "lorenz_sample": [
+    0.0009,
+    0.1667,
+    0.2945,
+    0.4049,
+    0.5028,
+    0.5898,
+    0.6666,
+    0.7336,
+    0.791,
+    0.8397,
+    0.8805,
+    0.9137,
+    0.9406,
+    0.9607,
+    0.9744,
+    0.9836,
+    0.9898,
+    0.994,
+    0.997,
+    0.9989,
+    1.0
+  ]
+}

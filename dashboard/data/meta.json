@@ -1,0 +1,74 @@
+{
+ "grid": {
+  "crs": "EPSG:32618",
+  "x0": 626428.4318174282,
+  "y0": 4495717.470501015,
+  "x1": 765678.4318174282,
+  "y1": 4575967.470501015,
+  "cell_m": 250.0,
+  "nx": 557,
+  "ny": 321,
+  "corners_lonlat_nw_ne_se_sw": [
+   [
+    -73.489288,
+    41.325275
+   ],
+   [
+    -71.827174,
+    41.291441
+   ],
+   [
+    -71.861552,
+    40.569619
+   ],
+   [
+    -73.505682,
+    40.602609
+   ]
+  ]
+ },
+ "service_urls": {
+  "2016": "https://services.arcgis.com/JsDD4qdG5r2a7hR5/ArcGIS/rest/services/Restaurant_Violation_Details_2016/FeatureServer",
+  "2017": "https://services.arcgis.com/JsDD4qdG5r2a7hR5/ArcGIS/rest/services/RestaurantViolation2017/FeatureServer",
+  "2018": "https://services.arcgis.com/JsDD4qdG5r2a7hR5/ArcGIS/rest/services/RestaurantViolations2018/FeatureServer",
+  "2019": "https://services.arcgis.com/JsDD4qdG5r2a7hR5/ArcGIS/rest/services/RestaurantViolation2019/FeatureServer",
+  "2020": "https://services.arcgis.com/JsDD4qdG5r2a7hR5/ArcGIS/rest/services/RestaurantViolations2020/FeatureServer",
+  "2021": "https://services.arcgis.com/JsDD4qdG5r2a7hR5/ArcGIS/rest/services/Restaurant_Violations_2021/FeatureServer",
+  "2022": "https://services.arcgis.com/JsDD4qdG5r2a7hR5/ArcGIS/rest/services/Restaurant_Violations_2022/FeatureServer",
+  "2023": "https://services.arcgis.com/JsDD4qdG5r2a7hR5/ArcGIS/rest/services/Restaurant_Violations_2023/FeatureServer",
+  "2024": "https://services.arcgis.com/JsDD4qdG5r2a7hR5/ArcGIS/rest/services/RestaurantViolations2024/FeatureServer",
+  "2025": "https://services.arcgis.com/JsDD4qdG5r2a7hR5/ArcGIS/rest/services/RestaurantViolations2025/FeatureServer"
+ },
+ "inspections_total": 33913,
+ "map_item": "https://www.arcgis.com/home/item.html?id=a3663c06871e422b9ba6f972bb54a332",
+ "categories": [
+  "Equipment sanitation",
+  "Facility maintenance",
+  "Temperature control",
+  "Employee hygiene",
+  "Administrative compliance",
+  "Food storage",
+  "Chemical safety",
+  "Cross-contamination",
+  "Allergen compliance",
+  "Waste management",
+  "Pest prevention",
+  "Flies and other insects",
+  "Rodents",
+  "Cockroaches",
+  "Pesticide application",
+  "Unclassified"
+ ],
+ "pest_classes": [
+  "observed_pest_activity",
+  "conducive_condition",
+  "preventive_deficiency",
+  "pesticide_misuse"
+ ],
+ "epoch": "2011-01-01",
+ "points": 260865,
+ "establishments": 8268,
+ "inspections_with_coords": 24251,
+ "text_buckets": 64,
+ "generated_from": "data/analysis (see pipeline/*.py)"
+}

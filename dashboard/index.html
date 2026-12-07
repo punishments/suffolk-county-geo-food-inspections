@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Geography of Food Safety | Suffolk County restaurant violations</title>
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <div>
+      <p class="kicker">Suffolk County, New York · Restaurant inspection violations</p>
+      <h1>The Geography of Food Safety</h1>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Dashboard sections">
+      <button role="tab" class="tab is-active" data-tab="map" aria-selected="true">Map</button>
+      <button role="tab" class="tab" data-tab="overview" aria-selected="false">Overview</button>
+      <button role="tab" class="tab" data-tab="temporal" aria-selected="false">Temporal</button>
+      <button role="tab" class="tab" data-tab="relations" aria-selected="false">Relationships</button>
+      <button role="tab" class="tab" data-tab="establishments" aria-selected="false">Establishments</button>
+      <button role="tab" class="tab" data-tab="findings" aria-selected="false">Findings</button>
+      <button role="tab" class="tab" data-tab="method" aria-selected="false">Data &amp; method</button>
+    </nav>
+  </div>
+</header>
+
+<div id="loading" class="loading" role="status">Loading standardized data…</div>
+
+<!-- ============ MAP TAB ============ -->
+<main id="panel-map" class="panel is-active" role="tabpanel">
+  <aside class="controls" aria-label="Filters">
+    <section class="ctl-group">
+      <h2>Time scope</h2>
+      <div class="chips" id="year-chips"></div>
+      <div class="row-btns">
+        <button type="button" id="btn-latest" class="btn">Latest year</button>
+        <button type="button" id="btn-all" class="btn">All years</button>
+        <button type="button" id="btn-2017-22" class="btn">2017–2022</button>
+      </div>
+      <label class="check"><input type="checkbox" id="use-range"> Custom date range</label>
+      <div class="range" id="range-box" hidden>
+        <label>From <input type="date" id="date-from"></label>
+        <label>To <input type="date" id="date-to"></label>
+      </div>
+      <label class="check"><input type="checkbox" id="compare-toggle"> Side-by-side comparison</label>
+      <div class="compare" id="compare-box" hidden>
+        <label>Left map year <select id="cmp-a"></select></label>
+        <label>Right map year <select id="cmp-b"></select></label>
+        <p class="note">Both maps share one colour scale so intensities are comparable.</p>
+      </div>
+      <div class="anim">
+        <button type="button" id="btn-play" class="btn btn-primary" aria-pressed="false">▶ Animate by month</button>
+        <input type="range" id="anim-speed" min="150" max="1200" step="50" value="500" aria-label="Animation speed (ms per month)">
+        <span id="anim-label" class="mono"></span>
+      </div>
+    </section>
+
+    <section class="ctl-group">
+      <h2>Place</h2>
+      <label>Municipality <select id="sel-city"></select></label>
+      <label>ZIP code <select id="sel-zip"></select></label>
+      <label>Establishment <input id="sel-est" list="est-list" placeholder="Type a name…"></label>
+      <datalist id="est-list"></datalist>
+      <button type="button" id="btn-clear-est" class="btn btn-quiet">Clear establishment</button>
+    </section>
+
+    <section class="ctl-group">
+      <h2>Violation categories</h2>
+      <div class="row-btns"><button type="button" id="cat-all" class="btn btn-quiet">All</button><button type="button" id="cat-none" class="btn btn-quiet">None</button></div>
+      <div id="cat-list" class="cat-list"></div>
+      <h3>Pest-related subtypes</h3>
+      <div id="pest-list" class="cat-list"></div>
+      <label class="check"><input type="checkbox" id="recurring-only"> Recurring violations only</label>
+    </section>
+
+    <section class="ctl-group">
+      <h2>Density</h2>
+      <label>Metric
+        <select id="sel-mode">
+          <option value="raw">Raw violation density</option>
+          <option value="unique">Unique affected establishments</option>
+          <option value="recurring">Recurring violation density</option>
+          <option value="exposure">Violations per inspection (exposure-normalised)</option>
+        </select>
+      </label>
+      <p class="note" id="mode-note"></p>
+      <label>Kernel bandwidth <output id="bw-out" class="mono">500 m</output>
+        <input type="range" id="bw" min="100" max="2000" step="50" value="500">
+      </label>
+      <p class="note">Gaussian kernel, standard deviation in metres (UTM 18N). Cell size 250 m.</p>
+      <label class="check"><input type="checkbox" id="show-est" checked> Establishment markers</label>
+      <label class="check disabled"><input type="checkbox" disabled> Severity weighting — unavailable: source has no authoritative severity field</label>
+    </section>
+
+    <section class="ctl-group downloads">
+      <h2>Export</h2>
+      <button type="button" id="dl-viol" class="btn">Filtered violations (CSV)</button>
+      <button type="button" id="dl-est" class="btn">Establishments in view (CSV)</button>
+      <button type="button" id="dl-png" class="btn">Map image (PNG)</button>
+      <button type="button" id="btn-reset" class="btn btn-quiet">Reset filters</button>
+    </section>
+  </aside>
+
+  <section class="stage">
+    <div class="summary" id="summary" aria-live="polite"></div>
+    <div class="maps" id="maps">
+      <div class="map-wrap" id="wrap-a">
+        <div class="map-title" id="title-a"></div>
+        <div class="map" id="map-a"></div>
+      </div>
+      <div class="map-wrap" id="wrap-b" hidden>
+        <div class="map-title" id="title-b"></div>
+        <div class="map" id="map-b"></div>
+      </div>
+    </div>
+    <div class="legend" id="legend" aria-label="Legend"></div>
+    <p class="note">Map: CARTO light basemap (© OpenStreetMap contributors, © CARTO) and Suffolk County boundary from the ArcGIS layer. Coordinates exist only for establishments that appear in the 2025 geometry layer; see <a href="#" data-goto="method">Data &amp; method</a>.</p>
+  </section>
+
+  <div class="hidden-canvases" aria-hidden="true">
+    <canvas id="kde-canvas-a"></canvas><canvas id="kde-canvas-b"></canvas>
+  </div>
+</main>
+
+<!-- ============ OVERVIEW ============ -->
+<main id="panel-overview" class="panel" role="tabpanel">
+  <p class="panel-intro" id="overview-intro">Counts follow the filters on the Map tab (time, place, categories).</p>
+  <div class="grid-2">
+    <section class="card"><h2>Violations and inspections by year</h2><div id="ov-years"></div></section>
+    <section class="card"><h2>Category distribution</h2><div id="ov-cats"></div></section>
+  </div>
+  <div class="grid-2">
+    <section class="card"><h2>Recurrence</h2><div id="ov-recur"></div></section>
+    <section class="card"><h2>Most-cited code sections</h2><div id="ov-sections"></div></section>
+  </div>
+  <section class="card"><h2>Coverage</h2><div id="ov-coverage"></div></section>
+</main>
+
+<!-- ============ TEMPORAL ============ -->
+<main id="panel-temporal" class="panel" role="tabpanel">
+  <p class="panel-intro">Monthly counts respond to the Map-tab filters. Seasonal indices and persistence statistics are computed on the full dataset.</p>
+  <section class="card"><h2>Monthly violations, with 3-month rolling mean</h2><div id="tp-monthly"></div></section>
+  <div class="grid-2">
+    <section class="card"><h2>Seasonal index (violations)</h2><div id="tp-season"></div>
+      <p class="note">Index 1.00 = average month. Pooled over 2017–2022 and 2024–2025 (2023 ends 31 Oct; excluded from seasonality).</p></section>
+    <section class="card"><h2>Share of violations by category and year</h2><div id="tp-heat"></div></section>
+  </div>
+  <section class="card"><h2>Hotspot persistence (Gi* cells significant at FDR 0.05)</h2><div id="tp-hot"></div>
+    <p class="note">Survivorship caveat: only establishments present in 2025 have coordinates.</p></section>
+  <section class="card"><h2>Unusual months</h2><div id="tp-anom"></div></section>
+</main>
+
+<!-- ============ RELATIONSHIPS ============ -->
+<main id="panel-relations" class="panel" role="tabpanel">
+  <p class="panel-intro">Computed on the full deduplicated dataset (2017–2025). Associations are not causal.</p>
+  <div class="grid-2">
+    <section class="card"><h2>Co-occurrence correlation (φ) between categories</h2><div id="rel-phi"></div></section>
+    <section class="card"><h2>Association rules (pairs, ranked by lift)</h2><div id="rel-rules"></div></section>
+  </div>
+  <div class="grid-2">
+    <section class="card"><h2>Sequential transitions between consecutive inspections</h2><div id="rel-seq"></div></section>
+    <section class="card"><h2>Chains and independents</h2><div id="rel-chains"></div></section>
+  </div>
+</main>
+
+<!-- ============ ESTABLISHMENTS ============ -->
+<main id="panel-establishments" class="panel" role="tabpanel">
+  <p class="panel-intro">Search and filter every resolved establishment. Select a row to open its inspection history with original violation text. No restaurant safety score is computed.</p>
+  <div class="explorer-bar">
+    <input id="ex-search" type="search" placeholder="Search name or address…" aria-label="Search establishments">
+    <select id="ex-city" aria-label="Municipality filter"></select>
+    <select id="ex-sort" aria-label="Sort order">
+      <option value="viol">Most violations</option>
+      <option value="rec">Most recurring violations</option>
+      <option value="insp">Most inspections</option>
+      <option value="name">Name A–Z</option>
+    </select>
+    <span id="ex-count" class="mono"></span>
+  </div>
+  <div class="ex-layout">
+    <div class="ex-table-wrap"><table class="ex-table" id="ex-table"><thead><tr>
+      <th>Establishment</th><th>Address</th><th>Municipality</th><th>Inspections</th><th>Violations</th><th>Recurring</th><th>Years</th><th>Data flags</th>
+    </tr></thead><tbody></tbody></table>
+    <button type="button" id="ex-more" class="btn">Show more</button></div>
+    <aside class="ex-detail" id="ex-detail" aria-live="polite"><p class="note">Select an establishment to see its history.</p></aside>
+  </div>
+</main>
+
+<!-- ============ FINDINGS ============ -->
+<main id="panel-findings" class="panel" role="tabpanel">
+  <p class="panel-intro">Each finding states its evidence, magnitude, uncertainty, alternative explanations and limitations. "Open in map" applies the matching filters.</p>
+  <div id="findings"></div>
+</main>
+
+<!-- ============ METHOD ============ -->
+<main id="panel-method" class="panel" role="tabpanel">
+  <p class="panel-intro">Source coverage, validation results, transformation rules, classification method and analytical limits.</p>
+  <div id="method"></div>
+</main>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script src="js/kde.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

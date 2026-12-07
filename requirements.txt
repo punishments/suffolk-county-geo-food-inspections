@@ -1,0 +1,9 @@
+pandas
+numpy
+pyarrow
+scipy
+scikit-learn
+statsmodels
+pyproj
+shapely
+pytest

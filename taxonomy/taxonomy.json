@@ -1,0 +1,57 @@
+{
+  "version": "1.0",
+  "description": "Rule-based violation taxonomy. Priority: (1) section rules from regulatory citation, (2) keyword fallback on regulatory description, (3) narrative-only evidence. Pest subtype overlay applied to pest-related rows. Extend by adding section_rules or keyword_rules; first match wins for section_rules.",
+  "categories": [
+    "Rodents", "Cockroaches", "Flies and other insects", "Pest prevention", "Pesticide application",
+    "Temperature control", "Employee hygiene", "Cross-contamination", "Food storage",
+    "Equipment sanitation", "Facility maintenance", "Waste management", "Chemical safety",
+    "Allergen compliance", "Administrative compliance", "Unclassified"
+  ],
+  "section_rules": [
+    ["^760-1356", "Pest prevention"],
+    ["^760-1346", "Equipment sanitation"],
+    ["^760-1345", "Equipment sanitation"],
+    ["^760-1321|^760-1332|^760-1333|^760-1330\\.6", "Temperature control"],
+    ["^760-1330\\.1$", "Cross-contamination"],
+    ["^760-1330\\.(2|4|5)$|^760-1315|^760-1334|^760-1319", "Food storage"],
+    ["^760-1335\\.2$|^760-1341|^760-1354|^760-1365|^760-1340\\.(4|5)$", "Employee hygiene"],
+    ["^760-1335", "Cross-contamination"],
+    ["^760-1337", "Chemical safety"],
+    ["^760-1340", "Administrative compliance"],
+    ["^760-1355", "Waste management"],
+    ["^760-1302|^760-1304|^760-1311|^760-135[0-3]|^760-136[0-4]", "Facility maintenance"],
+    ["^760-1303|^760-1305|^760-1312|^760-1318|^760-1366", "Administrative compliance"],
+    ["^700-9$", "Allergen compliance"],
+    ["^700-15|^558-|^3000|^1102", "Administrative compliance"]
+  ],
+  "keyword_rules": [
+    ["Cockroaches", ["roach"]],
+    ["Rodents", ["rodent", "\\bmice\\b", "\\bmouse\\b", "\\brats?\\b"]],
+    ["Flies and other insects", ["\\bfl(y|ies)\\b", "insect", "\\bgnat", "\\bmoth", "\\bmosquito", "\\bbeetle", "\\bwasp", "\\bmaggot", "\\blarva"]],
+    ["Pesticide application", ["pesticide", "insecticide", "rodenticide", "fumigant", "bait station"]],
+    ["Pest prevention", ["\\bpests?\\b", "vermin", "pest-?proof", "harborage", "insect control", "rodent control", "pest control", "outer openings"]],
+    ["Allergen compliance", ["allerg", "gluten", "sesame", "peanut"]],
+    ["Chemical safety", ["poisonous", "toxic", "chemical", "detergent", "cleaning compound", "\\bmsds\\b"]],
+    ["Temperature control", ["temperature", "degrees", "thermometer", "refrigerat", "cold holding", "hot holding", "cooling", "reheat", "\\bcook"]],
+    ["Waste management", ["garbage", "refuse", "\\bwaste\\b", "\\btrash", "dumpster", "grease trap", "recycl", "disposal", "receptacle"]],
+    ["Employee hygiene", ["employee", "hand ?wash", "\\bgloves?\\b", "hair restraint", "personal cleanliness", "jewelry", "illness", "food handler", "smok", "fingernail"]],
+    ["Cross-contamination", ["cross[- ]?contamin", "splash", "raw animal", "raw (meat|poultry|fish|seafood)", "separat", "contaminat"]],
+    ["Equipment sanitation", ["sanitiz", "cleanable", "utensil", "food[- ]contact", "wiping cloth", "dishwash", "equipment"]],
+    ["Food storage", ["\\bstor(e|ed|age|ing)\\b", "shelv", "\\brack", "above the floor", "date mark", "\\blabel", "covered", "original container", "adulterat", "container"]],
+    ["Facility maintenance", ["repair", "maintain", "\\bfloors?\\b", "\\bwalls?\\b", "ceiling", "plumb", "sewage", "lighting", "ventilat", "toilet", "\\bsink", "\\bleak", "\\bdoors?\\b", "window", "screen", "construct", "insulat", "water supply", "potable", "backflow", "drain"]],
+    ["Administrative compliance", ["permit", "certificat", "certified", "posted", "licen[cs]e", "\\breport", "records?", "\\bplan\\b", "haccp", "variance", "submit", "notif", "inspection", "documentation", "training", "person in charge"]]
+  ],
+  "pest_evidence_patterns": {
+    "_note": "Applied to UPPERCASE narrative only (case-sensitive) so regulatory wording such as 'insects, rodents' does not count as observed activity.",
+    "Rodents": "\\b(RODENTS?|MICE|MOUSE|RATS?|RODENT DROPPINGS)\\b",
+    "Cockroaches": "\\b(ROACH(ES)?|COCKROACH(ES)?)\\b",
+    "Flies and other insects": "\\b(FLY|FLIES|INSECTS?|GNATS?|MOTHS?|BEETLES?|WASPS?|MOSQUITOES?|MAGGOTS?|LARVAE)\\b",
+    "pesticide": "\\b(PESTICIDES?|INSECTICIDES?|RODENTICIDES?|BAIT STATIONS?|FUMIGANT)\\b",
+    "conducive": "(HARBORAGE|OPENINGS?|GAPS?|UNSEALED|CRACKS?|HOLES?|DEBRIS|CLUTTER|ACCUMULAT|UNPROTECTED|NESTS?|STANDING WATER|GARBAGE|FOOD PARTICLES)",
+    "preventive": "(PEST CONTROL|EXTERMINAT|INSECT CONTROL|PEST CONTROL SERVICE|NO PEST|SCREENS?|PEST[- ]PROOF|CONTRACT)"
+  },
+  "pest_subtype_rules": {
+    "_note": "Assigned only to pest-related rows: primary category in pest categories OR uppercase pest evidence in narrative OR section 760-1356.",
+    "priority": ["pesticide_misuse", "observed_pest_activity", "conducive_condition", "preventive_deficiency"]
+  }
+}

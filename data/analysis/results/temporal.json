@@ -1,0 +1,782 @@
+{
+  "monthly": [
+    {
+      "ym": "2017-01",
+      "inspections": 329,
+      "violations": 4059,
+      "rolling3_violations": 4059.0
+    },
+    {
+      "ym": "2017-02",
+      "inspections": 296,
+      "violations": 3297,
+      "rolling3_violations": 3678.0
+    },
+    {
+      "ym": "2017-03",
+      "inspections": 369,
+      "violations": 3848,
+      "rolling3_violations": 3734.7
+    },
+    {
+      "ym": "2017-04",
+      "inspections": 296,
+      "violations": 3200,
+      "rolling3_violations": 3448.3
+    },
+    {
+      "ym": "2017-05",
+      "inspections": 209,
+      "violations": 2223,
+      "rolling3_violations": 3090.3
+    },
+    {
+      "ym": "2017-06",
+      "inspections": 181,
+      "violations": 2086,
+      "rolling3_violations": 2503.0
+    },
+    {
+      "ym": "2017-07",
+      "inspections": 174,
+      "violations": 1843,
+      "rolling3_violations": 2050.7
+    },
+    {
+      "ym": "2017-08",
+      "inspections": 239,
+      "violations": 2434,
+      "rolling3_violations": 2121.0
+    },
+    {
+      "ym": "2017-09",
+      "inspections": 324,
+      "violations": 2962,
+      "rolling3_violations": 2413.0
+    },
+    {
+      "ym": "2017-10",
+      "inspections": 395,
+      "violations": 3952,
+      "rolling3_violations": 3116.0
+    },
+    {
+      "ym": "2017-11",
+      "inspections": 507,
+      "violations": 5463,
+      "rolling3_violations": 4125.7
+    },
+    {
+      "ym": "2017-12",
+      "inspections": 577,
+      "violations": 6116,
+      "rolling3_violations": 5177.0
+    },
+    {
+      "ym": "2018-01",
+      "inspections": 367,
+      "violations": 4139,
+      "rolling3_violations": 5239.3
+    },
+    {
+      "ym": "2018-02",
+      "inspections": 365,
+      "violations": 4212,
+      "rolling3_violations": 4822.3
+    },
+    {
+      "ym": "2018-03",
+      "inspections": 281,
+      "violations": 3316,
+      "rolling3_violations": 3889.0
+    },
+    {
+      "ym": "2018-04",
+      "inspections": 230,
+      "violations": 2661,
+      "rolling3_violations": 3396.3
+    },
+    {
+      "ym": "2018-05",
+      "inspections": 189,
+      "violations": 2030,
+      "rolling3_violations": 2669.0
+    },
+    {
+      "ym": "2018-06",
+      "inspections": 102,
+      "violations": 988,
+      "rolling3_violations": 1893.0
+    },
+    {
+      "ym": "2018-07",
+      "inspections": 124,
+      "violations": 1318,
+      "rolling3_violations": 1445.3
+    },
+    {
+      "ym": "2018-08",
+      "inspections": 251,
+      "violations": 2852,
+      "rolling3_violations": 1719.3
+    },
+    {
+      "ym": "2018-09",
+      "inspections": 247,
+      "violations": 2690,
+      "rolling3_violations": 2286.7
+    },
+    {
+      "ym": "2018-10",
+      "inspections": 270,
+      "violations": 2848,
+      "rolling3_violations": 2796.7
+    },
+    {
+      "ym": "2018-11",
+      "inspections": 290,
+      "violations": 3171,
+      "rolling3_violations": 2903.0
+    },
+    {
+      "ym": "2018-12",
+      "inspections": 655,
+      "violations": 6548,
+      "rolling3_violations": 4189.0
+    },
+    {
+      "ym": "2019-01",
+      "inspections": 348,
+      "violations": 4015,
+      "rolling3_violations": 4578.0
+    },
+    {
+      "ym": "2019-02",
+      "inspections": 349,
+      "violations": 4006,
+      "rolling3_violations": 4856.3
+    },
+    {
+      "ym": "2019-03",
+      "inspections": 332,
+      "violations": 3944,
+      "rolling3_violations": 3988.3
+    },
+    {
+      "ym": "2019-04",
+      "inspections": 288,
+      "violations": 3568,
+      "rolling3_violations": 3839.3
+    },
+    {
+      "ym": "2019-05",
+      "inspections": 203,
+      "violations": 2275,
+      "rolling3_violations": 3262.3
+    },
+    {
+      "ym": "2019-06",
+      "inspections": 224,
+      "violations": 2152,
+      "rolling3_violations": 2665.0
+    },
+    {
+      "ym": "2019-07",
+      "inspections": 187,
+      "violations": 1876,
+      "rolling3_violations": 2101.0
+    },
+    {
+      "ym": "2019-08",
+      "inspections": 235,
+      "violations": 2270,
+      "rolling3_violations": 2099.3
+    },
+    {
+      "ym": "2019-09",
+      "inspections": 314,
+      "violations": 3461,
+      "rolling3_violations": 2535.7
+    },
+    {
+      "ym": "2019-10",
+      "inspections": 352,
+      "violations": 3789,
+      "rolling3_violations": 3173.3
+    },
+    {
+      "ym": "2019-11",
+      "inspections": 252,
+      "violations": 2739,
+      "rolling3_violations": 3329.7
+    },
+    {
+      "ym": "2019-12",
+      "inspections": 496,
+      "violations": 5110,
+      "rolling3_violations": 3879.3
+    },
+    {
+      "ym": "2020-01",
+      "inspections": 392,
+      "violations": 4002,
+      "rolling3_violations": 3950.3
+    },
+    {
+      "ym": "2020-02",
+      "inspections": 317,
+      "violations": 3389,
+      "rolling3_violations": 4167.0
+    },
+    {
+      "ym": "2020-03",
+      "inspections": 175,
+      "violations": 1803,
+      "rolling3_violations": 3064.7
+    },
+    {
+      "ym": "2020-04",
+      "inspections": 7,
+      "violations": 6,
+      "rolling3_violations": 1732.7
+    },
+    {
+      "ym": "2020-05",
+      "inspections": 12,
+      "violations": 15,
+      "rolling3_violations": 608.0
+    },
+    {
+      "ym": "2020-06",
+      "inspections": 11,
+      "violations": 6,
+      "rolling3_violations": 9.0
+    },
+    {
+      "ym": "2020-07",
+      "inspections": 32,
+      "violations": 188,
+      "rolling3_violations": 69.7
+    },
+    {
+      "ym": "2020-08",
+      "inspections": 103,
+      "violations": 823,
+      "rolling3_violations": 339.0
+    },
+    {
+      "ym": "2020-09",
+      "inspections": 194,
+      "violations": 2025,
+      "rolling3_violations": 1012.0
+    },
+    {
+      "ym": "2020-10",
+      "inspections": 186,
+      "violations": 1984,
+      "rolling3_violations": 1610.7
+    },
+    {
+      "ym": "2020-11",
+      "inspections": 110,
+      "violations": 1090,
+      "rolling3_violations": 1699.7
+    },
+    {
+      "ym": "2020-12",
+      "inspections": 34,
+      "violations": 324,
+      "rolling3_violations": 1132.7
+    },
+    {
+      "ym": "2021-01",
+      "inspections": 90,
+      "violations": 698,
+      "rolling3_violations": 704.0
+    },
+    {
+      "ym": "2021-02",
+      "inspections": 82,
+      "violations": 967,
+      "rolling3_violations": 663.0
+    },
+    {
+      "ym": "2021-03",
+      "inspections": 125,
+      "violations": 1220,
+      "rolling3_violations": 961.7
+    },
+    {
+      "ym": "2021-04",
+      "inspections": 114,
+      "violations": 1078,
+      "rolling3_violations": 1088.3
+    },
+    {
+      "ym": "2021-05",
+      "inspections": 137,
+      "violations": 1310,
+      "rolling3_violations": 1202.7
+    },
+    {
+      "ym": "2021-06",
+      "inspections": 154,
+      "violations": 1372,
+      "rolling3_violations": 1253.3
+    },
+    {
+      "ym": "2021-07",
+      "inspections": 129,
+      "violations": 1138,
+      "rolling3_violations": 1273.3
+    },
+    {
+      "ym": "2021-08",
+      "inspections": 156,
+      "violations": 1419,
+      "rolling3_violations": 1309.7
+    },
+    {
+      "ym": "2021-09",
+      "inspections": 174,
+      "violations": 1769,
+      "rolling3_violations": 1442.0
+    },
+    {
+      "ym": "2021-10",
+      "inspections": 248,
+      "violations": 2721,
+      "rolling3_violations": 1969.7
+    },
+    {
+      "ym": "2021-11",
+      "inspections": 244,
+      "violations": 2649,
+      "rolling3_violations": 2379.7
+    },
+    {
+      "ym": "2021-12",
+      "inspections": 339,
+      "violations": 3278,
+      "rolling3_violations": 2882.7
+    },
+    {
+      "ym": "2022-01",
+      "inspections": 262,
+      "violations": 2658,
+      "rolling3_violations": 2861.7
+    },
+    {
+      "ym": "2022-02",
+      "inspections": 230,
+      "violations": 2704,
+      "rolling3_violations": 2880.0
+    },
+    {
+      "ym": "2022-03",
+      "inspections": 356,
+      "violations": 3927,
+      "rolling3_violations": 3096.3
+    },
+    {
+      "ym": "2022-04",
+      "inspections": 222,
+      "violations": 3013,
+      "rolling3_violations": 3214.7
+    },
+    {
+      "ym": "2022-05",
+      "inspections": 264,
+      "violations": 3043,
+      "rolling3_violations": 3327.7
+    },
+    {
+      "ym": "2022-06",
+      "inspections": 212,
+      "violations": 2323,
+      "rolling3_violations": 2793.0
+    },
+    {
+      "ym": "2022-07",
+      "inspections": 148,
+      "violations": 1450,
+      "rolling3_violations": 2272.0
+    },
+    {
+      "ym": "2022-08",
+      "inspections": 222,
+      "violations": 2700,
+      "rolling3_violations": 2157.7
+    },
+    {
+      "ym": "2022-09",
+      "inspections": 297,
+      "violations": 3618,
+      "rolling3_violations": 2589.3
+    },
+    {
+      "ym": "2022-10",
+      "inspections": 264,
+      "violations": 3210,
+      "rolling3_violations": 3176.0
+    },
+    {
+      "ym": "2022-11",
+      "inspections": 254,
+      "violations": 3241,
+      "rolling3_violations": 3356.3
+    },
+    {
+      "ym": "2022-12",
+      "inspections": 250,
+      "violations": 3079,
+      "rolling3_violations": 3176.7
+    },
+    {
+      "ym": "2023-01",
+      "inspections": 316,
+      "violations": 3523,
+      "rolling3_violations": 3281.0
+    },
+    {
+      "ym": "2023-02",
+      "inspections": 289,
+      "violations": 3366,
+      "rolling3_violations": 3322.7
+    },
+    {
+      "ym": "2023-03",
+      "inspections": 398,
+      "violations": 4057,
+      "rolling3_violations": 3648.7
+    },
+    {
+      "ym": "2023-04",
+      "inspections": 344,
+      "violations": 3590,
+      "rolling3_violations": 3671.0
+    },
+    {
+      "ym": "2023-05",
+      "inspections": 310,
+      "violations": 3265,
+      "rolling3_violations": 3637.3
+    },
+    {
+      "ym": "2023-06",
+      "inspections": 205,
+      "violations": 2199,
+      "rolling3_violations": 3018.0
+    },
+    {
+      "ym": "2023-07",
+      "inspections": 124,
+      "violations": 1389,
+      "rolling3_violations": 2284.3
+    },
+    {
+      "ym": "2023-08",
+      "inspections": 247,
+      "violations": 2994,
+      "rolling3_violations": 2194.0
+    },
+    {
+      "ym": "2023-09",
+      "inspections": 290,
+      "violations": 3591,
+      "rolling3_violations": 2658.0
+    },
+    {
+      "ym": "2023-10",
+      "inspections": 400,
+      "violations": 5274,
+      "rolling3_violations": 3953.0
+    },
+    {
+      "ym": "2024-01",
+      "inspections": 418,
+      "violations": 5657,
+      "rolling3_violations": 4840.7
+    },
+    {
+      "ym": "2024-02",
+      "inspections": 458,
+      "violations": 5862,
+      "rolling3_violations": 5597.7
+    },
+    {
+      "ym": "2024-03",
+      "inspections": 542,
+      "violations": 6600,
+      "rolling3_violations": 6039.7
+    },
+    {
+      "ym": "2024-04",
+      "inspections": 458,
+      "violations": 5789,
+      "rolling3_violations": 6083.7
+    },
+    {
+      "ym": "2024-05",
+      "inspections": 422,
+      "violations": 4781,
+      "rolling3_violations": 5723.3
+    },
+    {
+      "ym": "2024-06",
+      "inspections": 271,
+      "violations": 3106,
+      "rolling3_violations": 4558.7
+    },
+    {
+      "ym": "2024-07",
+      "inspections": 332,
+      "violations": 4141,
+      "rolling3_violations": 4009.3
+    },
+    {
+      "ym": "2024-08",
+      "inspections": 364,
+      "violations": 5024,
+      "rolling3_violations": 4090.3
+    },
+    {
+      "ym": "2024-09",
+      "inspections": 447,
+      "violations": 4805,
+      "rolling3_violations": 4656.7
+    },
+    {
+      "ym": "2024-10",
+      "inspections": 464,
+      "violations": 5768,
+      "rolling3_violations": 5199.0
+    },
+    {
+      "ym": "2024-11",
+      "inspections": 265,
+      "violations": 3415,
+      "rolling3_violations": 4662.7
+    },
+    {
+      "ym": "2024-12",
+      "inspections": 63,
+      "violations": 594,
+      "rolling3_violations": 3259.0
+    },
+    {
+      "ym": "2025-01",
+      "inspections": 380,
+      "violations": 4410,
+      "rolling3_violations": 2806.3
+    },
+    {
+      "ym": "2025-02",
+      "inspections": 433,
+      "violations": 5096,
+      "rolling3_violations": 3366.7
+    },
+    {
+      "ym": "2025-03",
+      "inspections": 562,
+      "violations": 6683,
+      "rolling3_violations": 5396.3
+    },
+    {
+      "ym": "2025-04",
+      "inspections": 372,
+      "violations": 4769,
+      "rolling3_violations": 5516.0
+    },
+    {
+      "ym": "2025-05",
+      "inspections": 338,
+      "violations": 4487,
+      "rolling3_violations": 5313.0
+    },
+    {
+      "ym": "2025-06",
+      "inspections": 305,
+      "violations": 3595,
+      "rolling3_violations": 4283.7
+    },
+    {
+      "ym": "2025-07",
+      "inspections": 329,
+      "violations": 4084,
+      "rolling3_violations": 4055.3
+    },
+    {
+      "ym": "2025-08",
+      "inspections": 322,
+      "violations": 3923,
+      "rolling3_violations": 3867.3
+    },
+    {
+      "ym": "2025-09",
+      "inspections": 189,
+      "violations": 2059,
+      "rolling3_violations": 3355.3
+    },
+    {
+      "ym": "2025-10",
+      "inspections": 496,
+      "violations": 5524,
+      "rolling3_violations": 3835.3
+    },
+    {
+      "ym": "2025-11",
+      "inspections": 356,
+      "violations": 4425,
+      "rolling3_violations": 4002.7
+    },
+    {
+      "ym": "2025-12",
+      "inspections": 272,
+      "violations": 3221,
+      "rolling3_violations": 4390.0
+    }
+  ],
+  "violation_seasonal_index": {
+    "1": 1.299,
+    "2": 1.263,
+    "3": 1.23,
+    "4": 0.866,
+    "5": 0.74,
+    "6": 0.59,
+    "7": 0.588,
+    "8": 0.843,
+    "9": 1.023,
+    "10": 1.254,
+    "11": 1.097,
+    "12": 1.206
+  },
+  "inspection_seasonal_index": {
+    "1": 1.279,
+    "2": 1.204,
+    "3": 1.22,
+    "4": 0.822,
+    "5": 0.754,
+    "6": 0.637,
+    "7": 0.627,
+    "8": 0.862,
+    "9": 1.046,
+    "10": 1.242,
+    "11": 1.057,
+    "12": 1.25
+  },
+  "monthly_anomalies_log_z_ge_2": [
+    {
+      "ym": "2020-06",
+      "violations": 6,
+      "z_log": -2.43
+    },
+    {
+      "ym": "2020-04",
+      "violations": 6,
+      "z_log": -2.41
+    },
+    {
+      "ym": "2020-05",
+      "violations": 15,
+      "z_log": -2.41
+    },
+    {
+      "ym": "2021-01",
+      "violations": 698,
+      "z_log": -2.35
+    },
+    {
+      "ym": "2021-02",
+      "violations": 967,
+      "z_log": -2.22
+    },
+    {
+      "ym": "2020-07",
+      "violations": 188,
+      "z_log": -2.14
+    },
+    {
+      "ym": "2020-11",
+      "violations": 1090,
+      "z_log": -2.13
+    }
+  ],
+  "date_coverage_by_analysis_year": [
+    {
+      "analysis_year": 2011,
+      "min": "2011-01-05",
+      "max": "2011-12-21"
+    },
+    {
+      "analysis_year": 2012,
+      "min": "2012-01-03",
+      "max": "2012-12-18"
+    },
+    {
+      "analysis_year": 2013,
+      "min": "2013-01-02",
+      "max": "2013-12-20"
+    },
+    {
+      "analysis_year": 2014,
+      "min": "2014-01-01",
+      "max": "2014-12-30"
+    },
+    {
+      "analysis_year": 2015,
+      "min": "2015-01-01",
+      "max": "2015-12-30"
+    },
+    {
+      "analysis_year": 2016,
+      "min": "2016-01-03",
+      "max": "2016-12-30"
+    },
+    {
+      "analysis_year": 2017,
+      "min": "2017-01-02",
+      "max": "2017-12-28"
+    },
+    {
+      "analysis_year": 2018,
+      "min": "2018-01-02",
+      "max": "2018-12-30"
+    },
+    {
+      "analysis_year": 2019,
+      "min": "2019-01-01",
+      "max": "2019-12-30"
+    },
+    {
+      "analysis_year": 2020,
+      "min": "2020-01-01",
+      "max": "2020-12-30"
+    },
+    {
+      "analysis_year": 2021,
+      "min": "2021-01-05",
+      "max": "2021-12-30"
+    },
+    {
+      "analysis_year": 2022,
+      "min": "2022-01-04",
+      "max": "2022-12-30"
+    },
+    {
+      "analysis_year": 2023,
+      "min": "2023-01-03",
+      "max": "2023-10-31"
+    },
+    {
+      "analysis_year": 2024,
+      "min": "2024-01-02",
+      "max": "2024-12-23"
+    },
+    {
+      "analysis_year": 2025,
+      "min": "2025-01-02",
+      "max": "2025-12-31"
+    }
+  ]
+}

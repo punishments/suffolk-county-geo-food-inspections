@@ -1,0 +1,2117 @@
+{
+  "summary": {
+    "chain_brands": 264,
+    "chain_establishments": 3142,
+    "inspections_chain": 6606,
+    "inspections_independent": 10787,
+    "mean_viol_chain": 9.53,
+    "mean_viol_independent": 11.57,
+    "mannwhitney_p": 2.4911158999326404e-83
+  },
+  "by_brand": [
+    {
+      "chain": "DUNKIN",
+      "inspections": 367,
+      "violations": 2988,
+      "mean_per_inspection": 8.14,
+      "zero_share": 0.03,
+      "establishments": 117
+    },
+    {
+      "chain": "SUBWAY",
+      "inspections": 245,
+      "violations": 1642,
+      "mean_per_inspection": 6.7,
+      "zero_share": 0.02,
+      "establishments": 69
+    },
+    {
+      "chain": "STARBUCKS",
+      "inspections": 158,
+      "violations": 727,
+      "mean_per_inspection": 4.6,
+      "zero_share": 0.06,
+      "establishments": 57
+    },
+    {
+      "chain": "CARVEL",
+      "inspections": 148,
+      "violations": 1237,
+      "mean_per_inspection": 8.36,
+      "zero_share": 0.03,
+      "establishments": 45
+    },
+    {
+      "chain": "MCDONALDS",
+      "inspections": 133,
+      "violations": 721,
+      "mean_per_inspection": 5.42,
+      "zero_share": 0.04,
+      "establishments": 44
+    },
+    {
+      "chain": "BAGEL",
+      "inspections": 142,
+      "violations": 2193,
+      "mean_per_inspection": 15.44,
+      "zero_share": 0.01,
+      "establishments": 32
+    },
+    {
+      "chain": "WENDYS",
+      "inspections": 96,
+      "violations": 615,
+      "mean_per_inspection": 6.41,
+      "zero_share": 0.04,
+      "establishments": 32
+    },
+    {
+      "chain": "TACO",
+      "inspections": 89,
+      "violations": 615,
+      "mean_per_inspection": 6.91,
+      "zero_share": 0.01,
+      "establishments": 28
+    },
+    {
+      "chain": "RALPHS",
+      "inspections": 74,
+      "violations": 683,
+      "mean_per_inspection": 9.23,
+      "zero_share": 0.04,
+      "establishments": 27
+    },
+    {
+      "chain": "BURGER",
+      "inspections": 85,
+      "violations": 497,
+      "mean_per_inspection": 5.85,
+      "zero_share": 0.02,
+      "establishments": 27
+    },
+    {
+      "chain": "GOLDEN",
+      "inspections": 93,
+      "violations": 1446,
+      "mean_per_inspection": 15.55,
+      "zero_share": 0.01,
+      "establishments": 26
+    },
+    {
+      "chain": "DOMINOS",
+      "inspections": 70,
+      "violations": 459,
+      "mean_per_inspection": 6.56,
+      "zero_share": 0.0,
+      "establishments": 24
+    },
+    {
+      "chain": "HAMPTON",
+      "inspections": 76,
+      "violations": 710,
+      "mean_per_inspection": 9.34,
+      "zero_share": 0.01,
+      "establishments": 23
+    },
+    {
+      "chain": "CULINART",
+      "inspections": 62,
+      "violations": 519,
+      "mean_per_inspection": 8.37,
+      "zero_share": 0.02,
+      "establishments": 22
+    },
+    {
+      "chain": "CHINA",
+      "inspections": 76,
+      "violations": 1025,
+      "mean_per_inspection": 13.49,
+      "zero_share": 0.0,
+      "establishments": 21
+    },
+    {
+      "chain": "CANTEEN",
+      "inspections": 48,
+      "violations": 68,
+      "mean_per_inspection": 1.42,
+      "zero_share": 0.6,
+      "establishments": 21
+    },
+    {
+      "chain": "LITTLE",
+      "inspections": 46,
+      "violations": 427,
+      "mean_per_inspection": 9.28,
+      "zero_share": 0.07,
+      "establishments": 18
+    },
+    {
+      "chain": "ISLAND",
+      "inspections": 76,
+      "violations": 736,
+      "mean_per_inspection": 9.68,
+      "zero_share": 0.0,
+      "establishments": 18
+    },
+    {
+      "chain": "PANERA",
+      "inspections": 56,
+      "violations": 315,
+      "mean_per_inspection": 5.62,
+      "zero_share": 0.04,
+      "establishments": 18
+    },
+    {
+      "chain": "CHIPOTLE",
+      "inspections": 63,
+      "violations": 211,
+      "mean_per_inspection": 3.35,
+      "zero_share": 0.17,
+      "establishments": 17
+    },
+    {
+      "chain": "TROPICAL",
+      "inspections": 59,
+      "violations": 429,
+      "mean_per_inspection": 7.27,
+      "zero_share": 0.02,
+      "establishments": 17
+    },
+    {
+      "chain": "SPLISH",
+      "inspections": 65,
+      "violations": 168,
+      "mean_per_inspection": 2.58,
+      "zero_share": 0.22,
+      "establishments": 17
+    },
+    {
+      "chain": "WHITSONS",
+      "inspections": 55,
+      "violations": 266,
+      "mean_per_inspection": 4.84,
+      "zero_share": 0.05,
+      "establishments": 16
+    },
+    {
+      "chain": "SOUTHAMPTON",
+      "inspections": 42,
+      "violations": 287,
+      "mean_per_inspection": 6.83,
+      "zero_share": 0.0,
+      "establishments": 15
+    },
+    {
+      "chain": "SOBOL",
+      "inspections": 45,
+      "violations": 303,
+      "mean_per_inspection": 6.73,
+      "zero_share": 0.07,
+      "establishments": 15
+    },
+    {
+      "chain": "AMERICAN",
+      "inspections": 45,
+      "violations": 355,
+      "mean_per_inspection": 7.89,
+      "zero_share": 0.0,
+      "establishments": 15
+    },
+    {
+      "chain": "JOHN",
+      "inspections": 52,
+      "violations": 361,
+      "mean_per_inspection": 6.94,
+      "zero_share": 0.02,
+      "establishments": 15
+    },
+    {
+      "chain": "FLORIAN",
+      "inspections": 36,
+      "violations": 384,
+      "mean_per_inspection": 10.67,
+      "zero_share": 0.06,
+      "establishments": 14
+    },
+    {
+      "chain": "FIVE",
+      "inspections": 41,
+      "violations": 336,
+      "mean_per_inspection": 8.2,
+      "zero_share": 0.1,
+      "establishments": 13
+    },
+    {
+      "chain": "APPLEBEES",
+      "inspections": 47,
+      "violations": 299,
+      "mean_per_inspection": 6.36,
+      "zero_share": 0.04,
+      "establishments": 13
+    },
+    {
+      "chain": "GOOD",
+      "inspections": 41,
+      "violations": 526,
+      "mean_per_inspection": 12.83,
+      "zero_share": 0.02,
+      "establishments": 13
+    },
+    {
+      "chain": "GOLDBERGS",
+      "inspections": 43,
+      "violations": 593,
+      "mean_per_inspection": 13.79,
+      "zero_share": 0.02,
+      "establishments": 12
+    },
+    {
+      "chain": "MAMA",
+      "inspections": 41,
+      "violations": 562,
+      "mean_per_inspection": 13.71,
+      "zero_share": 0.05,
+      "establishments": 12
+    },
+    {
+      "chain": "JERSEY",
+      "inspections": 34,
+      "violations": 254,
+      "mean_per_inspection": 7.47,
+      "zero_share": 0.09,
+      "establishments": 12
+    },
+    {
+      "chain": "HUNTINGTON",
+      "inspections": 34,
+      "violations": 319,
+      "mean_per_inspection": 9.38,
+      "zero_share": 0.03,
+      "establishments": 12
+    },
+    {
+      "chain": "POPEYES",
+      "inspections": 27,
+      "violations": 122,
+      "mean_per_inspection": 4.52,
+      "zero_share": 0.04,
+      "establishments": 11
+    },
+    {
+      "chain": "FRIENDLYS",
+      "inspections": 47,
+      "violations": 374,
+      "mean_per_inspection": 7.96,
+      "zero_share": 0.0,
+      "establishments": 11
+    },
+    {
+      "chain": "CHECKERS",
+      "inspections": 30,
+      "violations": 260,
+      "mean_per_inspection": 8.67,
+      "zero_share": 0.1,
+      "establishments": 11
+    },
+    {
+      "chain": "SMITHTOWN",
+      "inspections": 33,
+      "violations": 302,
+      "mean_per_inspection": 9.15,
+      "zero_share": 0.06,
+      "establishments": 11
+    },
+    {
+      "chain": "BLUE",
+      "inspections": 35,
+      "violations": 358,
+      "mean_per_inspection": 10.23,
+      "zero_share": 0.09,
+      "establishments": 11
+    },
+    {
+      "chain": "VILLAGE",
+      "inspections": 37,
+      "violations": 462,
+      "mean_per_inspection": 12.49,
+      "zero_share": 0.0,
+      "establishments": 11
+    },
+    {
+      "chain": "BAGELS",
+      "inspections": 49,
+      "violations": 610,
+      "mean_per_inspection": 12.45,
+      "zero_share": 0.02,
+      "establishments": 11
+    },
+    {
+      "chain": "AUNTIE",
+      "inspections": 27,
+      "violations": 134,
+      "mean_per_inspection": 4.96,
+      "zero_share": 0.11,
+      "establishments": 11
+    },
+    {
+      "chain": "RIVERHEAD",
+      "inspections": 35,
+      "violations": 148,
+      "mean_per_inspection": 4.23,
+      "zero_share": 0.14,
+      "establishments": 11
+    },
+    {
+      "chain": "NORTHPORT",
+      "inspections": 27,
+      "violations": 306,
+      "mean_per_inspection": 11.33,
+      "zero_share": 0.04,
+      "establishments": 10
+    },
+    {
+      "chain": "TONYS",
+      "inspections": 39,
+      "violations": 740,
+      "mean_per_inspection": 18.97,
+      "zero_share": 0.03,
+      "establishments": 10
+    },
+    {
+      "chain": "LONG",
+      "inspections": 40,
+      "violations": 426,
+      "mean_per_inspection": 10.65,
+      "zero_share": 0.08,
+      "establishments": 10
+    },
+    {
+      "chain": "GREAT",
+      "inspections": 42,
+      "violations": 396,
+      "mean_per_inspection": 9.43,
+      "zero_share": 0.02,
+      "establishments": 10
+    },
+    {
+      "chain": "EAST HAMPTON",
+      "inspections": 31,
+      "violations": 174,
+      "mean_per_inspection": 5.61,
+      "zero_share": 0.06,
+      "establishments": 10
+    },
+    {
+      "chain": "SAYVILLE",
+      "inspections": 34,
+      "violations": 227,
+      "mean_per_inspection": 6.68,
+      "zero_share": 0.18,
+      "establishments": 10
+    },
+    {
+      "chain": "VILLA",
+      "inspections": 27,
+      "violations": 318,
+      "mean_per_inspection": 11.78,
+      "zero_share": 0.0,
+      "establishments": 9
+    },
+    {
+      "chain": "PORT",
+      "inspections": 31,
+      "violations": 410,
+      "mean_per_inspection": 13.23,
+      "zero_share": 0.0,
+      "establishments": 9
+    },
+    {
+      "chain": "PAPA",
+      "inspections": 31,
+      "violations": 360,
+      "mean_per_inspection": 11.61,
+      "zero_share": 0.03,
+      "establishments": 9
+    },
+    {
+      "chain": "IHOP",
+      "inspections": 35,
+      "violations": 263,
+      "mean_per_inspection": 7.51,
+      "zero_share": 0.09,
+      "establishments": 9
+    },
+    {
+      "chain": "GINOS",
+      "inspections": 29,
+      "violations": 496,
+      "mean_per_inspection": 17.1,
+      "zero_share": 0.0,
+      "establishments": 9
+    },
+    {
+      "chain": "SWEET",
+      "inspections": 34,
+      "violations": 508,
+      "mean_per_inspection": 14.94,
+      "zero_share": 0.0,
+      "establishments": 9
+    },
+    {
+      "chain": "CRAZY",
+      "inspections": 29,
+      "violations": 404,
+      "mean_per_inspection": 13.93,
+      "zero_share": 0.0,
+      "establishments": 9
+    },
+    {
+      "chain": "BABYLON",
+      "inspections": 38,
+      "violations": 313,
+      "mean_per_inspection": 8.24,
+      "zero_share": 0.03,
+      "establishments": 9
+    },
+    {
+      "chain": "CASA",
+      "inspections": 22,
+      "violations": 252,
+      "mean_per_inspection": 11.45,
+      "zero_share": 0.05,
+      "establishments": 8
+    },
+    {
+      "chain": "MAIN",
+      "inspections": 26,
+      "violations": 303,
+      "mean_per_inspection": 11.65,
+      "zero_share": 0.0,
+      "establishments": 8
+    },
+    {
+      "chain": "WESTERN",
+      "inspections": 18,
+      "violations": 81,
+      "mean_per_inspection": 4.5,
+      "zero_share": 0.06,
+      "establishments": 8
+    },
+    {
+      "chain": "WILLIAM",
+      "inspections": 33,
+      "violations": 207,
+      "mean_per_inspection": 6.27,
+      "zero_share": 0.09,
+      "establishments": 8
+    },
+    {
+      "chain": "SHAHS",
+      "inspections": 32,
+      "violations": 307,
+      "mean_per_inspection": 9.59,
+      "zero_share": 0.09,
+      "establishments": 8
+    },
+    {
+      "chain": "GREEK",
+      "inspections": 23,
+      "violations": 316,
+      "mean_per_inspection": 13.74,
+      "zero_share": 0.04,
+      "establishments": 7
+    },
+    {
+      "chain": "STRATHMORE",
+      "inspections": 31,
+      "violations": 450,
+      "mean_per_inspection": 14.52,
+      "zero_share": 0.03,
+      "establishments": 7
+    },
+    {
+      "chain": "FARMERS",
+      "inspections": 7,
+      "violations": 0,
+      "mean_per_inspection": 0.0,
+      "zero_share": 1.0,
+      "establishments": 7
+    },
+    {
+      "chain": "PURPLE",
+      "inspections": 15,
+      "violations": 9,
+      "mean_per_inspection": 0.6,
+      "zero_share": 0.47,
+      "establishments": 7
+    },
+    {
+      "chain": "SOUTHDOWN",
+      "inspections": 26,
+      "violations": 205,
+      "mean_per_inspection": 7.88,
+      "zero_share": 0.08,
+      "establishments": 7
+    },
+    {
+      "chain": "SUNRISE",
+      "inspections": 28,
+      "violations": 323,
+      "mean_per_inspection": 11.54,
+      "zero_share": 0.0,
+      "establishments": 7
+    },
+    {
+      "chain": "HARBOR",
+      "inspections": 25,
+      "violations": 353,
+      "mean_per_inspection": 14.12,
+      "zero_share": 0.0,
+      "establishments": 7
+    },
+    {
+      "chain": "COLD",
+      "inspections": 22,
+      "violations": 233,
+      "mean_per_inspection": 10.59,
+      "zero_share": 0.0,
+      "establishments": 7
+    },
+    {
+      "chain": "ROBERT",
+      "inspections": 29,
+      "violations": 264,
+      "mean_per_inspection": 9.1,
+      "zero_share": 0.03,
+      "establishments": 7
+    },
+    {
+      "chain": "PIZZA HUT",
+      "inspections": 17,
+      "violations": 126,
+      "mean_per_inspection": 7.41,
+      "zero_share": 0.0,
+      "establishments": 7
+    },
+    {
+      "chain": "JOES",
+      "inspections": 26,
+      "violations": 311,
+      "mean_per_inspection": 11.96,
+      "zero_share": 0.04,
+      "establishments": 7
+    },
+    {
+      "chain": "BELLA",
+      "inspections": 21,
+      "violations": 245,
+      "mean_per_inspection": 11.67,
+      "zero_share": 0.0,
+      "establishments": 7
+    },
+    {
+      "chain": "MOES",
+      "inspections": 36,
+      "violations": 213,
+      "mean_per_inspection": 5.92,
+      "zero_share": 0.03,
+      "establishments": 7
+    },
+    {
+      "chain": "THAI",
+      "inspections": 22,
+      "violations": 292,
+      "mean_per_inspection": 13.27,
+      "zero_share": 0.0,
+      "establishments": 7
+    },
+    {
+      "chain": "ISLIP",
+      "inspections": 19,
+      "violations": 87,
+      "mean_per_inspection": 4.58,
+      "zero_share": 0.11,
+      "establishments": 7
+    },
+    {
+      "chain": "MORICHES",
+      "inspections": 23,
+      "violations": 197,
+      "mean_per_inspection": 8.57,
+      "zero_share": 0.13,
+      "establishments": 7
+    },
+    {
+      "chain": "BOSTON",
+      "inspections": 28,
+      "violations": 215,
+      "mean_per_inspection": 7.68,
+      "zero_share": 0.0,
+      "establishments": 7
+    },
+    {
+      "chain": "BEST",
+      "inspections": 28,
+      "violations": 349,
+      "mean_per_inspection": 12.46,
+      "zero_share": 0.04,
+      "establishments": 7
+    },
+    {
+      "chain": "BUFFALO",
+      "inspections": 29,
+      "violations": 180,
+      "mean_per_inspection": 6.21,
+      "zero_share": 0.0,
+      "establishments": 7
+    },
+    {
+      "chain": "MARIOS",
+      "inspections": 18,
+      "violations": 251,
+      "mean_per_inspection": 13.94,
+      "zero_share": 0.0,
+      "establishments": 7
+    },
+    {
+      "chain": "MONTAUK",
+      "inspections": 22,
+      "violations": 355,
+      "mean_per_inspection": 16.14,
+      "zero_share": 0.05,
+      "establishments": 7
+    },
+    {
+      "chain": "GREEN",
+      "inspections": 23,
+      "violations": 383,
+      "mean_per_inspection": 16.65,
+      "zero_share": 0.0,
+      "establishments": 6
+    },
+    {
+      "chain": "SHELTER",
+      "inspections": 22,
+      "violations": 189,
+      "mean_per_inspection": 8.59,
+      "zero_share": 0.18,
+      "establishments": 6
+    },
+    {
+      "chain": "WING",
+      "inspections": 18,
+      "violations": 168,
+      "mean_per_inspection": 9.33,
+      "zero_share": 0.06,
+      "establishments": 6
+    },
+    {
+      "chain": "KINGS",
+      "inspections": 15,
+      "violations": 180,
+      "mean_per_inspection": 12.0,
+      "zero_share": 0.0,
+      "establishments": 6
+    },
+    {
+      "chain": "FARMINGDALE",
+      "inspections": 14,
+      "violations": 92,
+      "mean_per_inspection": 6.57,
+      "zero_share": 0.0,
+      "establishments": 6
+    },
+    {
+      "chain": "FIRST",
+      "inspections": 17,
+      "violations": 190,
+      "mean_per_inspection": 11.18,
+      "zero_share": 0.06,
+      "establishments": 6
+    },
+    {
+      "chain": "TEXAS",
+      "inspections": 17,
+      "violations": 142,
+      "mean_per_inspection": 8.35,
+      "zero_share": 0.12,
+      "establishments": 6
+    },
+    {
+      "chain": "WESTHAMPTON",
+      "inspections": 21,
+      "violations": 138,
+      "mean_per_inspection": 6.57,
+      "zero_share": 0.0,
+      "establishments": 6
+    },
+    {
+      "chain": "TOAST",
+      "inspections": 25,
+      "violations": 298,
+      "mean_per_inspection": 11.92,
+      "zero_share": 0.04,
+      "establishments": 6
+    },
+    {
+      "chain": "NEW CHINA",
+      "inspections": 30,
+      "violations": 456,
+      "mean_per_inspection": 15.2,
+      "zero_share": 0.0,
+      "establishments": 6
+    },
+    {
+      "chain": "PANDA",
+      "inspections": 26,
+      "violations": 400,
+      "mean_per_inspection": 15.38,
+      "zero_share": 0.0,
+      "establishments": 6
+    },
+    {
+      "chain": "BEACH",
+      "inspections": 21,
+      "violations": 189,
+      "mean_per_inspection": 9.0,
+      "zero_share": 0.0,
+      "establishments": 6
+    },
+    {
+      "chain": "ANTHONYS",
+      "inspections": 21,
+      "violations": 262,
+      "mean_per_inspection": 12.48,
+      "zero_share": 0.0,
+      "establishments": 6
+    },
+    {
+      "chain": "ENERGY",
+      "inspections": 19,
+      "violations": 149,
+      "mean_per_inspection": 7.84,
+      "zero_share": 0.05,
+      "establishments": 6
+    },
+    {
+      "chain": "BRIDGEHAMPTON",
+      "inspections": 19,
+      "violations": 158,
+      "mean_per_inspection": 8.32,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "KING",
+      "inspections": 19,
+      "violations": 235,
+      "mean_per_inspection": 12.37,
+      "zero_share": 0.05,
+      "establishments": 5
+    },
+    {
+      "chain": "LAUREL",
+      "inspections": 15,
+      "violations": 108,
+      "mean_per_inspection": 7.2,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "SOUTHOLD",
+      "inspections": 17,
+      "violations": 75,
+      "mean_per_inspection": 4.41,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "SETAUKET",
+      "inspections": 16,
+      "violations": 318,
+      "mean_per_inspection": 19.88,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "ALBERTS",
+      "inspections": 18,
+      "violations": 259,
+      "mean_per_inspection": 14.39,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "HAPPY",
+      "inspections": 17,
+      "violations": 271,
+      "mean_per_inspection": 15.94,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "STATION",
+      "inspections": 17,
+      "violations": 240,
+      "mean_per_inspection": 14.12,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "UNCLE",
+      "inspections": 13,
+      "violations": 168,
+      "mean_per_inspection": 12.92,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "BISTRO",
+      "inspections": 16,
+      "violations": 221,
+      "mean_per_inspection": 13.81,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "BLACK",
+      "inspections": 9,
+      "violations": 58,
+      "mean_per_inspection": 6.44,
+      "zero_share": 0.11,
+      "establishments": 5
+    },
+    {
+      "chain": "CABO",
+      "inspections": 15,
+      "violations": 101,
+      "mean_per_inspection": 6.73,
+      "zero_share": 0.07,
+      "establishments": 5
+    },
+    {
+      "chain": "BANGO",
+      "inspections": 18,
+      "violations": 215,
+      "mean_per_inspection": 11.94,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "MIGUELENO",
+      "inspections": 14,
+      "violations": 145,
+      "mean_per_inspection": 10.36,
+      "zero_share": 0.14,
+      "establishments": 5
+    },
+    {
+      "chain": "MANNINOS",
+      "inspections": 14,
+      "violations": 205,
+      "mean_per_inspection": 14.64,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "TIKI",
+      "inspections": 13,
+      "violations": 176,
+      "mean_per_inspection": 13.54,
+      "zero_share": 0.08,
+      "establishments": 5
+    },
+    {
+      "chain": "TOWN",
+      "inspections": 17,
+      "violations": 168,
+      "mean_per_inspection": 9.88,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "WHITE",
+      "inspections": 17,
+      "violations": 87,
+      "mean_per_inspection": 5.12,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "THREE",
+      "inspections": 16,
+      "violations": 200,
+      "mean_per_inspection": 12.5,
+      "zero_share": 0.06,
+      "establishments": 5
+    },
+    {
+      "chain": "MARIAS",
+      "inspections": 22,
+      "violations": 325,
+      "mean_per_inspection": 14.77,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "BURRITO",
+      "inspections": 20,
+      "violations": 236,
+      "mean_per_inspection": 11.8,
+      "zero_share": 0.05,
+      "establishments": 5
+    },
+    {
+      "chain": "BELLPORT",
+      "inspections": 18,
+      "violations": 127,
+      "mean_per_inspection": 7.06,
+      "zero_share": 0.06,
+      "establishments": 5
+    },
+    {
+      "chain": "SALS",
+      "inspections": 18,
+      "violations": 201,
+      "mean_per_inspection": 11.17,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "ROCCOS",
+      "inspections": 18,
+      "violations": 261,
+      "mean_per_inspection": 14.5,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "POLLO",
+      "inspections": 19,
+      "violations": 175,
+      "mean_per_inspection": 9.21,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "LINDENHURST",
+      "inspections": 18,
+      "violations": 144,
+      "mean_per_inspection": 8.0,
+      "zero_share": 0.11,
+      "establishments": 5
+    },
+    {
+      "chain": "KNIGHTS",
+      "inspections": 11,
+      "violations": 68,
+      "mean_per_inspection": 6.18,
+      "zero_share": 0.09,
+      "establishments": 5
+    },
+    {
+      "chain": "JAMES",
+      "inspections": 16,
+      "violations": 134,
+      "mean_per_inspection": 8.38,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "ROCKY",
+      "inspections": 19,
+      "violations": 240,
+      "mean_per_inspection": 12.63,
+      "zero_share": 0.05,
+      "establishments": 5
+    },
+    {
+      "chain": "EL LIMENO",
+      "inspections": 16,
+      "violations": 226,
+      "mean_per_inspection": 14.12,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "SUSHI",
+      "inspections": 16,
+      "violations": 219,
+      "mean_per_inspection": 13.69,
+      "zero_share": 0.06,
+      "establishments": 5
+    },
+    {
+      "chain": "CHICK",
+      "inspections": 16,
+      "violations": 102,
+      "mean_per_inspection": 6.38,
+      "zero_share": 0.12,
+      "establishments": 5
+    },
+    {
+      "chain": "CHILIS",
+      "inspections": 17,
+      "violations": 140,
+      "mean_per_inspection": 8.24,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "FOOD",
+      "inspections": 19,
+      "violations": 226,
+      "mean_per_inspection": 11.89,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "TASTY",
+      "inspections": 15,
+      "violations": 148,
+      "mean_per_inspection": 9.87,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "RONKONKOMA",
+      "inspections": 17,
+      "violations": 106,
+      "mean_per_inspection": 6.24,
+      "zero_share": 0.24,
+      "establishments": 5
+    },
+    {
+      "chain": "HURRICANE",
+      "inspections": 17,
+      "violations": 249,
+      "mean_per_inspection": 14.65,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "SALT",
+      "inspections": 18,
+      "violations": 195,
+      "mean_per_inspection": 10.83,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "PARK",
+      "inspections": 14,
+      "violations": 137,
+      "mean_per_inspection": 9.79,
+      "zero_share": 0.07,
+      "establishments": 5
+    },
+    {
+      "chain": "NORTH FORK",
+      "inspections": 13,
+      "violations": 157,
+      "mean_per_inspection": 12.08,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "RETRO",
+      "inspections": 15,
+      "violations": 69,
+      "mean_per_inspection": 4.6,
+      "zero_share": 0.07,
+      "establishments": 5
+    },
+    {
+      "chain": "PARADISE",
+      "inspections": 14,
+      "violations": 127,
+      "mean_per_inspection": 9.07,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "OUTBACK",
+      "inspections": 17,
+      "violations": 165,
+      "mean_per_inspection": 9.71,
+      "zero_share": 0.0,
+      "establishments": 5
+    },
+    {
+      "chain": "CHARLEYS",
+      "inspections": 12,
+      "violations": 118,
+      "mean_per_inspection": 9.83,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "GREENPORT",
+      "inspections": 10,
+      "violations": 54,
+      "mean_per_inspection": 5.4,
+      "zero_share": 0.1,
+      "establishments": 4
+    },
+    {
+      "chain": "GOLD",
+      "inspections": 13,
+      "violations": 222,
+      "mean_per_inspection": 17.08,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "FRATELLIS",
+      "inspections": 16,
+      "violations": 241,
+      "mean_per_inspection": 15.06,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "FRANCESCOS",
+      "inspections": 11,
+      "violations": 137,
+      "mean_per_inspection": 12.45,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "GOURMET",
+      "inspections": 17,
+      "violations": 266,
+      "mean_per_inspection": 15.65,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "HOLBROOK",
+      "inspections": 12,
+      "violations": 186,
+      "mean_per_inspection": 15.5,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "HILTON",
+      "inspections": 17,
+      "violations": 216,
+      "mean_per_inspection": 12.71,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "CORAM",
+      "inspections": 18,
+      "violations": 220,
+      "mean_per_inspection": 12.22,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "COUNTRY",
+      "inspections": 9,
+      "violations": 112,
+      "mean_per_inspection": 12.44,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "SOUTH FORK",
+      "inspections": 12,
+      "violations": 129,
+      "mean_per_inspection": 10.75,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "SENOR",
+      "inspections": 19,
+      "violations": 229,
+      "mean_per_inspection": 12.05,
+      "zero_share": 0.05,
+      "establishments": 4
+    },
+    {
+      "chain": "SUNSET",
+      "inspections": 12,
+      "violations": 191,
+      "mean_per_inspection": 15.92,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "SPRINGS",
+      "inspections": 16,
+      "violations": 155,
+      "mean_per_inspection": 9.69,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "STUFF",
+      "inspections": 19,
+      "violations": 307,
+      "mean_per_inspection": 16.16,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "YUMMY",
+      "inspections": 13,
+      "violations": 150,
+      "mean_per_inspection": 11.54,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "SUFFOLK",
+      "inspections": 13,
+      "violations": 101,
+      "mean_per_inspection": 7.77,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "SUNKEN",
+      "inspections": 13,
+      "violations": 176,
+      "mean_per_inspection": 13.54,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "DRAGON",
+      "inspections": 17,
+      "violations": 198,
+      "mean_per_inspection": 11.65,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "DEER",
+      "inspections": 12,
+      "violations": 79,
+      "mean_per_inspection": 6.58,
+      "zero_share": 0.08,
+      "establishments": 4
+    },
+    {
+      "chain": "SEASONS",
+      "inspections": 14,
+      "violations": 131,
+      "mean_per_inspection": 9.36,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "DUCK",
+      "inspections": 9,
+      "violations": 24,
+      "mean_per_inspection": 2.67,
+      "zero_share": 0.11,
+      "establishments": 4
+    },
+    {
+      "chain": "EAST END",
+      "inspections": 15,
+      "violations": 124,
+      "mean_per_inspection": 8.27,
+      "zero_share": 0.07,
+      "establishments": 4
+    },
+    {
+      "chain": "EASTPORT",
+      "inspections": 18,
+      "violations": 136,
+      "mean_per_inspection": 7.56,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "FAMILIA",
+      "inspections": 10,
+      "violations": 114,
+      "mean_per_inspection": 11.4,
+      "zero_share": 0.1,
+      "establishments": 4
+    },
+    {
+      "chain": "LOS AMIGOS",
+      "inspections": 15,
+      "violations": 139,
+      "mean_per_inspection": 9.27,
+      "zero_share": 0.27,
+      "establishments": 4
+    },
+    {
+      "chain": "MILLER",
+      "inspections": 14,
+      "violations": 100,
+      "mean_per_inspection": 7.14,
+      "zero_share": 0.07,
+      "establishments": 4
+    },
+    {
+      "chain": "OAKDALE",
+      "inspections": 12,
+      "violations": 53,
+      "mean_per_inspection": 4.42,
+      "zero_share": 0.33,
+      "establishments": 4
+    },
+    {
+      "chain": "NRGIZE",
+      "inspections": 14,
+      "violations": 154,
+      "mean_per_inspection": 11.0,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "PINE",
+      "inspections": 12,
+      "violations": 134,
+      "mean_per_inspection": 11.17,
+      "zero_share": 0.08,
+      "establishments": 4
+    },
+    {
+      "chain": "PECONIC",
+      "inspections": 9,
+      "violations": 71,
+      "mean_per_inspection": 7.89,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "PATCHOGUE",
+      "inspections": 16,
+      "violations": 148,
+      "mean_per_inspection": 9.25,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "PRINCESS",
+      "inspections": 20,
+      "violations": 312,
+      "mean_per_inspection": 15.6,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "PRIME",
+      "inspections": 9,
+      "violations": 137,
+      "mean_per_inspection": 15.22,
+      "zero_share": 0.11,
+      "establishments": 4
+    },
+    {
+      "chain": "SAKURA",
+      "inspections": 19,
+      "violations": 295,
+      "mean_per_inspection": 15.53,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "RESIDENCE",
+      "inspections": 12,
+      "violations": 92,
+      "mean_per_inspection": 7.67,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "JIMMYS",
+      "inspections": 12,
+      "violations": 187,
+      "mean_per_inspection": 15.58,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "LA CASA",
+      "inspections": 10,
+      "violations": 133,
+      "mean_per_inspection": 13.3,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "HOLY",
+      "inspections": 10,
+      "violations": 115,
+      "mean_per_inspection": 11.5,
+      "zero_share": 0.1,
+      "establishments": 4
+    },
+    {
+      "chain": "HOUSE",
+      "inspections": 15,
+      "violations": 164,
+      "mean_per_inspection": 10.93,
+      "zero_share": 0.07,
+      "establishments": 4
+    },
+    {
+      "chain": "ROLLING",
+      "inspections": 10,
+      "violations": 82,
+      "mean_per_inspection": 8.2,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "ROYAL",
+      "inspections": 16,
+      "violations": 220,
+      "mean_per_inspection": 13.75,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "KILWINS",
+      "inspections": 13,
+      "violations": 85,
+      "mean_per_inspection": 6.54,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "WILD",
+      "inspections": 18,
+      "violations": 236,
+      "mean_per_inspection": 13.11,
+      "zero_share": 0.06,
+      "establishments": 4
+    },
+    {
+      "chain": "MASTIC",
+      "inspections": 13,
+      "violations": 145,
+      "mean_per_inspection": 11.15,
+      "zero_share": 0.08,
+      "establishments": 4
+    },
+    {
+      "chain": "MING",
+      "inspections": 22,
+      "violations": 334,
+      "mean_per_inspection": 15.18,
+      "zero_share": 0.05,
+      "establishments": 4
+    },
+    {
+      "chain": "LUCKY",
+      "inspections": 17,
+      "violations": 216,
+      "mean_per_inspection": 12.71,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "LUCHARITOS",
+      "inspections": 13,
+      "violations": 107,
+      "mean_per_inspection": 8.23,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "MEDITERRANEAN",
+      "inspections": 16,
+      "violations": 141,
+      "mean_per_inspection": 8.81,
+      "zero_share": 0.06,
+      "establishments": 4
+    },
+    {
+      "chain": "MAMAS",
+      "inspections": 13,
+      "violations": 171,
+      "mean_per_inspection": 13.15,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "WEST BABYLON",
+      "inspections": 14,
+      "violations": 139,
+      "mean_per_inspection": 9.93,
+      "zero_share": 0.07,
+      "establishments": 4
+    },
+    {
+      "chain": "CARLOS",
+      "inspections": 14,
+      "violations": 195,
+      "mean_per_inspection": 13.93,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "THE COUNTRY",
+      "inspections": 15,
+      "violations": 209,
+      "mean_per_inspection": 13.93,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "THE PATCHOGUE",
+      "inspections": 7,
+      "violations": 56,
+      "mean_per_inspection": 8.0,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "TUTTO",
+      "inspections": 12,
+      "violations": 175,
+      "mean_per_inspection": 14.58,
+      "zero_share": 0.08,
+      "establishments": 4
+    },
+    {
+      "chain": "THE CLUBHOUSE",
+      "inspections": 6,
+      "violations": 43,
+      "mean_per_inspection": 7.17,
+      "zero_share": 0.17,
+      "establishments": 4
+    },
+    {
+      "chain": "BROOKHAVEN",
+      "inspections": 9,
+      "violations": 33,
+      "mean_per_inspection": 3.67,
+      "zero_share": 0.11,
+      "establishments": 4
+    },
+    {
+      "chain": "ARAMARK",
+      "inspections": 13,
+      "violations": 100,
+      "mean_per_inspection": 7.69,
+      "zero_share": 0.0,
+      "establishments": 4
+    },
+    {
+      "chain": "ATLANTIC",
+      "inspections": 8,
+      "violations": 78,
+      "mean_per_inspection": 9.75,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "BARNES",
+      "inspections": 8,
+      "violations": 69,
+      "mean_per_inspection": 8.62,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "BUONA",
+      "inspections": 10,
+      "violations": 138,
+      "mean_per_inspection": 13.8,
+      "zero_share": 0.1,
+      "establishments": 3
+    },
+    {
+      "chain": "BROWNSTONES",
+      "inspections": 14,
+      "violations": 151,
+      "mean_per_inspection": 10.79,
+      "zero_share": 0.07,
+      "establishments": 3
+    },
+    {
+      "chain": "CALIFORNIA",
+      "inspections": 10,
+      "violations": 118,
+      "mean_per_inspection": 11.8,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "TERRACE",
+      "inspections": 8,
+      "violations": 99,
+      "mean_per_inspection": 12.38,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "VIVA",
+      "inspections": 9,
+      "violations": 128,
+      "mean_per_inspection": 14.22,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "THE BLUE",
+      "inspections": 11,
+      "violations": 99,
+      "mean_per_inspection": 9.0,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "WEST MIDDLE",
+      "inspections": 8,
+      "violations": 32,
+      "mean_per_inspection": 4.0,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "ANGELOS",
+      "inspections": 10,
+      "violations": 130,
+      "mean_per_inspection": 13.0,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "WELCOME",
+      "inspections": 6,
+      "violations": 29,
+      "mean_per_inspection": 4.83,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "WADING",
+      "inspections": 8,
+      "violations": 78,
+      "mean_per_inspection": 9.75,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "MILLERS",
+      "inspections": 9,
+      "violations": 102,
+      "mean_per_inspection": 11.33,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "MOUNT",
+      "inspections": 11,
+      "violations": 104,
+      "mean_per_inspection": 9.45,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "NATHANS",
+      "inspections": 10,
+      "violations": 121,
+      "mean_per_inspection": 12.1,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "LUIGIS",
+      "inspections": 10,
+      "violations": 126,
+      "mean_per_inspection": 12.6,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "HONG",
+      "inspections": 12,
+      "violations": 133,
+      "mean_per_inspection": 11.08,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "INDIAN",
+      "inspections": 8,
+      "violations": 76,
+      "mean_per_inspection": 9.5,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "SABOR",
+      "inspections": 14,
+      "violations": 187,
+      "mean_per_inspection": 13.36,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "RIDGE",
+      "inspections": 9,
+      "violations": 77,
+      "mean_per_inspection": 8.56,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "NEW YORK",
+      "inspections": 12,
+      "violations": 109,
+      "mean_per_inspection": 9.08,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "HOLIDAY",
+      "inspections": 8,
+      "violations": 48,
+      "mean_per_inspection": 6.0,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "RINCON",
+      "inspections": 8,
+      "violations": 148,
+      "mean_per_inspection": 18.5,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "EASTERN",
+      "inspections": 8,
+      "violations": 86,
+      "mean_per_inspection": 10.75,
+      "zero_share": 0.12,
+      "establishments": 3
+    },
+    {
+      "chain": "HAAGEN",
+      "inspections": 8,
+      "violations": 118,
+      "mean_per_inspection": 14.75,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "CHANGING",
+      "inspections": 9,
+      "violations": 136,
+      "mean_per_inspection": 15.11,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "CENTRAL",
+      "inspections": 10,
+      "violations": 55,
+      "mean_per_inspection": 5.5,
+      "zero_share": 0.2,
+      "establishments": 3
+    },
+    {
+      "chain": "HALF",
+      "inspections": 8,
+      "violations": 50,
+      "mean_per_inspection": 6.25,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "CHANS",
+      "inspections": 15,
+      "violations": 199,
+      "mean_per_inspection": 13.27,
+      "zero_share": 0.07,
+      "establishments": 3
+    },
+    {
+      "chain": "LOMBARDIS",
+      "inspections": 9,
+      "violations": 137,
+      "mean_per_inspection": 15.22,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "LAKE",
+      "inspections": 12,
+      "violations": 218,
+      "mean_per_inspection": 18.17,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "JADE",
+      "inspections": 10,
+      "violations": 136,
+      "mean_per_inspection": 13.6,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "SILVER",
+      "inspections": 11,
+      "violations": 60,
+      "mean_per_inspection": 5.45,
+      "zero_share": 0.18,
+      "establishments": 3
+    },
+    {
+      "chain": "SOUTH BAY",
+      "inspections": 6,
+      "violations": 47,
+      "mean_per_inspection": 7.83,
+      "zero_share": 0.17,
+      "establishments": 3
+    },
+    {
+      "chain": "SOUTH SHORE",
+      "inspections": 5,
+      "violations": 49,
+      "mean_per_inspection": 9.8,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "ALFREDOS",
+      "inspections": 10,
+      "violations": 149,
+      "mean_per_inspection": 14.9,
+      "zero_share": 0.1,
+      "establishments": 3
+    },
+    {
+      "chain": "YOGURT",
+      "inspections": 8,
+      "violations": 88,
+      "mean_per_inspection": 11.0,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "CHUNG",
+      "inspections": 7,
+      "violations": 56,
+      "mean_per_inspection": 8.0,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "CHENS",
+      "inspections": 12,
+      "violations": 147,
+      "mean_per_inspection": 12.25,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "CHARLES",
+      "inspections": 9,
+      "violations": 33,
+      "mean_per_inspection": 3.67,
+      "zero_share": 0.11,
+      "establishments": 3
+    },
+    {
+      "chain": "CIROS",
+      "inspections": 8,
+      "violations": 117,
+      "mean_per_inspection": 14.62,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "EAST ISLIP",
+      "inspections": 9,
+      "violations": 41,
+      "mean_per_inspection": 4.56,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "DAIRY",
+      "inspections": 11,
+      "violations": 76,
+      "mean_per_inspection": 6.91,
+      "zero_share": 0.09,
+      "establishments": 3
+    },
+    {
+      "chain": "CLIFFS",
+      "inspections": 11,
+      "violations": 135,
+      "mean_per_inspection": 12.27,
+      "zero_share": 0.0,
+      "establishments": 3
+    },
+    {
+      "chain": "UNITED",
+      "inspections": 3,
+      "violations": 1,
+      "mean_per_inspection": 0.33,
+      "zero_share": 0.67,
+      "establishments": 2
+    },
+    {
+      "chain": "BRENTWOOD",
+      "inspections": 6,
+      "violations": 43,
+      "mean_per_inspection": 7.17,
+      "zero_share": 0.0,
+      "establishments": 2
+    },
+    {
+      "chain": "THE BAGEL",
+      "inspections": 7,
+      "violations": 89,
+      "mean_per_inspection": 12.71,
+      "zero_share": 0.0,
+      "establishments": 2
+    },
+    {
+      "chain": "RUBY",
+      "inspections": 6,
+      "violations": 53,
+      "mean_per_inspection": 8.83,
+      "zero_share": 0.0,
+      "establishments": 2
+    },
+    {
+      "chain": "LOYAL",
+      "inspections": 6,
+      "violations": 38,
+      "mean_per_inspection": 6.33,
+      "zero_share": 0.0,
+      "establishments": 2
+    },
+    {
+      "chain": "FRANK",
+      "inspections": 7,
+      "violations": 31,
+      "mean_per_inspection": 4.43,
+      "zero_share": 0.0,
+      "establishments": 2
+    },
+    {
+      "chain": "MICHELANGELO",
+      "inspections": 6,
+      "violations": 79,
+      "mean_per_inspection": 13.17,
+      "zero_share": 0.0,
+      "establishments": 2
+    },
+    {
+      "chain": "PRIMO",
+      "inspections": 8,
+      "violations": 139,
+      "mean_per_inspection": 17.38,
+      "zero_share": 0.0,
+      "establishments": 2
+    },
+    {
+      "chain": "MICHAEL",
+      "inspections": 7,
+      "violations": 90,
+      "mean_per_inspection": 12.86,
+      "zero_share": 0.0,
+      "establishments": 2
+    },
+    {
+      "chain": "LOBSTER",
+      "inspections": 8,
+      "violations": 52,
+      "mean_per_inspection": 6.5,
+      "zero_share": 0.0,
+      "establishments": 2
+    },
+    {
+      "chain": "EMILIOS",
+      "inspections": 5,
+      "violations": 70,
+      "mean_per_inspection": 14.0,
+      "zero_share": 0.0,
+      "establishments": 2
+    },
+    {
+      "chain": "JOHNNY",
+      "inspections": 7,
+      "violations": 37,
+      "mean_per_inspection": 5.29,
+      "zero_share": 0.14,
+      "establishments": 2
+    },
+    {
+      "chain": "GRAND",
+      "inspections": 8,
+      "violations": 118,
+      "mean_per_inspection": 14.75,
+      "zero_share": 0.0,
+      "establishments": 2
+    },
+    {
+      "chain": "FOUR",
+      "inspections": 7,
+      "violations": 97,
+      "mean_per_inspection": 13.86,
+      "zero_share": 0.0,
+      "establishments": 2
+    },
+    {
+      "chain": "MANGIA",
+      "inspections": 3,
+      "violations": 48,
+      "mean_per_inspection": 16.0,
+      "zero_share": 0.0,
+      "establishments": 1
+    },
+    {
+      "chain": "ANSWER",
+      "inspections": 2,
+      "violations": 0,
+      "mean_per_inspection": 0.0,
+      "zero_share": 1.0,
+      "establishments": 1
+    },
+    {
+      "chain": "JOHNS",
+      "inspections": 4,
+      "violations": 28,
+      "mean_per_inspection": 7.0,
+      "zero_share": 0.0,
+      "establishments": 1
+    },
+    {
+      "chain": "SODEXO",
+      "inspections": 5,
+      "violations": 43,
+      "mean_per_inspection": 8.6,
+      "zero_share": 0.0,
+      "establishments": 1
+    },
+    {
+      "chain": "WINGSTOP",
+      "inspections": 6,
+      "violations": 40,
+      "mean_per_inspection": 6.67,
+      "zero_share": 0.0,
+      "establishments": 1
+    },
+    {
+      "chain": "SUBURBAN",
+      "inspections": 3,
+      "violations": 65,
+      "mean_per_inspection": 21.67,
+      "zero_share": 0.0,
+      "establishments": 1
+    }
+  ]
+}

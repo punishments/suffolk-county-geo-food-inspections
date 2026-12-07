@@ -1,0 +1,834 @@
+{
+  "layers": [
+    {
+      "year": 2016,
+      "layer": "Restaurant_Violation_Details_2016",
+      "server_count": 58135,
+      "rows_fetched": 58135,
+      "unique_oids": 58135,
+      "reconciles": true,
+      "spatial": true,
+      "raw_sha256": "d7ab7b029de9891b",
+      "fetched_utc": "2026-12-07T06:18:45+00:00"
+    },
+    {
+      "year": 2017,
+      "layer": "RestaurantViolation2017",
+      "server_count": 45284,
+      "rows_fetched": 45284,
+      "unique_oids": 45284,
+      "reconciles": true,
+      "spatial": false,
+      "raw_sha256": "fb33a604b44ec168",
+      "fetched_utc": "2026-12-07T06:18:58+00:00"
+    },
+    {
+      "year": 2018,
+      "layer": "RestaurantViolations2018",
+      "server_count": 40027,
+      "rows_fetched": 40027,
+      "unique_oids": 40027,
+      "reconciles": true,
+      "spatial": false,
+      "raw_sha256": "fb4222d5089ffe78",
+      "fetched_utc": "2026-12-07T06:19:10+00:00"
+    },
+    {
+      "year": 2019,
+      "layer": "RestaurantViolation2019",
+      "server_count": 42659,
+      "rows_fetched": 42659,
+      "unique_oids": 42659,
+      "reconciles": true,
+      "spatial": false,
+      "raw_sha256": "27751ac2f842c269",
+      "fetched_utc": "2026-12-07T06:19:22+00:00"
+    },
+    {
+      "year": 2020,
+      "layer": "RestaurantViolations2020",
+      "server_count": 17133,
+      "rows_fetched": 17133,
+      "unique_oids": 17133,
+      "reconciles": true,
+      "spatial": false,
+      "raw_sha256": "2914e16d8e448b47",
+      "fetched_utc": "2026-12-07T06:19:27+00:00"
+    },
+    {
+      "year": 2021,
+      "layer": "Restaurant_Violations_2021",
+      "server_count": 21485,
+      "rows_fetched": 21485,
+      "unique_oids": 21485,
+      "reconciles": true,
+      "spatial": false,
+      "raw_sha256": "b64266c748152e69",
+      "fetched_utc": "2026-12-07T06:19:34+00:00"
+    },
+    {
+      "year": 2022,
+      "layer": "Restaurant_Violations_2022",
+      "server_count": 37893,
+      "rows_fetched": 37893,
+      "unique_oids": 37893,
+      "reconciles": true,
+      "spatial": false,
+      "raw_sha256": "4e3e3694e85f5885",
+      "fetched_utc": "2026-12-07T06:19:44+00:00"
+    },
+    {
+      "year": 2023,
+      "layer": "Restaurant_Violations_2023",
+      "server_count": 33270,
+      "rows_fetched": 33270,
+      "unique_oids": 33270,
+      "reconciles": true,
+      "spatial": false,
+      "raw_sha256": "f4eea5266d69bac9",
+      "fetched_utc": "2026-12-07T06:19:53+00:00"
+    },
+    {
+      "year": 2024,
+      "layer": "RestaurantViolations2024",
+      "server_count": 55566,
+      "rows_fetched": 55566,
+      "unique_oids": 55566,
+      "reconciles": true,
+      "spatial": false,
+      "raw_sha256": "8a74cb0c823c4f18",
+      "fetched_utc": "2026-12-07T06:20:07+00:00"
+    },
+    {
+      "year": 2025,
+      "layer": "RestaurantViolations2025",
+      "server_count": 52277,
+      "rows_fetched": 52277,
+      "unique_oids": 52277,
+      "reconciles": true,
+      "spatial": true,
+      "raw_sha256": "dc8f020ee64ce3dd",
+      "fetched_utc": "2026-12-07T06:20:21+00:00"
+    }
+  ],
+  "missingness": [
+    {
+      "year": 2016,
+      "rows": 58135,
+      "raw_id_missing": 0,
+      "raw_name_missing": 1,
+      "raw_address_missing": 0,
+      "raw_zip_missing": 0,
+      "raw_section_missing": 11290,
+      "raw_text_missing": 1191,
+      "section_missing_but_text_present": 10100,
+      "zero_violation_markers": 1190,
+      "invalid_date": 0
+    },
+    {
+      "year": 2017,
+      "rows": 45284,
+      "raw_id_missing": 0,
+      "raw_name_missing": 0,
+      "raw_address_missing": 416,
+      "raw_zip_missing": 0,
+      "raw_section_missing": 3786,
+      "raw_text_missing": 3786,
+      "section_missing_but_text_present": 0,
+      "zero_violation_markers": 3786,
+      "invalid_date": 0
+    },
+    {
+      "year": 2018,
+      "rows": 40027,
+      "raw_id_missing": 40027,
+      "raw_name_missing": 0,
+      "raw_address_missing": 251,
+      "raw_zip_missing": 0,
+      "raw_section_missing": 3249,
+      "raw_text_missing": 3249,
+      "section_missing_but_text_present": 0,
+      "zero_violation_markers": 3249,
+      "invalid_date": 0
+    },
+    {
+      "year": 2019,
+      "rows": 42659,
+      "raw_id_missing": 0,
+      "raw_name_missing": 0,
+      "raw_address_missing": 169,
+      "raw_zip_missing": 0,
+      "raw_section_missing": 3450,
+      "raw_text_missing": 3450,
+      "section_missing_but_text_present": 0,
+      "zero_violation_markers": 3450,
+      "invalid_date": 0
+    },
+    {
+      "year": 2020,
+      "rows": 17133,
+      "raw_id_missing": 0,
+      "raw_name_missing": 0,
+      "raw_address_missing": 74,
+      "raw_zip_missing": 0,
+      "raw_section_missing": 1489,
+      "raw_text_missing": 1478,
+      "section_missing_but_text_present": 11,
+      "zero_violation_markers": 1478,
+      "invalid_date": 0
+    },
+    {
+      "year": 2021,
+      "rows": 21485,
+      "raw_id_missing": 0,
+      "raw_name_missing": 0,
+      "raw_address_missing": 200,
+      "raw_zip_missing": 0,
+      "raw_section_missing": 1879,
+      "raw_text_missing": 1866,
+      "section_missing_but_text_present": 13,
+      "zero_violation_markers": 1866,
+      "invalid_date": 0
+    },
+    {
+      "year": 2022,
+      "rows": 37893,
+      "raw_id_missing": 0,
+      "raw_name_missing": 0,
+      "raw_address_missing": 142,
+      "raw_zip_missing": 0,
+      "raw_section_missing": 2859,
+      "raw_text_missing": 2832,
+      "section_missing_but_text_present": 27,
+      "zero_violation_markers": 2832,
+      "invalid_date": 0
+    },
+    {
+      "year": 2023,
+      "rows": 33270,
+      "raw_id_missing": 0,
+      "raw_name_missing": 0,
+      "raw_address_missing": 35,
+      "raw_zip_missing": 6,
+      "raw_section_missing": 0,
+      "raw_text_missing": 19,
+      "section_missing_but_text_present": 0,
+      "zero_violation_markers": 0,
+      "invalid_date": 0
+    },
+    {
+      "year": 2024,
+      "rows": 55566,
+      "raw_id_missing": 0,
+      "raw_name_missing": 0,
+      "raw_address_missing": 0,
+      "raw_zip_missing": 0,
+      "raw_section_missing": 0,
+      "raw_text_missing": 67,
+      "section_missing_but_text_present": 0,
+      "zero_violation_markers": 0,
+      "invalid_date": 0
+    },
+    {
+      "year": 2025,
+      "rows": 52277,
+      "raw_id_missing": 0,
+      "raw_name_missing": 0,
+      "raw_address_missing": 0,
+      "raw_zip_missing": 0,
+      "raw_section_missing": 0,
+      "raw_text_missing": 101,
+      "section_missing_but_text_present": 0,
+      "zero_violation_markers": 0,
+      "invalid_date": 0
+    }
+  ],
+  "identity_by_year": [
+    {
+      "source_year": 2016,
+      "facility_id_present": 58135,
+      "distinct_source_ids": 4743
+    },
+    {
+      "source_year": 2017,
+      "facility_id_present": 45284,
+      "distinct_source_ids": 3620
+    },
+    {
+      "source_year": 2018,
+      "facility_id_present": 0,
+      "distinct_source_ids": 0
+    },
+    {
+      "source_year": 2019,
+      "facility_id_present": 42659,
+      "distinct_source_ids": 3322
+    },
+    {
+      "source_year": 2020,
+      "facility_id_present": 17133,
+      "distinct_source_ids": 1498
+    },
+    {
+      "source_year": 2021,
+      "facility_id_present": 21485,
+      "distinct_source_ids": 1886
+    },
+    {
+      "source_year": 2022,
+      "facility_id_present": 37893,
+      "distinct_source_ids": 2807
+    },
+    {
+      "source_year": 2023,
+      "facility_id_present": 33270,
+      "distinct_source_ids": 2838
+    },
+    {
+      "source_year": 2024,
+      "facility_id_present": 55566,
+      "distinct_source_ids": 4383
+    },
+    {
+      "source_year": 2025,
+      "facility_id_present": 52277,
+      "distinct_source_ids": 3941
+    }
+  ],
+  "zip_quality": [
+    {
+      "source_year": 2016,
+      "invalid_format": 1,
+      "leading_zero_repaired": 38,
+      "missing": 0,
+      "ok": 58096
+    },
+    {
+      "source_year": 2017,
+      "invalid_format": 0,
+      "leading_zero_repaired": 27,
+      "missing": 0,
+      "ok": 45257
+    },
+    {
+      "source_year": 2018,
+      "invalid_format": 0,
+      "leading_zero_repaired": 35,
+      "missing": 0,
+      "ok": 39992
+    },
+    {
+      "source_year": 2019,
+      "invalid_format": 0,
+      "leading_zero_repaired": 40,
+      "missing": 0,
+      "ok": 42619
+    },
+    {
+      "source_year": 2020,
+      "invalid_format": 0,
+      "leading_zero_repaired": 0,
+      "missing": 0,
+      "ok": 17133
+    },
+    {
+      "source_year": 2021,
+      "invalid_format": 0,
+      "leading_zero_repaired": 0,
+      "missing": 0,
+      "ok": 21485
+    },
+    {
+      "source_year": 2022,
+      "invalid_format": 0,
+      "leading_zero_repaired": 0,
+      "missing": 0,
+      "ok": 37893
+    },
+    {
+      "source_year": 2023,
+      "invalid_format": 13,
+      "leading_zero_repaired": 0,
+      "missing": 6,
+      "ok": 33251
+    },
+    {
+      "source_year": 2024,
+      "invalid_format": 0,
+      "leading_zero_repaired": 51,
+      "missing": 0,
+      "ok": 55515
+    },
+    {
+      "source_year": 2025,
+      "invalid_format": 0,
+      "leading_zero_repaired": 0,
+      "missing": 0,
+      "ok": 52277
+    }
+  ],
+  "section_parse": [
+    {
+      "source_year": 2016,
+      "from_text_citation": 0,
+      "no_section": 11290,
+      "ok": 46844,
+      "repaired_missing_leading_digit": 0,
+      "truncated_unparsed": 0,
+      "unparsed": 1
+    },
+    {
+      "source_year": 2017,
+      "from_text_citation": 440,
+      "no_section": 3786,
+      "ok": 40628,
+      "repaired_missing_leading_digit": 2,
+      "truncated_unparsed": 6,
+      "unparsed": 422
+    },
+    {
+      "source_year": 2018,
+      "from_text_citation": 832,
+      "no_section": 3249,
+      "ok": 35544,
+      "repaired_missing_leading_digit": 10,
+      "truncated_unparsed": 7,
+      "unparsed": 385
+    },
+    {
+      "source_year": 2019,
+      "from_text_citation": 1957,
+      "no_section": 3450,
+      "ok": 37112,
+      "repaired_missing_leading_digit": 1,
+      "truncated_unparsed": 23,
+      "unparsed": 116
+    },
+    {
+      "source_year": 2020,
+      "from_text_citation": 1054,
+      "no_section": 1489,
+      "ok": 14543,
+      "repaired_missing_leading_digit": 0,
+      "truncated_unparsed": 5,
+      "unparsed": 42
+    },
+    {
+      "source_year": 2021,
+      "from_text_citation": 1148,
+      "no_section": 1879,
+      "ok": 18411,
+      "repaired_missing_leading_digit": 1,
+      "truncated_unparsed": 0,
+      "unparsed": 46
+    },
+    {
+      "source_year": 2022,
+      "from_text_citation": 1841,
+      "no_section": 2859,
+      "ok": 33092,
+      "repaired_missing_leading_digit": 7,
+      "truncated_unparsed": 0,
+      "unparsed": 94
+    },
+    {
+      "source_year": 2023,
+      "from_text_citation": 1040,
+      "no_section": 0,
+      "ok": 32159,
+      "repaired_missing_leading_digit": 71,
+      "truncated_unparsed": 0,
+      "unparsed": 0
+    },
+    {
+      "source_year": 2024,
+      "from_text_citation": 3357,
+      "no_section": 0,
+      "ok": 51808,
+      "repaired_missing_leading_digit": 401,
+      "truncated_unparsed": 0,
+      "unparsed": 0
+    },
+    {
+      "source_year": 2025,
+      "from_text_citation": 2228,
+      "no_section": 0,
+      "ok": 48945,
+      "repaired_missing_leading_digit": 0,
+      "truncated_unparsed": 2,
+      "unparsed": 1102
+    }
+  ],
+  "code_family": [
+    {
+      "source_year": 2016,
+      "NULL": 11290,
+      "NYS Public Health Law": 0,
+      "Other": 1,
+      "SC Admin Ch. 558": 0,
+      "SC Admin Ch. 700": 0,
+      "SC-760 (food service code)": 46844,
+      "SC-760 (truncated prefix)": 0
+    },
+    {
+      "source_year": 2017,
+      "NULL": 3786,
+      "NYS Public Health Law": 456,
+      "Other": 431,
+      "SC Admin Ch. 558": 0,
+      "SC Admin Ch. 700": 0,
+      "SC-760 (food service code)": 40609,
+      "SC-760 (truncated prefix)": 2
+    },
+    {
+      "source_year": 2018,
+      "NULL": 3249,
+      "NYS Public Health Law": 439,
+      "Other": 387,
+      "SC Admin Ch. 558": 0,
+      "SC Admin Ch. 700": 406,
+      "SC-760 (food service code)": 35536,
+      "SC-760 (truncated prefix)": 10
+    },
+    {
+      "source_year": 2019,
+      "NULL": 3450,
+      "NYS Public Health Law": 459,
+      "Other": 129,
+      "SC Admin Ch. 558": 0,
+      "SC Admin Ch. 700": 1512,
+      "SC-760 (food service code)": 37108,
+      "SC-760 (truncated prefix)": 1
+    },
+    {
+      "source_year": 2020,
+      "NULL": 1489,
+      "NYS Public Health Law": 161,
+      "Other": 43,
+      "SC Admin Ch. 558": 0,
+      "SC Admin Ch. 700": 898,
+      "SC-760 (food service code)": 14542,
+      "SC-760 (truncated prefix)": 0
+    },
+    {
+      "source_year": 2021,
+      "NULL": 1879,
+      "NYS Public Health Law": 199,
+      "Other": 46,
+      "SC Admin Ch. 558": 0,
+      "SC Admin Ch. 700": 955,
+      "SC-760 (food service code)": 18405,
+      "SC-760 (truncated prefix)": 1
+    },
+    {
+      "source_year": 2022,
+      "NULL": 2859,
+      "NYS Public Health Law": 368,
+      "Other": 81,
+      "SC Admin Ch. 558": 0,
+      "SC Admin Ch. 700": 1488,
+      "SC-760 (food service code)": 33090,
+      "SC-760 (truncated prefix)": 7
+    },
+    {
+      "source_year": 2023,
+      "NULL": 0,
+      "NYS Public Health Law": 341,
+      "Other": 0,
+      "SC Admin Ch. 558": 98,
+      "SC Admin Ch. 700": 607,
+      "SC-760 (food service code)": 32153,
+      "SC-760 (truncated prefix)": 71
+    },
+    {
+      "source_year": 2024,
+      "NULL": 0,
+      "NYS Public Health Law": 683,
+      "Other": 0,
+      "SC Admin Ch. 558": 335,
+      "SC Admin Ch. 700": 2344,
+      "SC-760 (food service code)": 51803,
+      "SC-760 (truncated prefix)": 401
+    },
+    {
+      "source_year": 2025,
+      "NULL": 0,
+      "NYS Public Health Law": 2037,
+      "Other": 0,
+      "SC Admin Ch. 558": 227,
+      "SC Admin Ch. 700": 1074,
+      "SC-760 (food service code)": 48939,
+      "SC-760 (truncated prefix)": 0
+    }
+  ],
+  "duplicates": [
+    {
+      "source_year": 2016,
+      "rows": 58135,
+      "duplicate_copies": 40990
+    },
+    {
+      "source_year": 2017,
+      "rows": 45284,
+      "duplicate_copies": 15
+    },
+    {
+      "source_year": 2018,
+      "rows": 40027,
+      "duplicate_copies": 5
+    },
+    {
+      "source_year": 2019,
+      "rows": 42659,
+      "duplicate_copies": 4
+    },
+    {
+      "source_year": 2020,
+      "rows": 17133,
+      "duplicate_copies": 0
+    },
+    {
+      "source_year": 2021,
+      "rows": 21485,
+      "duplicate_copies": 0
+    },
+    {
+      "source_year": 2022,
+      "rows": 37893,
+      "duplicate_copies": 95
+    },
+    {
+      "source_year": 2023,
+      "rows": 33270,
+      "duplicate_copies": 22
+    },
+    {
+      "source_year": 2024,
+      "rows": 55566,
+      "duplicate_copies": 24
+    },
+    {
+      "source_year": 2025,
+      "rows": 52277,
+      "duplicate_copies": 1
+    }
+  ],
+  "identity_link_methods": [
+    {
+      "source_year": 2016,
+      "ambiguous_name_address": 202,
+      "name_address_match": 25587,
+      "source_facility_id": 0,
+      "unlinked_no_match": 32346
+    },
+    {
+      "source_year": 2017,
+      "ambiguous_name_address": 0,
+      "name_address_match": 0,
+      "source_facility_id": 45284,
+      "unlinked_no_match": 0
+    },
+    {
+      "source_year": 2018,
+      "ambiguous_name_address": 99,
+      "name_address_match": 38443,
+      "source_facility_id": 0,
+      "unlinked_no_match": 1485
+    },
+    {
+      "source_year": 2019,
+      "ambiguous_name_address": 0,
+      "name_address_match": 0,
+      "source_facility_id": 42659,
+      "unlinked_no_match": 0
+    },
+    {
+      "source_year": 2020,
+      "ambiguous_name_address": 0,
+      "name_address_match": 0,
+      "source_facility_id": 17133,
+      "unlinked_no_match": 0
+    },
+    {
+      "source_year": 2021,
+      "ambiguous_name_address": 0,
+      "name_address_match": 0,
+      "source_facility_id": 21485,
+      "unlinked_no_match": 0
+    },
+    {
+      "source_year": 2022,
+      "ambiguous_name_address": 0,
+      "name_address_match": 0,
+      "source_facility_id": 37893,
+      "unlinked_no_match": 0
+    },
+    {
+      "source_year": 2023,
+      "ambiguous_name_address": 0,
+      "name_address_match": 0,
+      "source_facility_id": 33270,
+      "unlinked_no_match": 0
+    },
+    {
+      "source_year": 2024,
+      "ambiguous_name_address": 0,
+      "name_address_match": 0,
+      "source_facility_id": 55566,
+      "unlinked_no_match": 0
+    },
+    {
+      "source_year": 2025,
+      "ambiguous_name_address": 0,
+      "name_address_match": 0,
+      "source_facility_id": 52277,
+      "unlinked_no_match": 0
+    }
+  ],
+  "classification_method_confidence": [
+    {
+      "category_method": "keyword_fallback",
+      "category_confidence": "low",
+      "rows": 3446
+    },
+    {
+      "category_method": "keyword_fallback",
+      "category_confidence": "medium",
+      "rows": 5529
+    },
+    {
+      "category_method": "narrative_pest_evidence",
+      "category_confidence": "medium",
+      "rows": 5656
+    },
+    {
+      "category_method": "none",
+      "category_confidence": "none",
+      "rows": 198
+    },
+    {
+      "category_method": "section_rule",
+      "category_confidence": "high",
+      "rows": 329893
+    }
+  ],
+  "pest_subtypes": [
+    {
+      "pest_class": "conducive_condition",
+      "rows": 1414
+    },
+    {
+      "pest_class": "observed_pest_activity",
+      "rows": 4941
+    },
+    {
+      "pest_class": "pesticide_misuse",
+      "rows": 849
+    },
+    {
+      "pest_class": "preventive_deficiency",
+      "rows": 2240
+    }
+  ],
+  "coverage": {
+    "coords_source_rows_by_year": {
+      "2016": 0,
+      "2017": 0,
+      "2018": 0,
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 52277
+    },
+    "violation_rows_with_coords_share": 0.7567,
+    "inspections_with_coords_share": 0.7151,
+    "date_range_by_analysis_year": [
+      {
+        "source_year": 2016,
+        "min": "2011-01-05",
+        "max": "2016-12-30"
+      },
+      {
+        "source_year": 2017,
+        "min": "2017-01-02",
+        "max": "2017-12-28"
+      },
+      {
+        "source_year": 2018,
+        "min": "2018-01-02",
+        "max": "2018-12-30"
+      },
+      {
+        "source_year": 2019,
+        "min": "2019-01-01",
+        "max": "2019-12-30"
+      },
+      {
+        "source_year": 2020,
+        "min": "2020-01-01",
+        "max": "2020-12-30"
+      },
+      {
+        "source_year": 2021,
+        "min": "2021-01-05",
+        "max": "2021-12-30"
+      },
+      {
+        "source_year": 2022,
+        "min": "2022-01-04",
+        "max": "2022-12-30"
+      },
+      {
+        "source_year": 2023,
+        "min": "2023-01-03",
+        "max": "2023-10-31"
+      },
+      {
+        "source_year": 2024,
+        "min": "2024-01-02",
+        "max": "2024-12-23"
+      },
+      {
+        "source_year": 2025,
+        "min": "2025-01-02",
+        "max": "2025-12-31"
+      }
+    ]
+  },
+  "checks": {
+    "row_reconciliation_all_layers": true,
+    "total_rows_fetched": 403729,
+    "rows_after_transform_equals_fetched": true,
+    "dates_unparseable_or_out_of_range": 0,
+    "rows_with_suffolk_zip_flag_false": 3085
+  },
+  "build": {
+    "source_rows": 403729,
+    "zero_violation_markers": 17851,
+    "duplicate_rows_excluded": 41156,
+    "duplicate_rows_by_layer": {
+      "2016": 40990,
+      "2017": 15,
+      "2018": 5,
+      "2019": 4,
+      "2022": 95,
+      "2023": 22,
+      "2024": 24,
+      "2025": 1
+    },
+    "violation_rows_analysis": 344722,
+    "inspections_all": 33913,
+    "inspections_zero_violation": 1829,
+    "establishments": 8268,
+    "establishments_unlinked_key": 2783,
+    "establishments_permit_key": 0,
+    "establishments_with_coords": 3940,
+    "violation_rows_with_coords": 260865,
+    "inspections_with_coords": 24251,
+    "id_name_conflict_ids": 1446,
+    "name_conflict_rows": 112355
+  }
+}

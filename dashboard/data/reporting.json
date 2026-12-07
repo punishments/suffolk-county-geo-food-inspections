@@ -1,0 +1,38 @@
+{
+  "inspections_per_establishment_year_distribution": {
+    "1": 25807,
+    "2": 1457,
+    "3": 112,
+    "4": 18,
+    "5": 5,
+    "6": 2,
+    "8": 1
+  },
+  "share_establishment_years_with_1_inspection": 0.942,
+  "follow_up_within_60d": {
+    "False": {
+      "inspections": 28462,
+      "mean_violations": 11.35
+    },
+    "True": {
+      "inspections": 712,
+      "mean_violations": 7.9
+    }
+  },
+  "spearman_inspections_vs_mean_violations": 0.038,
+  "spearman_p": 2.054363837776572e-10,
+  "inspection_counts_by_month_2017_2025": {
+    "1": 2902,
+    "2": 2819,
+    "3": 3140,
+    "4": 2331,
+    "5": 2084,
+    "6": 1665,
+    "7": 1579,
+    "8": 2139,
+    "9": 2476,
+    "10": 3075,
+    "11": 2278,
+    "12": 2686
+  }
+}

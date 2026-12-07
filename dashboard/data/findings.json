@@ -1,0 +1,277 @@
+[
+ {
+  "id": "concentration",
+  "title": "A minority of establishments accounts for most violations",
+  "finding": "Violations are concentrated among a minority of establishments.",
+  "evidence": [
+   "7,516 establishments have at least one violation (2017–2025 dedup).",
+   "Top 10% hold 29.4% of violations; top 20% hold 50.3%; Gini = 0.51.",
+   "Median establishment: 34 violations; maximum: 296."
+  ],
+  "magnitude": "Descriptive concentration; no hypothesis test. Gini of 0.51 indicates substantial inequality.",
+  "interpretation": "Problems are not spread evenly. A persistent subset of establishments accounts for a disproportionate share of cited conditions.",
+  "alternatives": "Establishments with more inspections accumulate more violations by construction; complaint-driven or targeted inspections can also select high-risk premises.",
+  "limitations": "Counts are not normalised by inspection frequency here (see Establishments explorer for per-inspection figures). Establishment identity relies on source facility IDs plus name–address matching; some IDs carry conflicting names.",
+  "view": {
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "mode": "unique"
+  }
+ },
+ {
+  "id": "recurrence",
+  "title": "Almost half of all violations repeat a section cited before",
+  "finding": "Repeat citations are common: the same code section is cited again at the same establishment.",
+  "evidence": [
+   "47.3% of deduplicated violations repeat an earlier citation of the same section at the same establishment.",
+   "45.9% of establishment–section pairs appear in two or more inspections."
+  ],
+  "magnitude": "Descriptive; the repeat share is reported overall. Per-category shares are in the Relationships tab and results/recurrence.json.",
+  "interpretation": "Corrective action after a citation is incomplete for a large share of recorded issues, or conditions recur between inspections.",
+  "alternatives": "Repeat inspections raise the chance of re-citing a section; the same code can be cited in different inspections for unrelated events.",
+  "limitations": "Corrective-action and follow-up outcomes are not in the source, so the cause of repetition cannot be distinguished from inspection frequency.",
+  "view": {
+   "years": [
+    2025
+   ],
+   "recurring": true,
+   "mode": "recurring"
+  }
+ },
+ {
+  "id": "season",
+  "title": "Violations peak in winter and trough in early summer",
+  "finding": "Recorded violations follow a seasonal cycle with a winter peak and a June–July trough.",
+  "evidence": [
+   "Violation seasonal index: Jan 1.30, Feb 1.26, Oct 1.25; troughs Jul 0.59, Jun 0.59.",
+   "Inspection seasonal index: Jan 1.28, Mar 1.22, Jun 0.64, Jul 0.63."
+  ],
+  "magnitude": "Index = share of annual violations in the month × 12, pooled over 2017–2022 and 2024–2025.",
+  "interpretation": "Part of the pattern follows the inspection calendar: inspections themselves are more frequent in some months, so violation counts partly reflect sampling effort.",
+  "alternatives": "Seasonal menus and staffing, school and tourist-season demand, or pandemic-era disruptions in 2020–2021 (which are included in the pool).",
+  "limitations": "Eight full calendar years are pooled (2017–2022, 2024, 2025); 2023 is excluded because its data end on 31 October. No formal seasonal decomposition or significance test was applied to this index.",
+  "view": null
+ },
+ {
+  "id": "spatial",
+  "title": "Violations cluster in space, but count-based hotspots mostly track restaurant density",
+  "finding": "Establishments with more violations are spatially clustered, while many count-based hot cells are explained by where restaurants are concentrated.",
+  "evidence": [
+   "Global Moran's I = 0.111 across 3,940 establishments (k = 8 neighbours; permutation z = 13.0, p = 0.001).",
+   "Count-based Gi*: 4,491 hot cells (FDR 0.05) of 13,743 active 250 m cells.",
+   "Exposure-normalised Poisson neighbourhood test: 2,155 hot cells. Of the count-hot cells, 2,910 (64.8%) are not hot after normalising by establishments."
+  ],
+  "magnitude": "Moran's I is small but significant; the count-based hot-cell share (33% of active cells) is inflated by density.",
+  "interpretation": "Spatial autocorrelation is real, but count maps overstate hotspots in dense commercial corridors. The exposure-normalised map is the better guide to where violations per establishment are unusually high.",
+  "alternatives": "Shared commercial building conditions, neighbourhood-level inspection intensity, or geocoding that places many establishments at the same plaza point.",
+  "limitations": "Coordinates exist only for establishments in the 2025 geometry layer (3,940). Results reflect that subset, not all establishments ever inspected.",
+  "view": {
+   "years": [
+    2025
+   ],
+   "mode": "exposure"
+  }
+ },
+ {
+  "id": "persistence",
+  "title": "Hot cells persist across years, with some emergence since 2017",
+  "finding": "A large set of 250 m cells is repeatedly hot across the inspection years.",
+  "evidence": [
+   "852 cells were count-hot in at least 7 of 9 years (2017–2025).",
+   "866 cells were hot in 2025 but not in 2017.",
+   "Year-by-year hot-cell counts range from 3,335 to 4,673."
+  ],
+  "magnitude": "Persistence counts; no formal test of migration was performed.",
+  "interpretation": "Persistence is consistent with stable commercial concentrations. Emergence in 2025 may reflect the growing number of geocoded establishments in 2024–2025 rather than new hotspots.",
+  "alternatives": "Establishment turnover and survivorship: older years include only establishments still present in 2025.",
+  "limitations": "Strong survivorship bias: only establishments still geocoded in 2025 carry coordinates, so earlier-year maps cover survivors, not all restaurants of the time.",
+  "view": {
+   "years": [
+    2017,
+    2018,
+    2019
+   ],
+   "mode": "raw"
+  }
+ },
+ {
+  "id": "pest",
+  "title": "Pest-related citations are a small share overall, but their share changed over time",
+  "finding": "Pest-related categories make up a modest fraction of violations, and the share differs between 2017 and 2025.",
+  "evidence": [
+   "Pest-related share of violations: 2.78% in 2017 and 2.56% in 2025 (rodents, cockroaches, flies and insects, pest prevention, pesticide application).",
+   "Pest subtypes (2017–2025): observed activity 4,941; conducive conditions 1,414; preventive deficiencies 2,240; pesticide misuse 849."
+  ],
+  "magnitude": "Share difference is descriptive; no test of trend was run on this share.",
+  "interpretation": "Observed pest activity and conducive conditions are reported separately, so enforcement responses can be distinguished from prevention failures.",
+  "alternatives": "Narrative-based pest detection is sensitive to inspector wording; a change in report templates could shift the share.",
+  "limitations": "Pest classes come from rules applied to uppercase narrative and the 760-1356 section; no manual validation was performed in this pipeline.",
+  "view": {
+   "years": [
+    2025
+   ],
+   "categories": [
+    "Rodents",
+    "Cockroaches",
+    "Flies and other insects",
+    "Pest prevention",
+    "Pesticide application"
+   ],
+   "mode": "raw"
+  }
+ },
+ {
+  "id": "cooc",
+  "title": "Cross-contamination and food-storage violations co-occur more than chance",
+  "finding": "Inspections citing cross-contamination also tend to cite food storage.",
+  "evidence": [
+   "Support 19.7% of inspections with violations; confidence 80% (cross-contamination → storage) and 32% (storage → cross-contamination).",
+   "Lift 1.30; φ = 0.22; BH q 3.6e-301."
+  ],
+  "magnitude": "97 of 105 category pairs are significant at BH q < 0.05.",
+  "interpretation": "These categories share a food-handling focus: an inspector who sees poor handling practice is likely to cite both.",
+  "alternatives": "Inspector style or inspection-type templates; a single underlying practice coded in two sections.",
+  "limitations": "Co-occurrence is not causation, and inspection-level presence does not capture severity.",
+  "view": {
+   "years": [
+    2025
+   ],
+   "categories": [
+    "Cross-contamination",
+    "Food storage"
+   ],
+   "mode": "raw"
+  }
+ },
+ {
+  "id": "sequence",
+  "title": "Administrative or facility citations are followed by core food-safety citations",
+  "finding": "After an administrative or facility violation, the next inspection is more likely to cite a core food-safety category.",
+  "evidence": [
+   "P(core next | administrative or facility prior) = 87.2%; P(core next | no such prior) = 70.5%; RR 1.24; p < 0.001.",
+   "Across 17,281 consecutive inspection pairs (median gap 386 days)."
+  ],
+  "magnitude": "Relative risk 1.24 on a proxy outcome; 195 of 225 category-to-category transitions survive BH correction.",
+  "interpretation": "Lapses in administrative or facility upkeep may precede food-handling lapses. This is an association.",
+  "alternatives": "Establishment-level propensity (poorly run premises cite both kinds of violation); seasonality; inspection-type differences.",
+  "limitations": "No authoritative severity field exists, so 'core' is a category proxy. No establishment fixed effects were fitted.",
+  "view": null
+ },
+ {
+  "id": "chains",
+  "title": "Brand-chain establishments cite fewer violations per inspection, after year adjustment",
+  "finding": "Establishments sharing a brand-like name prefix have lower violation counts per inspection in 2017–2022.",
+  "evidence": [
+   "Negative-binomial rate ratio for chain = 0.83 (95% CI 0.81–0.84), adjusted for year.",
+   "Unadjusted mean per inspection: 9.53 (chain) vs 11.57 (independent); Mann–Whitney p < 0.001."
+  ],
+  "magnitude": "About 17% fewer violations per inspection for matched brands.",
+  "interpretation": "Corporate food-safety systems or standardised training may matter. This is consistent with the chain-versus-independent comparison.",
+  "alternatives": "Chains are typically newer or in different locations; inspection practice may differ by premises type; the brand heuristic mixes chains with some independents.",
+  "limitations": "Brand is inferred from leading name tokens (see brand_table in analysis/eda.py), not from a franchise list. Confidence intervals assume independent inspections and are too narrow; establishment clustering is not modelled.",
+  "view": null
+ },
+ {
+  "id": "property",
+  "title": "Violation levels carry over between successive occupants of the same address",
+  "finding": "At addresses where one business replaced another, the predecessor's violation rate predicts the successor's.",
+  "evidence": [
+   "1,906 predecessor–successor pairs at 1,547 multi-occupant addresses; 147 pairs have inspection rates in 2017–2025.",
+   "Spearman ρ = 0.51 (p < 0.001); median violations per inspection: predecessor 9.75, successor 7.00."
+  ],
+  "magnitude": "Moderate rank correlation on a small matched set.",
+  "interpretation": "Building-level conditions (plumbing, ventilation, pest entry, layout) may persist across occupants and drive violations regardless of the operator.",
+  "alternatives": "Operators who take over a problematic site may keep the same suppliers, staff, or practices.",
+  "limitations": "Address normalisation is heuristic; only 147 pairs have inspection rates; succession is inferred from name and address, not from licence records.",
+  "view": null
+ },
+ {
+  "id": "reporting",
+  "title": "Inspection data are sparse per establishment and miss zero-violation visits after 2022",
+  "finding": "Most establishment-years contain a single inspection, and zero-violation inspections are not represented from 2023 onward.",
+  "evidence": [
+   "94.2% of establishment-years (2017–2025) have one inspection.",
+   "Inspections within 60 days of a previous inspection: 712 with mean 7.9 violations, vs 11.3 otherwise.",
+   "Zero-violation inspections: 1,829 across the dataset, all dated 2014–2022."
+  ],
+  "magnitude": "Follow-up visits average -30% relative to other visits (descriptive).",
+  "interpretation": "Follow-up visits are consistent with corrective re-inspection. Any violation-rate comparison spanning 2022→2023 is affected by the change in zero-violation reporting.",
+  "alternatives": "Inspection frequency may track complaints or licensing cycles rather than risk.",
+  "limitations": "No inspection outcome, reason, or follow-up flag exists in the source; follow-up is inferred from a 60-day gap.",
+  "view": null
+ },
+ {
+  "id": "sept25",
+  "title": "Unusually few inspections recorded in September 2025",
+  "finding": "September 2025 has a sharp dip in recorded inspections relative to other months and to September 2024.",
+  "evidence": [
+   "189 inspections in September 2025 vs 447 in September 2024 and a 2025 monthly mean of 363."
+  ],
+  "magnitude": "52% of the 2025 monthly mean.",
+  "interpretation": "Possible reporting gap, data-entry lag, or changed inspection schedule. It is an anomaly candidate to verify with the county rather than a finding about restaurants.",
+  "alternatives": "Seasonal staffing changes; a delayed batch upload; genuine reduction in inspections.",
+  "limitations": "Based on one month of counts. The cause cannot be determined from the layers alone; confirm with the county before treating it as an anomaly.",
+  "view": {
+   "years": [
+    2025
+   ],
+   "mode": "raw"
+  }
+ },
+ {
+  "id": "dq",
+  "title": "The 2016 layer is largely duplicated and uses permit numbers",
+  "finding": "Most rows in the 2016 layer repeat other rows exactly, and its identifiers are permit numbers rather than facility IDs.",
+  "evidence": [
+   "40,990 exact duplicate rows in the 2016 layer were flagged and excluded from analysis.",
+   "1,446 source facility IDs carry more than one name across layers; 2,783 establishments have no source ID match."
+  ],
+  "magnitude": "Data-quality findings, counted exactly from the pipeline.",
+  "interpretation": "Duplicated snapshot rows would inflate violation totals and recurrence if left in place. ID reuse means establishment identity needs address and name checks.",
+  "alternatives": "The 2016 duplication may be a join artefact of permit-level extracts.",
+  "limitations": "Duplicates are identified by exact match on layer, establishment, date, section and text; near-duplicates are not removed.",
+  "view": {
+   "years": [
+    2014,
+    2015,
+    2016
+   ],
+   "mode": "raw"
+  }
+ },
+ {
+  "id": "zip",
+  "title": "Some ZIP codes have persistently high violation rates after shrinkage",
+  "finding": "Empirical-Bayes shrunken violations per inspection (2017–2022) rank ZIP codes with a stable high-rate group.",
+  "evidence": [
+   "Pooled rate 10.79 violations per inspection across 97 ZIP codes with ≥20 inspections.",
+   "ZIP 11798 (WYANDANCH): raw 14.51, EB 14.35, 78 inspections.",
+   "ZIP 11789 (SOUND BEACH): raw 14.76, EB 14.19, 21 inspections.",
+   "ZIP 11766 (MOUNT SINAI): raw 14.23, EB 14.15, 164 inspections."
+  ],
+  "magnitude": "Top shrunken ZIP rate is 1.33× the pooled rate; shrinkage limits small-sample noise.",
+  "interpretation": "ZIP-level differences reflect the mix of establishment types and their inspection regimes rather than a single cause.",
+  "alternatives": "Inspection intensity by district; cuisine mix; commercial density.",
+  "limitations": "ZIP is an administrative unit; no population or licensed-establishment denominators are available for exposure.",
+  "view": {
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   "mode": "raw"
+  }
+ }
+]
