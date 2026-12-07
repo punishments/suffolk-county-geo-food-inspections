@@ -46,6 +46,7 @@
       cooc, seq, chains, spatial, property, reporting, regression, outliers, validation, findings: [] });
     try { D.findings = await getJSON("data/findings.json"); } catch (e) { D.findings = []; }
     D.build = await getJSON("data/build_summary.json");
+    try { D.pest = await getJSON("data/pest_overlay.json"); } catch (e) { D.pest = null; }
     prepare();
   }
 
@@ -474,7 +475,7 @@
     switch (S.tab) {
       case "overview": renderOverview(); break;
       case "temporal": renderTemporal(); break;
-      case "relations": renderRelations(); break;
+      case "relations": renderRelations(); renderPest(); break;
       case "establishments": renderExplorer(); break;
       case "findings": renderFindings(); break;
       case "method": renderMethod(); break;
@@ -610,6 +611,31 @@
   }
 
   /* ---------- relationships ---------- */
+  function renderPest() {
+    const el = $("rel-pest");
+    if (!el) return;
+    const P = D.pest;
+    if (!P) { el.innerHTML = '<p class="note">Pest overlay not generated yet (run analysis/pest_overlay.py).</p>'; return; }
+    const pv = (x) => (x == null ? "–" : x.toFixed(3));
+    const pct1 = (x) => (x == null ? "–" : (100 * x).toFixed(1) + "%");
+    const pq = (p) => (p < 0.001 ? "p < 0.001" : "p = " + p.toFixed(3));
+    const row = (d, label) => `<tr><td>${esc(label)}</td><td class="num">${fmt(d.n)}</td><td class="num">${pv(d.pest_per_inspection)}</td><td class="num">${pct1(d.share_with_any_pest)}</td><td class="num">${pct1(d.pest_share_of_violations)}</td></tr>`;
+    const head = `<thead><tr><th>Group</th><th class="num">Establishments</th><th class="num">Pest violations per inspection</th><th class="num">Share with any pest violation</th><th class="num">Pest share of violations</th></tr></thead>`;
+    const T = P.tests;
+    const cuisineRows = P.by_cuisine.map((d) => row(d, d.cuisine)).join("");
+    const ageRows = P.by_age.map((d) => row(d, d.age_band)).join("");
+    const vRows = P.by_violation_quartile.map((d) => row(d, `${d.violation_quartile} · ${d.viol_per_inspection_range[0]}–${d.viol_per_inspection_range[1]} violations/inspection`)).join("");
+    el.innerHTML =
+      `<p class="note">Pest-related violations are rodents, cockroaches, and flies or other insects. Rates use 2017–2022, the years with zero-violation records. Cuisine is inferred from names and web lookups (see the cuisine source for each establishment). Age is years since the first recorded inspection year, measured to 2025; ${fmt(P.age_left_censored.n)} establishments first recorded in ${P.censor_year} or earlier are excluded from the age comparison.</p>` +
+      `<h3>By cuisine (inferred)</h3><table class="tbl">${head}<tbody>${cuisineRows}</tbody></table>` +
+      `<p class="note">Kruskal–Wallis across cuisines: ${pq(T.cuisine_kruskal_pest_per_inspection.p)} (BH q ${T.cuisine_kruskal_bh_q.toExponential(1)}). Chi-square for any pest violation: ${pq(T.cuisine_chi2_any_pest.p)}. ${fmt(P.cuisine_unresolved_establishments)} establishments have no cuisine label and are excluded from this table.</p>` +
+      `<h3>By age (years since first recorded inspection)</h3><table class="tbl">${head}<tbody>${ageRows}</tbody></table>` +
+      `<p class="note">Spearman ρ (age vs pest rate) = ${T.age_spearman_pest_per_inspection.rho.toFixed(2)}, ${pq(T.age_spearman_pest_per_inspection.p)}. No establishment in the 2017–2022 window was first recorded after 2022, so the 0–2 year band is empty here.</p>` +
+      `<h3>By violation volume (violations per inspection, quartiles)</h3><table class="tbl">${head}<tbody>${vRows}</tbody></table>` +
+      `<p class="note">Spearman ρ (violations vs pest rate) = ${T.violations_spearman_pest_per_inspection.rho.toFixed(2)}, ${pq(T.violations_spearman_pest_per_inspection.p)}. Pest violations are part of the total, so this relationship is partly mechanical; the pest share column shows the share directly.</p>` +
+      `<p class="note">${P.caveats.map(esc).join(" ")}</p>`;
+  }
+
   function renderRelations() {
     const cats = D.cooc.categories.filter((c) => c !== "Unclassified");
     const phi = D.cooc.phi_matrix;
@@ -685,6 +711,12 @@
     texts[k] = JSON.parse(await new Response(ds).text());
     return texts[k];
   }
+  function longText(t) {
+    const s = t || "";
+    if (s.length <= 400) return `<div class="vtext">${esc(s)}</div>`;
+    return `<div class="vtext">${esc(s.slice(0, 400))}…</div><details class="longtext"><summary>Show full remarks (${s.length.toLocaleString()} characters)</summary><div class="vtext">${esc(s)}</div></details>`;
+  }
+
   async function openEstablishment(e) {
     S.selEst = e;
     renderExplorer();
@@ -708,9 +740,9 @@
     box.innerHTML = `<h3>${esc(r.name)}</h3><p>${esc(r.address)}, ${esc(r.city)} ${esc(r.zip)}</p>` +
       `<p>${flags.join(" ")}</p>` +
       `<dl class="kv" style="margin:10px 0"><dt>Inspections (deduplicated)</dt><dd>${fmt(r.insp)}</dd><dt>Violations</dt><dd>${fmt(r.viol)}</dd>` +
-      `<dt>Recurring violations</dt><dd>${fmt(r.rec)} (${r.viol ? pct(r.rec / r.viol) : "–"})</dd><dt>Years with inspections</dt><dd>${years.join(", ") || "–"}</dd></dl>` +
+      `<dt>Recurring violations</dt><dd>${fmt(r.rec)} (${r.viol ? pct(r.rec / r.viol) : "–"})</dd><dt>Years with inspections</dt><dd>${years.join(", ") || "–"}</dd><dt>Cuisine (inferred)</dt><dd>${esc(r.cuisine || "unknown")}${r.cuisine_src ? ` <span class="note">(${esc(r.cuisine_src.replace(/_/g, " "))}, ${esc(r.cuisine_conf || "")} confidence)</span>` : ""}</dd><dt>Years in records</dt><dd>${r.age == null ? "–" : (r.left_censored ? "at least " : "") + r.age}</dd></dl>` +
       `<p class="note">Source layers: ${srcLinks || "–"} · <a href="${esc(D.meta.map_item)}" target="_blank" rel="noopener">ArcGIS map</a></p>` +
-      `<p class="note">Inspection history. Original violation text is shown as published (whitespace collapsed only at ingestion; truncated at 900 characters where longer). Zero-violation inspections are listed when the source records them.</p>` +
+      `<p class="note">Inspection history. Original violation text is shown in full as published (whitespace collapsed only at ingestion). Long remarks are collapsed to a preview. Zero-violation inspections are listed when the source records them.</p>` +
       inspRows.map((j) => {
         const d = insp.d[j]; const k = d;
         const vs = byDate.get(k) || [];
@@ -718,8 +750,8 @@
         return `<details class="insp" ${inspRows.length <= 2 ? "open" : ""}><summary>${dayToISO(d)} — ${vs.length} violation${vs.length === 1 ? "" : "s"}${zeroTag}</summary>` +
           vs.map((x) => {
             const cat = D.meta.categories[x[5]];
-            return `<div style="margin-top:8px"><span class="flag">${esc(cat)}</span> <span class="flag">${esc(x[4] || "no code")}</span> <span class="flag">layer ${x[2]}</span>${x[7] ? ' <span class="flag warn">truncated</span>' : ""}` +
-              `<div class="vtext">${esc(x[6])}</div></div>`;
+            return `<div style="margin-top:8px"><span class="flag">${esc(cat)}</span> <span class="flag">${esc(x[4] || "no code")}</span> <span class="flag">layer ${x[2]}</span>` +
+              longText(x[6]) + `</div>`;
           }).join("") + `</details>`;
       }).join("") || '<p class="note">No inspection records for this establishment.</p>';
     renderExplorerHighlight();

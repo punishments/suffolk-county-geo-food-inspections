@@ -1,72 +1,72 @@
 {
-  "model": "NegativeBinomial(NB2) violations per inspection ~ year FE + chain brand",
-  "n": 17393,
-  "alpha": 0.401,
-  "coefficients": [
-    {
-      "term": "intercept",
-      "coef": 2.433,
-      "p": 0.0,
-      "rate_ratio": 11.3929,
-      "rr_lo": NaN,
-      "rr_hi": NaN
-    },
-    {
-      "term": "y_2018",
-      "coef": 0.0233,
-      "p": 0.158,
-      "rate_ratio": 1.0236,
-      "rr_lo": 0.991,
-      "rr_hi": 1.0573
-    },
-    {
-      "term": "y_2019",
-      "coef": 0.0267,
-      "p": 0.1015,
-      "rate_ratio": 1.027,
-      "rr_lo": 0.9948,
-      "rr_hi": 1.0603
-    },
-    {
-      "term": "y_2020",
-      "coef": -0.0609,
-      "p": 0.0039,
-      "rate_ratio": 0.9409,
-      "rr_lo": 0.9027,
-      "rr_hi": 0.9807
-    },
-    {
-      "term": "y_2021",
-      "coef": -0.0716,
-      "p": 0.0002,
-      "rate_ratio": 0.9309,
-      "rr_lo": 0.896,
-      "rr_hi": 0.9672
-    },
-    {
-      "term": "y_2022",
-      "coef": 0.0954,
-      "p": 0.0,
-      "rate_ratio": 1.1001,
-      "rr_lo": 1.064,
-      "rr_hi": 1.1375
-    },
-    {
-      "term": "chain",
-      "coef": -0.1909,
-      "p": 0.0,
-      "rate_ratio": 0.8262,
-      "rr_lo": 0.8085,
-      "rr_hi": 0.8443
-    },
-    {
-      "term": "alpha",
-      "coef": 0.401,
-      "p": 0.0,
-      "rate_ratio": 1.4933,
-      "rr_lo": 1.4771,
-      "rr_hi": 1.5097
-    }
-  ],
-  "note": "Chain = first-word brand shared by >=5 establishments; heuristic, not a verified franchise list."
+ "model": "NegativeBinomial(NB2) violations per inspection ~ year FE + chain brand",
+ "n": 17393,
+ "alpha": 0.401,
+ "coefficients": [
+  {
+   "term": "intercept",
+   "coef": 2.433,
+   "p": 0.0,
+   "rate_ratio": 11.3929,
+   "rr_lo": null,
+   "rr_hi": null
+  },
+  {
+   "term": "y_2018",
+   "coef": 0.0233,
+   "p": 0.158,
+   "rate_ratio": 1.0236,
+   "rr_lo": 0.991,
+   "rr_hi": 1.0573
+  },
+  {
+   "term": "y_2019",
+   "coef": 0.0267,
+   "p": 0.1015,
+   "rate_ratio": 1.027,
+   "rr_lo": 0.9948,
+   "rr_hi": 1.0603
+  },
+  {
+   "term": "y_2020",
+   "coef": -0.0609,
+   "p": 0.0039,
+   "rate_ratio": 0.9409,
+   "rr_lo": 0.9027,
+   "rr_hi": 0.9807
+  },
+  {
+   "term": "y_2021",
+   "coef": -0.0716,
+   "p": 0.0002,
+   "rate_ratio": 0.9309,
+   "rr_lo": 0.896,
+   "rr_hi": 0.9672
+  },
+  {
+   "term": "y_2022",
+   "coef": 0.0954,
+   "p": 0.0,
+   "rate_ratio": 1.1001,
+   "rr_lo": 1.064,
+   "rr_hi": 1.1375
+  },
+  {
+   "term": "chain",
+   "coef": -0.1909,
+   "p": 0.0,
+   "rate_ratio": 0.8262,
+   "rr_lo": 0.8085,
+   "rr_hi": 0.8443
+  },
+  {
+   "term": "alpha",
+   "coef": 0.401,
+   "p": 0.0,
+   "rate_ratio": 1.4933,
+   "rr_lo": 1.4771,
+   "rr_hi": 1.5097
+  }
+ ],
+ "note": "Chain = first-word brand shared by >=5 establishments; heuristic, not a verified franchise list."
 }

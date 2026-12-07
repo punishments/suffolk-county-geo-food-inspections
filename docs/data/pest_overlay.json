@@ -1,0 +1,216 @@
+{
+ "data_start_year": 2017,
+ "censor_year": 2015,
+ "rate_window": [
+  2017,
+  2022
+ ],
+ "end_year": 2025,
+ "establishments_analysed": 5360,
+ "pest_categories": [
+  "Rodents",
+  "Cockroaches",
+  "Flies and other insects"
+ ],
+ "tests": {
+  "cuisine_kruskal_pest_per_inspection": {
+   "H": 61.42725149707335,
+   "p": 1.2384431898538502e-08
+  },
+  "cuisine_chi2_any_pest": {
+   "chi2": 50.4621184372134,
+   "dof": 12,
+   "p": 1.1586992262540995e-06
+  },
+  "age_spearman_pest_per_inspection": {
+   "rho": 0.17482917127709197,
+   "p": 4.5544512363325615e-24,
+   "n": 3301
+  },
+  "age_kruskal_pest_per_inspection": {
+   "H": 105.6592530752066,
+   "p": 8.756966189764694e-25
+  },
+  "violations_spearman_pest_per_inspection": {
+   "rho": 0.42692406552932693,
+   "p": 1.981629857053259e-236,
+   "n": 5360
+  },
+  "cuisine_kruskal_bh_q": 1.5480539873173125e-08,
+  "cuisine_chi2_bh_q": 1.1586992262540995e-06,
+  "age_spearman_bh_q": 7.590752060554269e-24,
+  "age_kruskal_bh_q": 2.1892415474411735e-24,
+  "violations_spearman_bh_q": 9.908149285266296e-236
+ },
+ "cuisine_unresolved_establishments": 1951,
+ "institutional_excluded": 400,
+ "by_cuisine": [
+  {
+   "cuisine": "Chinese",
+   "n": 112,
+   "pest_per_inspection": 0.354,
+   "share_with_any_pest": 0.589,
+   "pest_share_of_violations": 0.026
+  },
+  {
+   "cuisine": "Middle Eastern / Mediterranean",
+   "n": 53,
+   "pest_per_inspection": 0.269,
+   "share_with_any_pest": 0.415,
+   "pest_share_of_violations": 0.02
+  },
+  {
+   "cuisine": "Diner / American",
+   "n": 317,
+   "pest_per_inspection": 0.261,
+   "share_with_any_pest": 0.429,
+   "pest_share_of_violations": 0.02
+  },
+  {
+   "cuisine": "Seafood",
+   "n": 69,
+   "pest_per_inspection": 0.253,
+   "share_with_any_pest": 0.362,
+   "pest_share_of_violations": 0.017
+  },
+  {
+   "cuisine": "Japanese / sushi",
+   "n": 100,
+   "pest_per_inspection": 0.25,
+   "share_with_any_pest": 0.43,
+   "pest_share_of_violations": 0.014
+  },
+  {
+   "cuisine": "Italian",
+   "n": 78,
+   "pest_per_inspection": 0.242,
+   "share_with_any_pest": 0.462,
+   "pest_share_of_violations": 0.018
+  },
+  {
+   "cuisine": "Bar / tavern / pub",
+   "n": 279,
+   "pest_per_inspection": 0.21,
+   "share_with_any_pest": 0.369,
+   "pest_share_of_violations": 0.018
+  },
+  {
+   "cuisine": "Sandwich / deli",
+   "n": 325,
+   "pest_per_inspection": 0.208,
+   "share_with_any_pest": 0.44,
+   "pest_share_of_violations": 0.016
+  },
+  {
+   "cuisine": "Coffee / bakery / dessert",
+   "n": 844,
+   "pest_per_inspection": 0.189,
+   "share_with_any_pest": 0.354,
+   "pest_share_of_violations": 0.016
+  },
+  {
+   "cuisine": "Mexican / Latin",
+   "n": 170,
+   "pest_per_inspection": 0.179,
+   "share_with_any_pest": 0.388,
+   "pest_share_of_violations": 0.015
+  },
+  {
+   "cuisine": "Pizza",
+   "n": 338,
+   "pest_per_inspection": 0.178,
+   "share_with_any_pest": 0.388,
+   "pest_share_of_violations": 0.014
+  },
+  {
+   "cuisine": "Steakhouse / BBQ",
+   "n": 38,
+   "pest_per_inspection": 0.165,
+   "share_with_any_pest": 0.421,
+   "pest_share_of_violations": 0.013
+  },
+  {
+   "cuisine": "Burgers / chicken / fast food",
+   "n": 230,
+   "pest_per_inspection": 0.108,
+   "share_with_any_pest": 0.252,
+   "pest_share_of_violations": 0.012
+  }
+ ],
+ "by_age": [
+  {
+   "age_band": "3\u20135 yrs",
+   "n": 325,
+   "pest_per_inspection": 0.05,
+   "share_with_any_pest": 0.062,
+   "pest_share_of_violations": 0.007
+  },
+  {
+   "age_band": "6\u20139 yrs",
+   "n": 2976,
+   "pest_per_inspection": 0.184,
+   "share_with_any_pest": 0.361,
+   "pest_share_of_violations": 0.016
+  }
+ ],
+ "age_left_censored": {
+  "n": 2059,
+  "pest_per_inspection": 0.22,
+  "share_with_any_pest": 0.4,
+  "pest_share_of_violations": 0.019
+ },
+ "by_violation_quartile": [
+  {
+   "violation_quartile": "Q1 (fewest)",
+   "viol_per_inspection_range": [
+    0.0,
+    5.5
+   ],
+   "n": 1340,
+   "pest_per_inspection": 0.043,
+   "share_with_any_pest": 0.104,
+   "pest_share_of_violations": 0.011
+  },
+  {
+   "violation_quartile": "Q2",
+   "viol_per_inspection_range": [
+    5.5,
+    10.0
+   ],
+   "n": 1340,
+   "pest_per_inspection": 0.12,
+   "share_with_any_pest": 0.271,
+   "pest_share_of_violations": 0.015
+  },
+  {
+   "violation_quartile": "Q3",
+   "viol_per_inspection_range": [
+    10.0,
+    14.33
+   ],
+   "n": 1340,
+   "pest_per_inspection": 0.22,
+   "share_with_any_pest": 0.443,
+   "pest_share_of_violations": 0.018
+  },
+  {
+   "violation_quartile": "Q4 (most)",
+   "viol_per_inspection_range": [
+    14.33,
+    33.5
+   ],
+   "n": 1340,
+   "pest_per_inspection": 0.376,
+   "share_with_any_pest": 0.613,
+   "pest_share_of_violations": 0.021
+  }
+ ],
+ "caveats": [
+  "Cuisine is inferred from establishment names; many names are ambiguous. See cuisine_source and cuisine_confidence.",
+  "Age is years since the first recorded inspection year to 2025. Establishments first recorded in 2015 or earlier (mostly 2014\u20132015, from the 2016 permit snapshot) are excluded from the age tests and reported separately.",
+  "Rates use inspections and violations from 2017\u20132022 only, because zero-violation inspections are recorded only through 2022.",
+  "Closed establishments are aged to 2025 even though their records end earlier, so their age is overstated.",
+  "Pest counts rise with total violations, so the violation-volume comparison is mainly descriptive; pest share of violations is shown alongside.",
+  "Associations are descriptive. Inspector effort, inspection frequency and establishment size are not controlled."
+ ]
+}

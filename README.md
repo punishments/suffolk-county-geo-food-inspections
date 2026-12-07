@@ -72,3 +72,7 @@ Then open http://localhost:8000/ .
 The dashboard is a static site in `docs/`. To view it from GitHub, enable Pages for this repository with the source set to the `main` branch and the `/docs` folder. The page loads its data from `docs/data/` with relative paths, so it works from a project Pages URL. Basemap tiles come from OpenStreetMap and need internet access.
 
 The raw layers and the large standardised and analysis tables are not in this repository. Regenerate them with the pipeline steps listed above.
+
+## Pest-activity overlay
+
+`analysis/cuisine.py` infers a cuisine label from each establishment name, then applies manual and web-lookup labels from `data/reference/cuisine_lookup.csv` (with a source note and confidence per name). `analysis/pest_overlay.py` computes pest-related violation rates (rodents, cockroaches, flies and insects) by cuisine, by years since first recorded inspection, and by violation volume, for 2017–2022 only. Results: `data/analysis/results/pest_overlay.json`, shown on the Relationships tab.

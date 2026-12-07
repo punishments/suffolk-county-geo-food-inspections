@@ -34,7 +34,7 @@ CAT_ORDER = ["Equipment sanitation", "Facility maintenance", "Temperature contro
              "Allergen compliance", "Waste management", "Pest prevention", "Flies and other insects",
              "Rodents", "Cockroaches", "Pesticide application", "Unclassified"]
 PEST_ORDER = ["observed_pest_activity", "conducive_condition", "preventive_deficiency", "pesticide_misuse"]
-TEXT_MAX = 900
+TEXT_MAX = 20000  # source text max is ~6,700 chars; no truncation
 LAYER_NAMES = {2016: "Restaurant_Violation_Details_2016", 2017: "RestaurantViolation2017", 2018: "RestaurantViolations2018",
                2019: "RestaurantViolation2019", 2020: "RestaurantViolations2020", 2021: "Restaurant_Violations_2021",
                2022: "Restaurant_Violations_2022", 2023: "Restaurant_Violations_2023", 2024: "RestaurantViolations2024",
@@ -77,7 +77,13 @@ def main() -> int:
     ex = np.full(len(est), np.nan); ey = np.full(len(est), np.nan)
     ex[has.values], ey[has.values] = TO_UTM.transform(est.lon[has].values, est.lat[has].values)
     est["x"], est["y"] = ex, ey
+    import sys as _sys
+    _sys.path.insert(0, str(ROOT / "analysis"))
+    from cuisine import main as cuisine_main
+    _cz = cuisine_main().set_index("establishment_id")
     for _, r in est.iterrows():
+        _c = _cz.loc[r.establishment_id] if r.establishment_id in _cz.index else None
+        _first = None if pd.isna(r.first_year) else int(r.first_year)
         est_out.append({"id": r.establishment_id, "name": r["name"] if isinstance(r["name"], str) else "",
                         "address": r.address if isinstance(r.address, str) else "",
                         "city": r.city if isinstance(r.city, str) else "", "zip": r.zip5 if isinstance(r.zip5, str) else "",
@@ -86,6 +92,11 @@ def main() -> int:
                         "first": None if pd.isna(r.first_year) else int(r.first_year),
                         "last": None if pd.isna(r.last_year) else int(r.last_year),
                         "n_names": int(r.n_names) if not pd.isna(r.n_names) else 0,
+                        "cuisine": (_c.cuisine if _c is not None and isinstance(_c.cuisine, str) else None),
+                        "cuisine_src": (_c.cuisine_source if _c is not None else "unresolved"),
+                        "cuisine_conf": (_c.cuisine_confidence if _c is not None else "none"),
+                        "age": None if _first is None else 2025 - _first,
+                        "left_censored": bool(_first is not None and _first <= 2015),
                         "link": r.link_method if isinstance(r.link_method, str) else "",
                         "viol": int(dedup_viol.get(r.establishment_id, 0)),
                         "rec": int(rec_n.get(r.establishment_id, 0)),
@@ -145,7 +156,7 @@ def main() -> int:
 
     # Copy analysis results and validation for the dashboard
     for name in ["overview", "temporal", "recurrence", "concentration", "cooccurrence", "sequential", "chains",
-                 "spatial", "property", "reporting", "regression", "outliers"]:
+                 "spatial", "property", "reporting", "regression", "outliers", "pest_overlay"]:
         shutil.copy(RES / f"{name}.json", OUT / f"{name}.json")
     shutil.copy(RES / "validation.json", OUT / "validation.json")
     shutil.copy(ANA / "build_summary.json", OUT / "build_summary.json")
