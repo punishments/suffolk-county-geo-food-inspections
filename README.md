@@ -11,7 +11,7 @@ in Suffolk County, NY, 2016–2025, built from the county's ArcGIS REST layers.
 | Standardisation and identity resolution | Done. 33,913 inspections; 8,268 establishment keys. |
 | Taxonomy (rule-based, 15 categories plus Unclassified) | Done. Pest subtypes distinguished. |
 | EDA and advanced statistics | Done. Results in `data/analysis/results/*.json`. |
-| Findings and text EDA report | Done. `dashboard/data/findings.json`, `reports/eda_findings.md`. |
+| Findings and text EDA report | Done. `docs/data/findings.json`, `reports/eda_findings.md`. |
 | Dashboard (map, overview, temporal, relationships, explorer, findings, method) | Built. Smoke-tested in Chromium: all tabs render, map and KDE overlay draw. Basemap tiles are not reachable from the build container. |
 | Automated tests | 28 passing (`pytest tests`). |
 | Validation report, data dictionary, transformation log, methodology doc | Not yet written. The data for them is in `data/analysis/results/validation.json` and `data/analysis/build_summary.json`. |
@@ -50,10 +50,10 @@ python3 pipeline/findings.py
 pytest tests
 ```
 
-View the dashboard by serving the folder over HTTP (the page cannot read local files directly):
+View the dashboard by serving `docs/` over HTTP (the page cannot read local files directly):
 
 ```bash
-cd dashboard && python3 -m http.server 8000
+cd docs && python3 -m http.server 8000
 ```
 
 Then open http://localhost:8000/ .
@@ -63,12 +63,12 @@ Then open http://localhost:8000/ .
 - `pipeline/` ingestion, schema maps, normalisation, transformation, classification, export, findings
 - `taxonomy/taxonomy.json` violation rules (section regexes, keywords, pest evidence)
 - `analysis/` EDA, spatial statistics, property succession, reporting and regression
-- `dashboard/` static site (MapLibre GL, vendored; KDE in `js/kde.js`)
+- `docs/` static site (the dashboard) (MapLibre GL, vendored; KDE in `js/kde.js`)
 - `reports/eda_findings.md` generated research summary
 - `tests/` pytest suite
 
 ## Viewing the dashboard on GitHub Pages
 
-The dashboard is a static site in `dashboard/`. To view it from GitHub, enable Pages for this repository with the source set to the `main` branch and the `/dashboard` folder (or move `dashboard/` to the site root). The page loads its data from `dashboard/data/` with relative paths, so it works from a project Pages URL. Basemap tiles come from CARTO and need internet access.
+The dashboard is a static site in `docs/`. To view it from GitHub, enable Pages for this repository with the source set to the `main` branch and the `/docs` folder. The page loads its data from `docs/data/` with relative paths, so it works from a project Pages URL. Basemap tiles come from CARTO and need internet access.
 
 The raw layers and the large standardised and analysis tables are not in this repository. Regenerate them with the pipeline steps listed above.
