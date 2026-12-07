@@ -170,8 +170,8 @@
   /* ---------- maps ---------- */
   const STYLE = {
     version: 8,
-    sources: { basemap: { type: "raster", tiles: ["https://basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}.png"], tileSize: 256,
-      attribution: "© OpenStreetMap contributors © CARTO" } },
+    sources: { basemap: { type: "raster", tiles: ["https://tile.openstreetmap.org/{z}/{x}/{y}.png"], tileSize: 256,
+      attribution: "© OpenStreetMap contributors" } },
     layers: [{ id: "bg", type: "background", paint: { "background-color": "#e9e7e2" } },
       { id: "basemap", type: "raster", source: "basemap", paint: { "raster-opacity": 0.75, "raster-saturation": -0.7, "raster-brightness-max": 0.98 } }]
   };

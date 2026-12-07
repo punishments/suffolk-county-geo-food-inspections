@@ -69,6 +69,6 @@ Then open http://localhost:8000/ .
 
 ## Viewing the dashboard on GitHub Pages
 
-The dashboard is a static site in `docs/`. To view it from GitHub, enable Pages for this repository with the source set to the `main` branch and the `/docs` folder. The page loads its data from `docs/data/` with relative paths, so it works from a project Pages URL. Basemap tiles come from CARTO and need internet access.
+The dashboard is a static site in `docs/`. To view it from GitHub, enable Pages for this repository with the source set to the `main` branch and the `/docs` folder. The page loads its data from `docs/data/` with relative paths, so it works from a project Pages URL. Basemap tiles come from OpenStreetMap and need internet access.
 
 The raw layers and the large standardised and analysis tables are not in this repository. Regenerate them with the pipeline steps listed above.
