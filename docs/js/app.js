@@ -47,6 +47,7 @@
     try { D.findings = await getJSON("data/findings.json"); } catch (e) { D.findings = []; }
     D.build = await getJSON("data/build_summary.json");
     try { D.pest = await getJSON("data/pest_overlay.json"); } catch (e) { D.pest = null; }
+    try { D.tips = await getJSON("data/tips.json"); } catch (e) { D.tips = null; }
     prepare();
   }
 
@@ -711,6 +712,11 @@
     texts[k] = JSON.parse(await new Response(ds).text());
     return texts[k];
   }
+  function tipHtml(section) {
+    const t = D.tips && D.tips.suffolk_sections && D.tips.suffolk_sections[section];
+    return t ? `<div class="tip"><strong>Why it matters:</strong> ${esc(t)}</div>` : "";
+  }
+
   function longText(t) {
     const s = t || "";
     if (s.length <= 400) return `<div class="vtext">${esc(s)}</div>`;
@@ -751,7 +757,7 @@
           vs.map((x) => {
             const cat = D.meta.categories[x[5]];
             return `<div style="margin-top:8px"><span class="flag">${esc(cat)}</span> <span class="flag">${esc(x[4] || "no code")}</span> <span class="flag">layer ${x[2]}</span>` +
-              longText(x[6]) + `</div>`;
+              longText(x[6]) + tipHtml(x[4]) + `</div>`;
           }).join("") + `</details>`;
       }).join("") || '<p class="note">No inspection records for this establishment.</p>';
     renderExplorerHighlight();

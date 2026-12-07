@@ -76,3 +76,7 @@ The raw layers and the large standardised and analysis tables are not in this re
 ## Pest-activity overlay
 
 `analysis/cuisine.py` infers a cuisine label from each establishment name, then applies manual and web-lookup labels from `data/reference/cuisine_lookup.csv` (with a source note and confidence per name). `analysis/pest_overlay.py` computes pest-related violation rates (rodents, cockroaches, flies and insects) by cuisine, by years since first recorded inspection, and by violation volume, for 2017–2022 only. Results: `data/analysis/results/pest_overlay.json`, shown on the Relationships tab.
+
+## Nassau County
+
+`pipeline/ingest_nassau.py` pages through the NYS Health Data food-service inspection dataset (2hcc-shji, county NASSAU) through its Socrata API, keeping every field. `pipeline/build_nassau.py` removes exact duplicate rows, maps each violation code to a category, and extracts grades and other details from the inspection comments. The "why it matters" tips for every code are in `data/reference/violation_code_tips.csv` (Nassau codes) and `data/reference/suffolk_section_tips.csv` (Suffolk sections).

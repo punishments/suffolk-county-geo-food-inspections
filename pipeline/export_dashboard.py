@@ -160,6 +160,16 @@ def main() -> int:
         shutil.copy(RES / f"{name}.json", OUT / f"{name}.json")
     shutil.copy(RES / "validation.json", OUT / "validation.json")
     shutil.copy(ANA / "build_summary.json", OUT / "build_summary.json")
+    # Plain-language "why it matters" tips for violation sections and codes
+    import csv as _csv
+    _ref = ROOT / "data" / "reference"
+    _sec = {r["section"]: r["why_it_matters"] for r in _csv.DictReader(open(_ref / "suffolk_section_tips.csv", encoding="utf-8"))}
+    _sec.setdefault("760-1346.13.b", _sec.get("760-1346.1", ""))
+    _codes = {r["code"]: {"description": r["source_description"], "tip": r["why_it_matters"], "category": r["suggested_category"]}
+              for r in _csv.DictReader(open(_ref / "violation_code_tips.csv", encoding="utf-8"))}
+    (OUT / "tips.json").write_text(json.dumps({"suffolk_sections": _sec, "nassau_codes": _codes,
+        "note": "Plain-language explanations of why each violation matters. General food-safety reasoning; the regulatory text in the source is the authority."},
+        ensure_ascii=False, indent=1))
     service_urls = {y: f"https://services.arcgis.com/JsDD4qdG5r2a7hR5/ArcGIS/rest/services/{n}/FeatureServer"
                     for y, n in LAYER_NAMES.items()}
     meta = {"grid": grid, "service_urls": service_urls, "inspections_total": int(len(ic)),

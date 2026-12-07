@@ -1,0 +1,392 @@
+{
+ "suffolk_sections": {
+  "760-1346.1": "Hot water at the required temperature is needed to clean and sanitize dishes. Without it, grease and germs stay on utensils.",
+  "760-1332.3": "Refrigerated food must arrive and stay at 41°F or below. Above that, bacteria such as Listeria and Salmonella grow quickly.",
+  "760-1354.1": "Handwashing sinks in food and toilet areas are the main control for hand hygiene, the leading barrier to foodborne illness.",
+  "760-1345.1": "Equipment that is smooth and easy to clean has fewer places for food and bacteria to build up.",
+  "760-1360.1": "Smooth, cleanable walls, floors and ceilings stop soil and moisture from building up and give pests fewer places to hide.",
+  "760-1346.6": "Non-food-contact surfaces collect dust and grease that can drop onto food and attract pests.",
+  "760-1340.6": "A certified person in charge makes sure daily food safety practices are followed. Trained managers prevent most violations.",
+  "760-1334.1": "Food stored on the floor can be splashed, dripped on or stepped near, so it must be on clean shelving.",
+  "760-1346.8": "Sponges and wiping cloths that are dirty or stored badly spread bacteria across food-contact surfaces.",
+  "760-1332.2": "Thermometers in coolers and warmers are how staff know food is in a safe range. Without them, temperature problems go unnoticed.",
+  "760-1346.3.a": "Food-contact surfaces and measuring devices need cleaning and sanitizing so bacteria do not transfer to food.",
+  "760-1352.1.b": "Pipes must deliver enough water to every fixture. Low pressure makes handwashing and cleaning ineffective.",
+  "760-1356.1": "Keeping insects and rodents out, and removing their food, water and hiding places, is the basis of pest control. Pests carry many pathogens.",
+  "760-1315": "Food packaged or stored in ways that remove oxygen, or handled improperly, can allow dangerous bacteria such as botulism to grow.",
+  "760-1333.9": "Raw or undercooked animal foods must be cooked to the required temperature, or consumers must be warned, to kill pathogens.",
+  "700-9": "Menu warnings let customers with allergies or medical conditions know about raw or undercooked foods before they order.",
+  "760-1355.1": "Garbage must be stored in sealed, leakproof containers. Open waste attracts pests and spreads germs.",
+  "760-1337.1": "Only approved toxic materials may be used, and only as needed. Chemicals in the wrong place can contaminate food.",
+  "760-1352.2.a": "Backflow prevention keeps contaminated water from being drawn back into the clean water supply.",
+  "760-1332.1": "Enough working refrigeration and thermometers must be on site. Too little equipment makes safe temperatures impossible to hold.",
+  "760-1333.5": "Hot food must cool quickly through the danger zone. Slow cooling lets bacteria multiply in the middle of large batches.",
+  "760-1312": "Required public postings, such as food safety information and certificates, let customers and inspectors check compliance.",
+  "760-1337.3": "Unlabeled chemicals are easily mistaken for food ingredients, which can cause accidental poisoning.",
+  "760-1330.1": "Food must be protected from contamination at every step, from receiving to serving. Each step is a chance for germs to enter.",
+  "760-1334.3": "Raw foods must be stored below ready-to-eat foods so drips cannot contaminate them.",
+  "760-1337.4": "Chemicals must be stored away from food and food-contact items. Mixing them up is a common accident in kitchens.",
+  "3000-d": "Resuscitation equipment must be on site because choking and cardiac emergencies can happen to customers.",
+  "760-1335.2": "Bare hands on ready-to-eat food transfer germs. Gloves, tongs and deli tissue prevent this.",
+  "760-1335.4": "Serving utensils kept on contaminated surfaces transfer germs to the next portion served.",
+  "760-1341.1.h": "Eating or drinking in food areas is a way for germs from saliva and hands to reach food.",
+  "700-15.A": "Single-use straws and stirrers should be given only on request to reduce waste and contamination.",
+  "760-1302.1": "Keeping the whole establishment clean and sanitary is the basic duty behind all the other requirements.",
+  "760-1353.1.d": "Toilet room ventilation removes odor and moisture, and helps keep the area sanitary.",
+  "760-1353.1.c": "Self-closing toilet room doors stop odor, germs and pests from reaching food areas.",
+  "760-1363.2": "Shatter-resistant light bulbs stop broken glass from getting into food if a bulb breaks.",
+  "760-1330.4.a": "Food temperature control during packaging and holding stops bacteria from growing during processing.",
+  "760-1334.5": "Food stored under sewer lines or leaking pipes can be contaminated by sewage or water drips.",
+  "760-1341.1.c": "Gloves must be changed between tasks. Using one pair for raw and ready-to-eat food spreads germs across foods.",
+  "760-1346.14.j.4": "Utensils must dry before storage. Wet storage lets bacteria grow and encourages mold.",
+  "760-1353.2.d": "A covered receptacle for hygiene waste keeps the restroom sanitary and stops odor and germs spreading.",
+  "760-1346.14.e": "Sanitizer must reach the correct concentration. Too weak does not kill germs; too strong can leave toxic residue.",
+  "760-1346.14.k.2": "Cleaning articles must be handled so they do not contaminate food-contact surfaces.",
+  "760-1361.3": "A service sink for cleaning mops and equipment keeps dirty water away from food areas.",
+  "760-1365.1": "Employee belongings and jackets stored in food areas can carry dirt, germs and allergens onto food.",
+  "760-1311.3": "Equipment must be installed and maintained so it can be cleaned and works properly.",
+  "760-1330.2": "Labels show what food is and when it was prepared, which helps trace problems and prevent serving spoiled food.",
+  "760-1337.7": "Personal medications and first-aid supplies must be kept away from food, to avoid accidental contamination.",
+  "760-1353.2.e": "A handwashing sign reminds staff to wash hands, a simple prompt that improves hygiene.",
+  "760-1334.6": "Ice must come from potable water and be handled as food, since it is often used in drinks and to cool food.",
+  "760-1340.8": "A posted food safety certificate shows the establishment has trained staff in food safety.",
+  "760-1340.5": "Sick workers must be excluded until they are well, because they can spread norovirus and hepatitis A.",
+  "760-1364.3": "Greasy filters can ignite and attract pests, and grease that builds up can fall into food.",
+  "760-1346.4": "Grill and skillet surfaces that are not cleaned daily build up grease and burnt residue that can contaminate food.",
+  "760-1352.1.c.1": "Air gaps on sinks prevent sewage or dirty water from flowing back into clean water lines.",
+  "760-1330.6": "Food that is held without temperature control must be time-limited and labeled, so it is not held too long.",
+  "760-1333.1": "Frozen food must thaw safely at or below 41°F or under running water, so the outside does not spoil while the center is still frozen.",
+  "760-1352.1.c": "Air gaps on sinks prevent sewage or dirty water from flowing back into clean water lines.",
+  "760-1346.14.j.3": "Utensils stored on the floor or in damp spaces get contaminated and encourage bacteria and pests.",
+  "760-1303.1": "Only operators with a valid permit may run a food establishment. The permit confirms that the business is inspected and approved.",
+  "760-1346.13.b": "Hot water at the required temperature is needed to clean and sanitize dishes. Without it, grease and germs stay on utensils."
+ },
+ "nassau_codes": {
+  "1A": {
+   "description": "Unpasteurized milk and milk products used",
+   "tip": "Unpasteurized milk can carry Salmonella, Listeria, E. coli O157 and Campylobacter, which pasteurization kills.",
+   "category": "Water/milk"
+  },
+  "1B": {
+   "description": "Water/ice: unsafe, unapproved sources, cross connections",
+   "tip": "Unsafe water or ice can spread pathogens to every drink and dish; cross-connections can let sewage flow back into the supply.",
+   "category": "Water and ice"
+  },
+  "1C": {
+   "description": "Home canned goods, or canned goods from unapproved processor found  on premises",
+   "tip": "Home-canned low-acid foods can carry botulism spores, which are dangerous even in small amounts and often give no warning sign.",
+   "category": "Food source"
+  },
+  "1D": {
+   "description": "Canned foods found in poor conditions (leakers, severe dents, rusty, swollen cans)",
+   "tip": "Dented, leaking or swollen cans can let bacteria in or signal botulism growth inside.",
+   "category": "Food source"
+  },
+  "1F": {
+   "description": "Shellfish not from approved sources, improperly tagged/labeled, tags not  retained 90 days.",
+   "tip": "Shellfish from unapproved waters can carry norovirus and Vibrio. Tags let inspectors trace an outbreak back to its harvest area.",
+   "category": "Food source"
+  },
+  "1G": {
+   "description": "Cracked/dirty fresh eggs, liquid or frozen eggs and powdered eggs not pasteurized.",
+   "tip": "Raw eggs can carry Salmonella. Pasteurized eggs are required for dishes that are not fully cooked.",
+   "category": "Food source"
+  },
+  "1H": {
+   "description": "Food from unapproved source, spoiled, adulterated on premises.",
+   "tip": "Food from unapproved suppliers, or food already spoiled or contaminated, is the start of most foodborne illness.",
+   "category": "Food source"
+  },
+  "10A": {
+   "description": "Food (ice) contact surfaces are improperly designed, constructed, installed, located (cracks, open seams, pitted surfaces, tin cans reused, uncleanable or corroded food contact surfaces)",
+   "tip": "Cracks, pits and open seams trap food and bacteria that cleaning cannot reach. Ice-contact surfaces need to be especially smooth.",
+   "category": "Equipment sanitation"
+  },
+  "10B": {
+   "description": "Non-food contact surfaces and equipment are improperly designed, constructed, installed, maintained (equipment not readily accessible for cleaning, surface not smooth finish)",
+   "tip": "Equipment that is hard to reach or clean becomes a permanent source of contamination.",
+   "category": "Equipment sanitation"
+  },
+  "11A": {
+   "description": "Manual facilities inadequate, technique incorrect; mechanical facilities not operated in accordance with manufacturer's instructions",
+   "tip": "Dishwashing only works if the method and machine settings are correct. Incorrect technique leaves residue and germs on dishes.",
+   "category": "Equipment sanitation"
+  },
+  "11B": {
+   "description": "Wiping cloths dirty, not stored properly in sanitizing solutions",
+   "tip": "Dirty wiping cloths spread the germs they are meant to remove. Sanitizing solution keeps them in check.",
+   "category": "Equipment sanitation"
+  },
+  "11C": {
+   "description": "Food contact surfaces not washed, rinsed and sanitized after each use and following any time of operations when contamination may have occurred",
+   "tip": "Surfaces must be sanitized after each use. Otherwise one raw-food task can contaminate the next.",
+   "category": "Equipment sanitation"
+  },
+  "11D": {
+   "description": "Non food contact surfaces of equipment not clean",
+   "tip": "Grease and soil on the outside of equipment attract pests and can drop into food.",
+   "category": "Equipment sanitation"
+  },
+  "12A": {
+   "description": "Hot, cold running water not provided, pressure inadequate",
+   "tip": "Without hot and cold water under pressure, staff cannot wash hands, utensils or food properly.",
+   "category": "Facility maintenance"
+  },
+  "12B": {
+   "description": "Improperly functioning on-site sewage disposal system, improper",
+   "tip": "A failing septic system can release sewage close to the kitchen and into the water supply.",
+   "category": "Waste management"
+  },
+  "12C": {
+   "description": "Plumbing and sinks not properly sized, installed, maintained; equipment and floors not properly drained",
+   "tip": "Standing water from poor drainage breeds bacteria and pests and can cause backflow into clean water lines.",
+   "category": "Facility maintenance"
+  },
+  "12D": {
+   "description": "Toilet facilities inadequate, inconvenient, dirty, in disrepair, toilet paper missing, not self-closing doors, missing hand wash signs",
+   "tip": "Dirty or poorly supplied toilets are a direct route for germs to reach hands and then food.",
+   "category": "Facility maintenance"
+  },
+  "12E": {
+   "description": "Handwashing facilities inaccessible, improperly located, dirty, in disrepair, improper fixtures, soap, and single service towels or hand drying devices missing",
+   "tip": "Handwashing is the single most important control against foodborne illness. Sinks must be easy to reach, stocked and working.",
+   "category": "Employee hygiene"
+  },
+  "13A": {
+   "description": "Adequate, leakproof, non-absorbent, vermin-proof, covered containers not provided where needed",
+   "tip": "Open or leaking containers attract pests and spread waste odor and germs.",
+   "category": "Waste management"
+  },
+  "13B": {
+   "description": "Garbage storage areas not properly constructed or maintained, creating a nuisance",
+   "tip": "Uncontained garbage draws rodents and flies and is a common source of pathogens near food.",
+   "category": "Waste management"
+  },
+  "14A": {
+   "description": "Insects, rodents present",
+   "tip": "Insects and rodents carry Salmonella, Listeria and other germs and can contaminate food and surfaces directly.",
+   "category": "Pest activity (observed)"
+  },
+  "14B": {
+   "description": "Effective measures not used to control entrance (rodent-, insect-proof contruction). Harborage areas available for rodents, insects and other vermin",
+   "tip": "Gaps in doors and walls let pests in, and clutter gives them places to hide and breed. Both are needed for pests to stay.",
+   "category": "Pest prevention"
+  },
+  "14C": {
+   "description": "Pesticide application not supervised by a certified applicator",
+   "tip": "Pesticides must be applied by a certified applicator. Untrained application can poison people and food, and ineffective treatment hides the pest problem.",
+   "category": "Pesticide misuse"
+  },
+  "15A": {
+   "description": "Floors, walls, ceilings, not smooth, properly constructed, in disrepair, dirty surfaces",
+   "tip": "Cracked or dirty surfaces trap food, moisture and bacteria, and give pests places to hide.",
+   "category": "Facility maintenance"
+  },
+  "15B": {
+   "description": "Lighting and ventilation inadequate, fixtures not shielded, dirty ventilation hoods, ductwork, filters, exhaust fans",
+   "tip": "Poor ventilation lets grease and moisture build up, and dim light makes dirt harder to see.",
+   "category": "Facility maintenance"
+  },
+  "15C": {
+   "description": "Premises littered, unnecessary equipment and article present, living quarters no completely separated for food service operations, live animals, birds and pets not excluded",
+   "tip": "Clutter hides dirt and pests. Living quarters and pets that are not separated from food areas bring animal germs and allergens too.",
+   "category": "Facility maintenance"
+  },
+  "15D": {
+   "description": "Improper storage of cleaning equipment, linens, laundry unacceptable",
+   "tip": "Cleaning tools and dirty linens stored near food can spread germs and attract pests.",
+   "category": "Equipment sanitation"
+  },
+  "16": {
+   "description": "Miscellaneous, Economic Violation, Choking Poster, Training.",
+   "tip": "Training and posted information help staff prevent the other violations. Economic violations involve misrepresentation to customers.",
+   "category": "Administrative compliance"
+  },
+  "2A": {
+   "description": "Prepared food products contact equipment or work surfaces which have had prior contact with raw foods and where washing and sanitizing of the food contact surface has not occurred to prevent contamination",
+   "tip": "Equipment or surfaces that touched raw meat or produce can pass bacteria to ready-to-eat food unless they are washed and sanitized first.",
+   "category": "Cross-contamination"
+  },
+  "2B": {
+   "description": "Food workers prepare raw and cooked or ready to eat food products without 'thorough handwashing and sanitary glove changing in between.",
+   "tip": "Handwashing and glove changes between raw and ready-to-eat food stop raw-food bacteria reaching food that will not be cooked again.",
+   "category": "Cross-contamination"
+  },
+  "2C": {
+   "description": "Cooked or prepared foods are subject to cross-contamination from raw foods.",
+   "tip": "Raw food juices and residue on cooked food are a common route for Salmonella and E. coli to reach customers.",
+   "category": "Cross-contamination"
+  },
+  "2D": {
+   "description": "Unwrapped/potentially hazardous foods are reserved.",
+   "tip": "Food that is reserved (kept for later use) without wrapping or proper refrigeration can be contaminated or go out of temperature.",
+   "category": "Food storage"
+  },
+  "2E": {
+   "description": "Accurate thermometers not available or used to evaluate potentially hazardous food temperatures during cooking, cooling, reheating and holding.",
+   "tip": "Without an accurate thermometer, staff cannot confirm that cooking, cooling and holding temperatures are safe.",
+   "category": "Temperature control"
+  },
+  "3A": {
+   "description": "Food workers prepare foods when ill with a disease transmissible by foods such as: diarrhea, hepatitis, acute respiratory infections, vomiting or have infected cuts or burns on their hands.",
+   "tip": "Sick food workers can spread norovirus, hepatitis A and Salmonella. Keeping them off the line is one of the most effective controls.",
+   "category": "Employee hygiene"
+  },
+  "3B": {
+   "description": "Food workers do not wash hands thoroughly after visiting the toilet, coughing, sneezing, smoking or otherwise contaminating their hands.",
+   "tip": "Hands touch many surfaces. Skipping a wash after the toilet or a cough moves germs straight onto food.",
+   "category": "Employee hygiene"
+  },
+  "3C": {
+   "description": "Food workers do not use proper utensils to eliminate bare hand contact with cooked or prepared foods.",
+   "tip": "Bare hands on ready-to-eat food transfer germs that the food will not kill. Tongs and utensils avoid that step.",
+   "category": "Employee hygiene"
+  },
+  "4A": {
+   "description": "Toxic chemicals are improperly labeled, stored or used so that contamination of food can occur.",
+   "tip": "Mislabeled or misplaced cleaning chemicals can be poured into food or onto surfaces. Chemical poisoning is a real risk in busy kitchens.",
+   "category": "Chemical safety"
+  },
+  "4B": {
+   "description": "Acid foods are stored in containers or pipes that consist of toxic metals.",
+   "tip": "Acidic food can dissolve toxic metals such as cadmium or lead from containers or pipes, leaving harmful residues in food.",
+   "category": "Chemical safety"
+  },
+  "4C": {
+   "description": "Foods or food area/public area contamination by sewage or drippage from waste lines.",
+   "tip": "Sewage or drips from waste lines can carry many pathogens onto food and food surfaces.",
+   "category": "Waste management"
+  },
+  "4D": {
+   "description": "Other Violations Deemed a Public Health Hazard by the Permit Issuing Official {14-1.10(a)}",
+   "tip": "The permit official has judged this a direct public health hazard. It needs the fastest correction.",
+   "category": "Administrative compliance"
+  },
+  "5A": {
+   "description": "Potentially hazardous foods are not kept at or below 45�F during cold holding, except smoked fish not kept at or below 38�F during cold holding.",
+   "tip": "Above 45°F, bacteria such as Listeria and Salmonella grow quickly in refrigerated food. Cold holding slows that growth.",
+   "category": "Temperature control"
+  },
+  "5B": {
+   "description": "Potentially hazardous foods are not cooled by an approved method where the food temperature can be reduced from 120oF to 70oF or less within two hours and 70oF to 45oF within four hours.",
+   "tip": "Cooked food cooled slowly passes through the bacterial growth zone for too long. Cooling must follow the timed steps in the code.",
+   "category": "Temperature control"
+  },
+  "5C": {
+   "description": "Potentially hazardous foods are not stored under refrigeration except during necessary preparation or approved precooling procedures (room temperature storage).",
+   "tip": "Food left at room temperature lets bacteria grow. Cold food must stay refrigerated except during brief preparation.",
+   "category": "Temperature control"
+  },
+  "5D": {
+   "description": "Potentially hazardous foods such as salads prepared from potatoes or macaroni are not prepared as recommended using prechilled ingredients and not  prechilled to 45�F or less as recommended before they are stored on buffet lines.",
+   "tip": "Potato and pasta salads are high-risk when made with warm ingredients. Pre-chilling keeps them out of the danger zone on a buffet.",
+   "category": "Temperature control"
+  },
+  "5E": {
+   "description": "Enough refrigerated storage equipment is not present, properly designed, maintained or operated so that all potentially hazardous foods are cooled properly and stored below 45�F as required.",
+   "tip": "If refrigeration capacity is too small, food cannot cool or stay cold, whatever the staff do.",
+   "category": "Temperature control"
+  },
+  "6A": {
+   "description": "Potentially hazardous foods are not kept at or above 140�F during hot holding.",
+   "tip": "Hot food below about 140°F can let bacteria survive or grow. Hot holding keeps food out of the growth range.",
+   "category": "Temperature control"
+  },
+  "6B": {
+   "description": "Enough hot holding equipment is not present, properly designed, maintained and operated to keep hot foods above 140�F.",
+   "tip": "Hot-holding equipment that cannot keep food above 140°F will let bacteria grow during service.",
+   "category": "Temperature control"
+  },
+  "7A": {
+   "description": "All poultry, poultry stuffings, stuffed meats and stuffings containing meat are not heated to 165�F or above.",
+   "tip": "Poultry and stuffing must reach 165°F to kill Salmonella and Campylobacter. Undercooked poultry is a common cause of illness.",
+   "category": "Temperature control"
+  },
+  "7B": {
+   "description": "All pork or any food containing pork is not heated to 150�F or above.",
+   "tip": "Pork must reach 150°F to kill Trichinella and other parasites and bacteria.",
+   "category": "Temperature control"
+  },
+  "7C": {
+   "description": "All shell eggs or foods containing shell eggs are not heated to 145�F or above except by consumer request.",
+   "tip": "Foods with shell eggs need 145°F to kill Salmonella. Kitchens must follow this unless the customer asks for less.",
+   "category": "Temperature control"
+  },
+  "7E": {
+   "description": "Other potentially hazardous foods requiring cooking are not heated to 140�F or above.",
+   "tip": "Cooking to the required minimum is the step that kills the pathogens in raw meat, fish and eggs.",
+   "category": "Temperature control"
+  },
+  "7F": {
+   "description": "Precooked, refrigerated potentially hazardous food is not reheated to 165�F or above within two hours.",
+   "tip": "Reheated food must reach 165°F quickly. Slow or partial reheating lets bacteria survive and multiply.",
+   "category": "Temperature control"
+  },
+  "7G": {
+   "description": "Commercially processed precooked potentially hazardous foods are not heated to 140�F or above within two hours.",
+   "tip": "Commercially precooked food must be heated fully and quickly. Otherwise bacteria that survived processing can grow.",
+   "category": "Temperature control"
+  },
+  "7H": {
+   "description": "Whole frozen poultry or poultry breasts, other than a single portion, are being cooked frozen or partially thawed.",
+   "tip": "Frozen or partly thawed whole poultry may cook unevenly, leaving the center below a safe temperature.",
+   "category": "Temperature control"
+  },
+  "8A": {
+   "description": "Food not protected during storage, preparation, display, transportation and service, from potential sources of contamination (e.g., food uncovered, mislabeled, stored on floor, missing or inadequate sneeze guards, food containers double stacked)",
+   "tip": "Uncovered food, food on the floor and food stacked dangerously can be contaminated by dust, drips, pests or customers.",
+   "category": "Food storage"
+  },
+  "8B": {
+   "description": "In use food dispensing utensils improperly stored",
+   "tip": "Serving utensils left in contact with the ground or dirty surfaces carry contamination into the next portion.",
+   "category": "Food storage"
+  },
+  "8C": {
+   "description": "Improper use and storage of clean, sanitized equipment and utensils",
+   "tip": "Clean equipment stored in a dirty place or handled with dirty hands is recontaminated before use.",
+   "category": "Equipment sanitation"
+  },
+  "8D": {
+   "description": "Single service items reused, improperly stored, dispensed, not used when required",
+   "tip": "Single-use items that are reused cannot be cleaned as well and can pass germs from one customer to another.",
+   "category": "Equipment sanitation"
+  },
+  "8E": {
+   "description": "Accurate thermometers not available or used to evaluate refrigerated or heated storage temperatures",
+   "tip": "Without a working thermometer in each cooler and warmer, nobody knows whether food is in a safe range.",
+   "category": "Temperature control"
+  },
+  "8F": {
+   "description": "Improper thawing procedures used",
+   "tip": "Thawing at room temperature lets the outside warm into the danger zone while the center is still frozen. Approved thawing keeps food cold.",
+   "category": "Temperature control"
+  },
+  "8G": {
+   "description": "Raw foods not properly washing prior to serving",
+   "tip": "Fresh produce can carry soil pathogens and other contaminants that washing removes before serving.",
+   "category": "Food storage"
+  },
+  "9A": {
+   "description": "Inadequate personal cleanliness",
+   "tip": "Clean clothing, hair and body reduce the germs that staff carry onto food.",
+   "category": "Employee hygiene"
+  },
+  "9B": {
+   "description": "Tobacco is used; eating, drinking in food preparation, dishwashing food storage areas",
+   "tip": "Smoking, eating or drinking in prep areas puts saliva and germs on food and surfaces.",
+   "category": "Employee hygiene"
+  },
+  "9C": {
+   "description": "Hair is improperly restrained",
+   "tip": "Loose hair falls into food. Hair restraints are a simple, visible control.",
+   "category": "Employee hygiene"
+  },
+  "9D": {
+   "description": "Dressing rooms dirty, not provided, improperly located",
+   "tip": "Workers without clean lockers and changing rooms tend to keep street clothes and personal items in food areas.",
+   "category": "Employee hygiene"
+  }
+ },
+ "note": "Plain-language explanations of why each violation matters. General food-safety reasoning; the regulatory text in the source is the authority."
+}

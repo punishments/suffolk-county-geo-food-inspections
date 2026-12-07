@@ -108,3 +108,4 @@ table.data td.num,table.data th.num{text-align:right;font-variant-numeric:tabula
   .grid-2,.ex-layout,.maps.two{grid-template-columns:1fr}
   .bar-row{grid-template-columns:130px 1fr 56px}
 }
+.tip{font:13px/1.45 system-ui,sans-serif;background:#f4eef0;border-radius:4px;padding:6px 10px;margin-top:6px;color:#4a2530}
